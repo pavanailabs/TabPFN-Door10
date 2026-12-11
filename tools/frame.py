@@ -21,13 +21,20 @@ Spec (JSON):
     target          {"type": "amount"} (regression) | {"type": "any"} | {"type": "above", "threshold": x}
                     | {"type": "above_last_year"} (classification)
     filter          optional pandas query applied to the events first
-    origin_step_days  default 28
+    origin_step_days  default 28, or 7 when entity is null (one row per origin)
+    backtest_origins  how many of the latest labelled origins the backtest holds out
+                    (default 1, or 8 when entity is null)
     active_within_days  entities need an event this many days before the origin (default 365)
     entities        optional list: predict only these (they are still trained on all)
     distinct_cols   columns whose distinct count over 91 days becomes a feature
     mean_cols       numeric columns whose 91-day mean becomes a feature
     static_cols     categorical columns; the entity's most common value becomes a feature
-    backtest        true: also write tables that hold out the latest labelled origin
+    scale           "recent": for an amount target, predict the window as a multiple of the
+                    recent pace (last 28 days scaled to the window) and convert back afterwards.
+                    TabPFN does not extrapolate beyond the targets it has seen, so this helps
+                    when the window may be bigger than anything in training (a seasonal peak).
+                    Default "recent" when entity is null, else "none".
+    backtest        true: also write tables that hold out the latest labelled origin(s)
     max_train_rows  default 200000; the oldest origins are dropped beyond this
 
 Writes x_train.csv, y_train.csv, x_test.csv, test_keys.csv, frame.json and,
@@ -79,7 +86,7 @@ def load_events(spec):
         if ent not in df.columns:
             fail(f"entity {ent!r} not in columns")
         df = df.dropna(subset=[ent])
-        df[ent] = df[ent].astype(str)
+        df[ent] = df[ent].astype(str).str.replace(r"\.0$", "", regex=True)  # ids read as floats
     m = spec["measure"]
     agg = m.get("agg")
     if agg == "sum":
@@ -167,6 +174,11 @@ def build(df, spec, origins, labelled):
     return pd.concat(rows, ignore_index=True)
 
 
+def base(tab, horizon_days):
+    """Recent pace: the last 28 days scaled to the window, plus one."""
+    return tab["sum_last_28d"].fillna(0) * horizon_days / 28 + 1
+
+
 def label(tab, target):
     kind = target.get("type", "amount")
     if kind == "amount":
@@ -222,7 +234,8 @@ def main():
         fail(f"predict_from {t0.date()} is before the last event {last_event}: events inside the "
              f"window would leak into the features. Use predict_from >= the day after the last event.")
 
-    step = pd.Timedelta(days=spec.get("origin_step_days", 28))
+    whole = not spec.get("entity")
+    step = pd.Timedelta(days=spec.get("origin_step_days", 7 if whole else 28))
     start = df["_day"].min() + pd.Timedelta(days=28)
     origins = []
     t = t0 - step
@@ -262,6 +275,16 @@ def main():
         notes.append(f"dropped the {dropped} oldest training rows to stay under max_train_rows={max_rows}")
 
     y, task = label(train, spec["target"])
+    scale = spec.get("scale", "recent" if whole else "none")
+    if task != "regression":
+        scale = "none"
+    hd = spec["horizon_days"]
+    if scale == "recent":
+        y = y / base(train, hd)
+        # scale-free inputs: each window relative to the last 28 days
+        for tab in (train, test):
+            for c in [c for c in tab.columns if c.startswith("sum_") and c != "sum_last_28d"]:
+                tab[f"{c}_vs_last_28d"] = tab[c] / (tab["sum_last_28d"] + 1)
     feats = [c for c in train.columns if not c.startswith("_")]
     if len(feats) > MAX_FEATURES:
         fail(f"{len(feats)} features exceeds the TabPFN-4 limit of {MAX_FEATURES}")
@@ -279,33 +302,42 @@ def main():
     train[feats].to_csv(out / "x_train.csv", index=False)
     y.rename("target").to_frame().to_csv(out / "y_train.csv", index=False)
     test[feats].to_csv(out / "x_test.csv", index=False)
-    test[["_e"]].rename(columns={"_e": spec.get("entity") or "entity"}).to_csv(out / "test_keys.csv", index=False)
+    keys = test[["_e"]].rename(columns={"_e": spec.get("entity") or "entity"})
+    if scale == "recent":
+        keys["base"] = base(test, hd).to_numpy()
+    keys.to_csv(out / "test_keys.csv", index=False)
 
     bt = None
     if spec.get("backtest"):
-        o_last = max(train["_origin"])
-        # train only on windows that end by the held-out origin, so no label overlaps it
-        tr = train[train["_origin"] + H <= o_last]
-        te = train[train["_origin"] == o_last]
+        n_bt = spec.get("backtest_origins", 8 if whole else 1)
+        held = sorted(train["_origin"].unique())[-n_bt:]
+        o_first = held[0]
+        # train only on windows that end by the first held-out origin, so no label overlaps it
+        tr = train[train["_origin"] + H <= o_first]
+        te = train[train["_origin"].isin(held)]
         if spec.get("entities"):
             te = te[te["_e"].isin(set(map(str, spec["entities"])))]
         ytr, _ = label(tr, spec["target"])
         yte, _ = label(te, spec["target"])
+        if scale == "recent":
+            ytr = ytr / base(tr, hd)
         if task == "classification" and ytr.nunique() < 2:
             notes.append("backtest skipped: single class")
         else:
             tr[feats].to_csv(out / "bt_x_train.csv", index=False)
             ytr.rename("target").to_frame().to_csv(out / "bt_y_train.csv", index=False)
             te[feats].to_csv(out / "bt_x_test.csv", index=False)
-            k = te[["_e"]].rename(columns={"_e": spec.get("entity") or "entity"})
+            k = te[["_e", "_origin"]].rename(columns={"_e": spec.get("entity") or "entity", "_origin": "origin"})
             k["actual"] = yte.to_numpy()
+            if scale == "recent":
+                k["base"] = base(te, hd).to_numpy()
             k.to_csv(out / "bt_keys.csv", index=False)
-            bt = {"origin": str(o_last.date()), "train_rows": len(tr), "test_rows": len(te)}
+            bt = {"origins": [str(o.date()) for o in held], "train_rows": len(tr), "test_rows": len(te)}
 
     est = estimate(len(train), len(feats), len(test))
     bt_est = estimate(bt["train_rows"], len(feats), bt["test_rows"]) if bt else None
     summary = {
-        "ok": True, "task": task, "target": spec["target"], "entity": spec.get("entity"),
+        "ok": True, "task": task, "target": spec["target"], "entity": spec.get("entity"), "scale": scale,
         "predict_window": [str(t0.date()), str((t0 + H - pd.Timedelta(days=1)).date())],
         "train_rows": len(train), "test_rows": len(test), "features": feats,
         "origins": [str(o.date()) for o in sorted(train["_origin"].unique())],

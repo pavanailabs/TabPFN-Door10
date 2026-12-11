@@ -36,7 +36,7 @@ def ranges(bt_pred, bt_actual, pred, bins=5):
     predicted size, so the range grows with the prediction."""
     lp, ly, ln = np.log1p(np.maximum(bt_pred, 0)), np.log1p(np.maximum(bt_actual, 0)), np.log1p(np.maximum(pred, 0))
     edges = np.unique(np.quantile(lp, np.linspace(0, 1, bins + 1)))
-    if len(edges) < 3:
+    if bins < 2 or len(edges) < 3:
         lo, hi = np.quantile(ly - lp, [0.1, 0.9])
         return np.expm1(ln + lo), np.expm1(ln + hi)
     b_bt = np.clip(np.searchsorted(edges, lp, side="right") - 1, 0, len(edges) - 2)
@@ -67,6 +67,8 @@ def main():
     p = as_scores(json.load(open(a.preds)), task)
     if len(p) != len(keys):
         raise SystemExit(f"{len(p)} predictions for {len(keys)} rows: wrong predictions file?")
+    if "base" in keys:  # the model predicted a multiple of the recent pace
+        p = p * keys.pop("base").astype(float).to_numpy()
 
     out = keys.copy()
     col = "probability" if task == "classification" else "prediction"
@@ -74,34 +76,51 @@ def main():
     for c in ("sum_same_window_last_year", "sum_last_28d"):
         if c in x:
             out[c] = x[c].to_numpy()
+    days = (pd.Timestamp(fr["predict_window"][1]) - pd.Timestamp(fr["predict_window"][0])).days + 1
+    if task == "regression" and "sum_last_28d" in x:
+        out["recent_pace"] = x["sum_last_28d"].fillna(0).to_numpy() * days / 28
 
-    result = {"task": task, "entity": key, "predict_window": fr["predict_window"],
+    result = {"task": task, "entity": key, "scale": fr.get("scale", "none"), "predict_window": fr["predict_window"],
               "target": spec.get("target"), "rows_predicted": len(out)}
     if a.backtest:
         bk = pd.read_csv(d / "bt_keys.csv", dtype={key: str})
         bp = as_scores(json.load(open(a.backtest)), task)
+        if "base" in bk:
+            bp = bp * bk["base"].astype(float).to_numpy()
         y = bk["actual"].astype(float).to_numpy()
-        bt = {"origin": fr["backtest"]["origin"], "rows": len(y)}
+        bt = {"origins": fr["backtest"]["origins"], "rows": len(y)}
         if task == "classification":
-            bt["auc"] = round(float(roc_auc_score(y, bp)), 4) if len(set(y)) > 1 else None
+            bt["auc"] = round(float(roc_auc_score(y, bp)), 4) if len(set(y)) > 1 and len(y) >= 20 else None
+            bt["accuracy_at_0.5"] = round(float(((bp >= 0.5) == (y == 1)).mean()), 3)
             bt["brier"] = round(float(brier_score_loss(y, bp)), 4)
             bt["predicted_positives"] = round(float(bp.sum()), 1)
             bt["actual_positives"] = int(y.sum())
         else:
             bt["mae"] = round(float(mean_absolute_error(y, bp)), 2)
             bt["wape"] = round(float(np.abs(y - bp).sum() / max(np.abs(y).sum(), 1e-9)), 4)
-            bt["spearman"] = round(float(spearmanr(y, bp).statistic), 4)
-            k = min(a.top, len(y))
-            top_pred = set(np.argsort(-bp)[:k])
-            top_true = set(np.argsort(-y)[:k])
-            bt[f"precision_at_{k}"] = round(len(top_pred & top_true) / k, 3)
-            lo, hi = ranges(bp, y, p)
+            if len(y) >= 20:
+                bt["spearman"] = round(float(spearmanr(y, bp).statistic), 4)
+                k = min(a.top, len(y))
+                top_pred = set(np.argsort(-bp)[:k])
+                top_true = set(np.argsort(-y)[:k])
+                bt[f"precision_at_{k}"] = round(len(top_pred & top_true) / k, 3)
+            else:
+                bt["per_origin"] = [{"origin": o, "actual": round(float(t), 1), "predicted": round(float(q), 1)}
+                                    for o, t, q in zip(bk["origin"], y, bp)]
+            lo, hi = ranges(bp, y, p, bins=5 if len(y) >= 50 else 1)
             out["low_80"], out["high_80"] = lo, hi
-            blo, bhi = ranges(bp, y, bp)
+            blo, bhi = ranges(bp, y, bp, bins=5 if len(y) >= 50 else 1)
             bt["range_coverage_in_backtest"] = round(float(((y >= blo) & (y <= bhi)).mean()), 3)
-            if "sum_same_window_last_year" in fr["features"]:
-                ly = pd.read_csv(d / "bt_x_test.csv")["sum_same_window_last_year"].fillna(0).to_numpy()
-                bt["mae_if_same_as_last_year"] = round(float(mean_absolute_error(y, ly)), 2)
+            bx = pd.read_csv(d / "bt_x_test.csv")
+            simple = {}
+            if "sum_same_window_last_year" in bx:
+                simple["same_as_last_year"] = bx["sum_same_window_last_year"].fillna(0).to_numpy()
+            if "sum_last_28d" in bx:
+                simple["recent_pace"] = bx["sum_last_28d"].fillna(0).to_numpy() * days / 28
+            for name, q in simple.items():
+                bt[f"mae_if_{name}"] = round(float(mean_absolute_error(y, q)), 2)
+            best = min([("tabpfn", bt["mae"])] + [(n, bt[f"mae_if_{n}"]) for n in simple], key=lambda t: t[1])
+            bt["best_in_backtest"] = best[0]
         result["backtest"] = bt
 
     out = out.sort_values(col, ascending=False)
