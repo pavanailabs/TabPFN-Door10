@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'next two weeks' = 2011-11-25 to 2011-12-08, after the last date in the data (2011-11-24)",
+  "reason": "Sales for the next two weeks are not in the file yet, so they have to be forecast.",
+  "reading": "Interpreted 'what should we reorder' as: which products will sell the most units (sum of Quantity) from 2011-11-25 to 2011-12-08, ranked by forecast units, with an 80% range to size the order. Stock on hand is not in the data, so this is a demand forecast, not a net reorder quantity.",
+  "answer": "Prioritise these 20 products, which have the highest forecast demand over 25 Nov to 8 Dec 2011: 22197 Small Popcorn Holder (~3,450 units), 23084 Rabbit Night Light (~3,380), 22086 Paper Chain Kit 50's Christmas (~3,330), 84077 WW2 Gliders (~2,880), 85099B Jumbo Bag Red Retrospot (~2,760), then 22578, 84879, 85123A, 22577, 22952, 22910, 22492, 23203, 20668, 21212, 84946, 23344, 23581, 22865, 84347. The forecast for all products together is ~331k units.",
+  "value": ["22197", "23084", "22086", "84077", "85099B", "22578", "84879", "85123A", "22577", "22952", "22910", "22492", "23203", "20668", "21212", "84946", "23344", "23581", "22865", "84347"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast units sold (sum of Quantity) per StockCode from 2011-11-25 to 2011-12-08, with an 80% range (low_80, high_80)",
+  "tabpfn_calls": 2
+}

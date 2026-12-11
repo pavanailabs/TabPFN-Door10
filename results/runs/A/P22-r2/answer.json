@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will\" + \"next two weeks\" = 2011-11-25 to 2011-12-08, after the data's last date 2011-11-24",
+  "reason": "The window asked about starts after the last date in the file, so the spend is not in the data yet.",
+  "reading": "Revenue (sum of Quantity * Price) from customer 14911 over the 14 days 2011-11-25 to 2011-12-08.",
+  "answer": "About £7,700 (TabPFN forecast £7,677). The backtest checked only one past window, where the forecast was 39% too high, so the true figure could be a few thousand pounds either way. Most past fortnights fell between £5,000 and £14,000.",
+  "value": 7676.96,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast revenue (Quantity * Price) from the customer in 2011-11-25..2011-12-08; the low_80/high_80 columns are not a usable range for this one customer (backtest had a single row)",
+  "tabpfn_calls": 2
+}

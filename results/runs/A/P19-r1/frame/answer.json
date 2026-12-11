@@ -1,0 +1,208 @@
+{
+ "task": "classification",
+ "entity": "CustomerID",
+ "scale": "none",
+ "predict_window": [
+  "2011-11-25",
+  "2011-12-08"
+ ],
+ "target": {
+  "type": "any"
+ },
+ "rows_predicted": 1361,
+ "backtest": {
+  "origins": [
+   "2011-11-11"
+  ],
+  "rows": 1361,
+  "auc": 0.7624,
+  "accuracy_at_0.5": 0.738,
+  "brier": 0.1824,
+  "predicted_positives": 348.1,
+  "actual_positives": 445
+ },
+ "expected_positives": 361.5,
+ "top": [
+  {
+   "CustomerID": "17841",
+   "probability": 0.985,
+   "sum_same_window_last_year": 6.0,
+   "sum_last_28d": 16.0
+  },
+  {
+   "CustomerID": "14606",
+   "probability": 0.983,
+   "sum_same_window_last_year": 4.0,
+   "sum_last_28d": 8.0
+  },
+  {
+   "CustomerID": "15311",
+   "probability": 0.978,
+   "sum_same_window_last_year": 5.0,
+   "sum_last_28d": 9.0
+  },
+  {
+   "CustomerID": "14527",
+   "probability": 0.973,
+   "sum_same_window_last_year": 3.0,
+   "sum_last_28d": 5.0
+  },
+  {
+   "CustomerID": "14911",
+   "probability": 0.967,
+   "sum_same_window_last_year": 9.0,
+   "sum_last_28d": 30.0
+  },
+  {
+   "CustomerID": "13089",
+   "probability": 0.965,
+   "sum_same_window_last_year": 3.0,
+   "sum_last_28d": 8.0
+  },
+  {
+   "CustomerID": "12971",
+   "probability": 0.959,
+   "sum_same_window_last_year": 6.0,
+   "sum_last_28d": 12.0
+  },
+  {
+   "CustomerID": "13798",
+   "probability": 0.946,
+   "sum_same_window_last_year": 2.0,
+   "sum_last_28d": 5.0
+  },
+  {
+   "CustomerID": "14096",
+   "probability": 0.943,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 4.0
+  },
+  {
+   "CustomerID": "12748",
+   "probability": 0.942,
+   "sum_same_window_last_year": 18.0,
+   "sum_last_28d": 35.0
+  },
+  {
+   "CustomerID": "14646",
+   "probability": 0.932,
+   "sum_same_window_last_year": 6.0,
+   "sum_last_28d": 12.0
+  },
+  {
+   "CustomerID": "16422",
+   "probability": 0.931,
+   "sum_same_window_last_year": 2.0,
+   "sum_last_28d": 4.0
+  },
+  {
+   "CustomerID": "15039",
+   "probability": 0.927,
+   "sum_same_window_last_year": 2.0,
+   "sum_last_28d": 4.0
+  },
+  {
+   "CustomerID": "13408",
+   "probability": 0.926,
+   "sum_same_window_last_year": 3.0,
+   "sum_last_28d": 5.0
+  },
+  {
+   "CustomerID": "14156",
+   "probability": 0.91,
+   "sum_same_window_last_year": 2.0,
+   "sum_last_28d": 4.0
+  },
+  {
+   "CustomerID": "17811",
+   "probability": 0.891,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 5.0
+  },
+  {
+   "CustomerID": "17377",
+   "probability": 0.86,
+   "sum_same_window_last_year": 3.0,
+   "sum_last_28d": 5.0
+  },
+  {
+   "CustomerID": "13468",
+   "probability": 0.859,
+   "sum_same_window_last_year": 3.0,
+   "sum_last_28d": 3.0
+  },
+  {
+   "CustomerID": "13199",
+   "probability": 0.858,
+   "sum_same_window_last_year": 2.0,
+   "sum_last_28d": 7.0
+  },
+  {
+   "CustomerID": "15005",
+   "probability": 0.85,
+   "sum_same_window_last_year": 2.0,
+   "sum_last_28d": 3.0
+  },
+  {
+   "CustomerID": "12569",
+   "probability": 0.849,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 5.0
+  },
+  {
+   "CustomerID": "13694",
+   "probability": 0.847,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 3.0
+  },
+  {
+   "CustomerID": "16168",
+   "probability": 0.845,
+   "sum_same_window_last_year": 2.0,
+   "sum_last_28d": 6.0
+  },
+  {
+   "CustomerID": "16839",
+   "probability": 0.841,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 5.0
+  },
+  {
+   "CustomerID": "18118",
+   "probability": 0.84,
+   "sum_same_window_last_year": 3.0,
+   "sum_last_28d": 2.0
+  },
+  {
+   "CustomerID": "13767",
+   "probability": 0.83,
+   "sum_same_window_last_year": 5.0,
+   "sum_last_28d": 2.0
+  },
+  {
+   "CustomerID": "17677",
+   "probability": 0.826,
+   "sum_same_window_last_year": 4.0,
+   "sum_last_28d": 2.0
+  },
+  {
+   "CustomerID": "16029",
+   "probability": 0.826,
+   "sum_same_window_last_year": 3.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "14298",
+   "probability": 0.825,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "17315",
+   "probability": 0.825,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 3.0
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

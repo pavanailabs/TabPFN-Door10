@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "\"do we shift in a fortnight\": habitual present tense with no dates; the data ends 2011-11-24, so it could mean a typical past fortnight (lookup) or the coming one (prediction)",
+  "reason": "No period is named, so it could be a historical two-week average or the next two weeks; paper chain kits are Christmas items heading into peak season, so a year-round average would mislead and the next fortnight is the more useful reading.",
+  "reading": "Total units (sum of Quantity) of all six PAPER CHAIN KIT products (StockCodes 22083, 22084, 22085, 22086, 22910, 22911) sold in the next 14 days, 2011-11-25 to 2011-12-08, as one figure for the whole business"
+}

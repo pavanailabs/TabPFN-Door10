@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"gonna sell b4 dec 9\": future-tense and a window (2011-11-25 to 2011-12-08) after the data's last date 2011-11-24",
+  "reason": "The data ends 2011-11-24, so sales in the 14 days before 9 Dec 2011 are not in the file yet and must be forecast.",
+  "reading": "Units (sum of Quantity) of WHITE HANGING HEART T-LIGHT HOLDER (StockCode 85123A), the best seller whose name matches 'hanging hart tlight holder', sold from 2011-11-25 through 2011-12-08 (14 days, horizon_days=14). The plural could also mean that product plus RED HANGING HEART T-LIGHT HOLDER (21733); if so, forecast both and add them."
+}

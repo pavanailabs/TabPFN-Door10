@@ -1,0 +1,46 @@
+{
+ "task": "classification",
+ "entity": "StockCode",
+ "scale": "none",
+ "predict_window": [
+  "2011-11-25",
+  "2011-12-08"
+ ],
+ "target": {
+  "type": "any"
+ },
+ "rows_predicted": 3150,
+ "backtest": {
+  "origins": [
+   "2011-10-28"
+  ],
+  "rows": 3103,
+  "auc": 0.9175,
+  "accuracy_at_0.5": 0.868,
+  "brier": 0.0907,
+  "predicted_positives": 2417.4,
+  "actual_positives": 2501
+ },
+ "expected_positives": 2568.1,
+ "top": [
+  {
+   "StockCode": "20725",
+   "probability": 1.0,
+   "sum_same_window_last_year": 556.0,
+   "sum_last_28d": 1865.0
+  },
+  {
+   "StockCode": "22197",
+   "probability": 1.0,
+   "sum_same_window_last_year": 1740.0,
+   "sum_last_28d": 12961.0
+  },
+  {
+   "StockCode": "22355",
+   "probability": 1.0,
+   "sum_same_window_last_year": 1137.0,
+   "sum_last_28d": 1643.0
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

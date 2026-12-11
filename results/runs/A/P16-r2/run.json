@@ -1,0 +1,20 @@
+{
+ "question": "Which of the products we sold in the last three months will sell nothing at all in the next two weeks?",
+ "arm": "A",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 186.3,
+ "turns": 38,
+ "claude_cost_usd": 0.8830696000000001,
+ "tabpfn_tokens": 36389,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [
+  "/tmp/zero.py"
+ ],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/A/P16-r2"
+}

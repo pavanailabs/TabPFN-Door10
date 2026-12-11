@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'Is ... growing' — present tense, no period or measure named; data runs to 2011-11-24",
+  "reason": "'Growing' could mean the recent trend (in the data) or future growth (a forecast); the trend to date is the most useful and checkable reading, so it was answered as a lookup.",
+  "reading": "Has Germany's revenue (also units, orders, customers) grown year over year, comparing like-for-like windows ending 2011-11-24 with the same days a year earlier.",
+  "answer": "Yes. Germany revenue is up 13.8% year over year (Dec 1-Nov 24: £171.6k -> £195.2k), with orders +39% and customers +40%. It is up 25% over the last 90 days. In the last 28 days revenue is down 5% while orders are up 85%: more, smaller orders.",
+  "value": true,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

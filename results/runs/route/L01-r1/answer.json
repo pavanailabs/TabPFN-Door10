@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"did we sell in October 2011\": past tense, and October 2011 is fully inside the data (2009-12-01 to 2011-11-24)",
+  "reason": "The whole period asked about is already recorded in the file, so the answer is a sum of what's there, not a forecast.",
+  "reading": "Sum of Quantity for Description == 'WHITE HANGING HEART T-LIGHT HOLDER' with InvoiceDate from 2011-10-01 to 2011-10-31 inclusive, all countries."
+}

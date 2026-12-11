@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "\"What will December look like?\" — 'will' plus December 2011, which is after the data's last date (2011-11-24); but 'look like' names no measure",
+  "reason": "December 2011 is entirely after the last date in the file, so it must be forecast, but the question does not say which number (revenue, units, orders, products, customers) it wants.",
+  "reading": "Read as a whole-business forecast of total revenue (sum of Quantity * Price) for 2011-12-01 to 2011-12-31 (31 days), entity null, all countries; units and order counts are useful companion figures. Today is taken as 2011-11-25, so 25–30 November is also unseen and sits between the data and the forecast window."
+}

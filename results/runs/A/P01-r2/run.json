@@ -1,0 +1,18 @@
+{
+ "question": "Rank our products by how many units we will ship over the next fortnight. Which ten come out on top?",
+ "arm": "A",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 193.7,
+ "turns": 25,
+ "claude_cost_usd": 0.6887138,
+ "tabpfn_tokens": 51746,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/A/P01-r2"
+}

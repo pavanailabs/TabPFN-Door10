@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"have gone quiet\" (past tense, no date or window named; data ends 2011-11-24, so 'today' is 2011-11-25)",
+  "reason": "The question asks about behaviour already visible in the data (customers who used to buy and have since stopped), but 'quiet' has no stated threshold and could also be read as a churn forecast; the most useful reading is the observable one.",
+  "reading": "Customers with a CustomerID who were repeat buyers in the past but have placed no order for much longer than their usual gap between orders (e.g. no order in the last 90 days up to 2011-11-24), ranked by how overdue they are or by past spend. Not a prediction of whether they will come back."
+}

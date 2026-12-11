@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "\"what do customers think\" asks for opinions/sentiment; the file has only transaction columns (Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country) with no reviews, ratings or feedback",
+  "reason": "The data records purchases, not customer opinions, so it cannot say what customers think of the rabbit night light.",
+  "reading": "Customer opinion/sentiment about the product described as the rabbit night light; the closest answerable question would be how the rabbit night light has sold (units, revenue, repeat buyers) over the data period up to 2011-11-24."
+}

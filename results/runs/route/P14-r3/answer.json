@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will\" and \"over the next two weeks\": the window 2011-11-25 to 2011-12-08 starts after the data's last date (2011-11-24)",
+  "reason": "The question asks about a 14-day period that is not in the file yet, so the answer has to be forecast rather than looked up.",
+  "reading": "Rank products (StockCode) by forecast total units (sum of Quantity) bought by customers with Country == 'France' from 2011-11-25 through 2011-12-08 (14 days), and return the top 10."
+}

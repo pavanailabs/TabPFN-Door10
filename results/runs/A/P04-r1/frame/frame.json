@@ -1,0 +1,126 @@
+{
+ "spec": {
+  "data": "retail_to_2011-11-24.csv",
+  "time_col": "InvoiceDate",
+  "entity": "StockCode",
+  "measure": {
+   "agg": "sum",
+   "column": "Quantity"
+  },
+  "horizon_days": 7,
+  "predict_from": "2011-11-25",
+  "target": {
+   "type": "amount"
+  },
+  "entities": [
+   "23084"
+  ],
+  "origin_step_days": 7,
+  "distinct_cols": [
+   "CustomerID",
+   "Invoice"
+  ],
+  "mean_cols": [
+   "Price"
+  ],
+  "backtest": true
+ },
+ "frame": {
+  "ok": true,
+  "task": "regression",
+  "target": {
+   "type": "amount"
+  },
+  "entity": "StockCode",
+  "scale": "none",
+  "predict_window": [
+   "2011-11-25",
+   "2011-12-01"
+  ],
+  "train_rows": 196171,
+  "test_rows": 1,
+  "features": [
+   "sum_last_7d",
+   "sum_last_28d",
+   "sum_last_91d",
+   "sum_last_365d",
+   "sum_same_window_last_year",
+   "sum_window_before_last_year",
+   "active_days_last_91d",
+   "days_since_first",
+   "days_since_last",
+   "origin_day_of_year",
+   "origin_month",
+   "distinct_CustomerID_last_91d",
+   "distinct_Invoice_last_91d",
+   "mean_Price_last_91d"
+  ],
+  "origins": [
+   "2010-12-03",
+   "2010-12-10",
+   "2010-12-17",
+   "2010-12-24",
+   "2010-12-31",
+   "2011-01-07",
+   "2011-01-14",
+   "2011-01-21",
+   "2011-01-28",
+   "2011-02-04",
+   "2011-02-11",
+   "2011-02-18",
+   "2011-02-25",
+   "2011-03-04",
+   "2011-03-11",
+   "2011-03-18",
+   "2011-03-25",
+   "2011-04-01",
+   "2011-04-08",
+   "2011-04-15",
+   "2011-04-22",
+   "2011-04-29",
+   "2011-05-06",
+   "2011-05-13",
+   "2011-05-20",
+   "2011-05-27",
+   "2011-06-03",
+   "2011-06-10",
+   "2011-06-17",
+   "2011-06-24",
+   "2011-07-01",
+   "2011-07-08",
+   "2011-07-15",
+   "2011-07-22",
+   "2011-07-29",
+   "2011-08-05",
+   "2011-08-12",
+   "2011-08-19",
+   "2011-08-26",
+   "2011-09-02",
+   "2011-09-09",
+   "2011-09-16",
+   "2011-09-23",
+   "2011-09-30",
+   "2011-10-07",
+   "2011-10-14",
+   "2011-10-21",
+   "2011-10-28",
+   "2011-11-04",
+   "2011-11-11",
+   "2011-11-18"
+  ],
+  "label_mean": 25.2418,
+  "backtest": {
+   "origins": [
+    "2011-11-18"
+   ],
+   "train_rows": 192343,
+   "test_rows": 1
+  },
+  "estimated_tokens": 83789,
+  "estimated_tokens_backtest": 80828,
+  "notes": [
+   "dropped the 175135 oldest training rows to stay under max_train_rows=200000"
+  ],
+  "out": "frame"
+ }
+}

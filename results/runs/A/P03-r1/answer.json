@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will we sell in the next two weeks'; data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is not in the file",
+  "reason": "The two-week window starts after the last date in the data, so the units have to be forecast.",
+  "reading": "Total units (sum of Quantity) of StockCode 85123A, WHITE HANGING HEART T-LIGHT HOLDER, across all countries, from 2011-11-25 to 2011-12-08 (14 days).",
+  "answer": "About 2,200 units (TabPFN: 2,187). The same-as-last-year rule did better in the backtest and gives 2,781, so a realistic expectation is roughly 2,200 to 2,800. The tool's 80% range could not be calibrated, so none is given.",
+  "value": 2187,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "units of the product expected to sell from 2011-11-25 to 2011-12-08",
+  "tabpfn_calls": 2
+}

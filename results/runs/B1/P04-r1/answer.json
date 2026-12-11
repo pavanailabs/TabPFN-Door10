@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"expected\", \"week starting tomorrow\" = 2011-11-25 to 2011-12-01, after the last date in the data (2011-11-24)",
+  "reason": "The week asked about comes after the last date in the file, so the sales have not happened yet.",
+  "reading": "Units (sum of Quantity) of RABBIT NIGHT LIGHT (StockCode 23084) sold 2011-11-25 through 2011-12-01 (7 days).",
+  "answer": "About 2,800 units (likely range roughly 1,700-4,200).",
+  "value": 2800,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "units of RABBIT NIGHT LIGHT sold 2011-11-25 to 2011-12-01",
+  "tabpfn_calls": 0
+}

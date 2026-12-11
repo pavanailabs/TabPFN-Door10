@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"so far in 2011\" = 2011-01-01 to 2011-11-24, all inside the data (last date 2011-11-24)",
+  "reason": "The whole period asked about is already in the file, so the share can be computed directly.",
+  "reading": "UK revenue (sum of Quantity * Price) divided by revenue from all countries, for invoices dated 2011-01-01 through 2011-11-24.",
+  "answer": "About 83.9% of 2011 revenue so far came from the United Kingdom (£7,226,057 of £8,611,291).",
+  "value": 0.8391,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"how likely\" + \"order again within the next two weeks\": the window 2011-11-25 to 2011-12-08 starts after the data's last date (2011-11-24)",
+  "reason": "The question asks for a probability of future orders in a 14-day window that is not in the data yet, so it needs a forecast per customer rather than a lookup.",
+  "reading": "For each CustomerID with Country == Germany, the probability that they place at least one order (distinct Invoice) between 2011-11-25 and 2011-12-08 (horizon 14 days); entity = CustomerID, measure = orders, target = any (classification)."
+}

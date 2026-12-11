@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "November 2010 is inside the data range (2009-12-01 to 2011-11-24)",
+  "reason": "The full month of November 2010 is already recorded in the file, so the ranking can be counted directly.",
+  "reading": "Sum of Quantity per StockCode for invoices dated 2010-11-01 to 2010-11-30, all countries, top 5 by units.",
+  "answer": "1) 84347 Rotating Silver Angels T-Light Hldr 12,437; 2) 17003 Brocade Ring Purse 10,643; 3) 84077 World War 2 Gliders Asstd Designs 9,557; 4) 84879 Assorted Colour Bird Ornament 9,255; 5) 22197 Small Popcorn Holder 9,182",
+  "value": ["84347", "17003", "84077", "84879", "22197"],
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

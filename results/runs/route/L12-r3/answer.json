@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"month of 2010\" / \"had\" (past tense); all of 2010 is inside the data range 2009-12-01 to 2011-11-24",
+  "reason": "Every month of 2010 is fully covered by the data, so monthly revenue can be computed directly.",
+  "reading": "Sum revenue (Quantity * Price) by calendar month for January–December 2010 and return the month with the highest total."
+}

@@ -1,0 +1,13 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"marketing email\" and \"brought in\": the file has no campaign, channel or attribution column; it asks for a cause, not a count or a forecast",
+  "reason": "The data only records invoice lines (Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country), so it cannot link any order to a marketing email.",
+  "reading": "Attribute November 2011 orders (1-24 Nov, already in the data) to the marketing email campaign that drove them.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0,
+  "closest_answerable_question": "How many orders (distinct invoices) were placed each day in November 2011, and how does that compare with November 2010?"
+}

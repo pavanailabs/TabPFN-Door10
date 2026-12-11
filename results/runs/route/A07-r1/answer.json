@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "\"do we shift in a fortnight\": present habitual tense, no period named; data ends 2011-11-24, so today is 2011-11-25",
+  "reason": "The question gives no dates, so it could mean a typical past fortnight (lookup) or the coming fortnight (prediction). The coming fortnight is the more useful reading because these are Christmas lines in peak season.",
+  "reading": "Total units (sum of Quantity) across all 6 PAPER CHAIN KIT StockCodes (22083, 22084, 22085, 22086, 22910, 22911) sold in the next 14 days, 2011-11-25 to 2011-12-08, as one whole-business number. Other reading: average units per 14-day window in the data, which would be a lookup.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

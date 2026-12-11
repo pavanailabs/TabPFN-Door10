@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'have gone quiet' is past tense and uses no future date, but it could also be read as a churn forecast",
+  "reason": "Whether a regular customer has stopped ordering, as of the day after the last date (2011-11-25), can be measured from order history already in the file.",
+  "reading": "Regular customers (orders on 4 or more separate days) whose last order was at least 60 days ago AND at least 3 times longer ago than their usual (median) gap between orders. Ranked by lifetime revenue, to show who matters most.",
+  "answer": "430 of 2,459 regular customers have gone quiet, worth £1.36M in past revenue. The biggest are 16754, 13093, 17850, 13902, 18251, 13802, 12482, 15523, 13027 and 15808. 90 of the 430 went quiet within the last 6 months, so they may still be recoverable.",
+  "value": [16754, 13093, 17850, 13902, 18251, 13802, 12482, 15523, 13027, 15808, 16553, 16180, 12980, 13564, 15768, 17448, 18087, 13952, 14016, 14134],
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"in December\" with no year, in present tense (\"sell best\"); the data covers December 2009 and December 2010 in full and ends 2011-11-24, so December 2011 has not happened yet",
+  "reason": "\"In December\" can mean the usual December pattern, which past Decembers in the file already show, or the coming December 2011, which would need a forecast; the present-tense, no-year wording points to the usual pattern.",
+  "reading": "Rank products by units sold (sum of Quantity) across the Decembers already in the data (Dec 2009 and Dec 2010), showing each year as well. The other reading, a forecast of the best sellers for 1–31 December 2011, would go to TabPFN as a prediction with predict_from 2011-11-25 and horizon_days 37 (25 Nov–31 Dec), or 31 days starting 2011-12-01.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

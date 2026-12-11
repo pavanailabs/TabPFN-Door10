@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"so far in 2011\" — the period 2011-01-01 to 2011-11-24 is fully inside the data (last date 2011-11-24)",
+  "reason": "The question asks for an average over a period the file already covers, so it can be computed directly from the Price column.",
+  "reading": "Average unit price (Price column) of rows with Description 'JUMBO BAG RED RETROSPOT' with InvoiceDate from 2011-01-01 through 2011-11-24 (today = 2011-11-25)."
+}

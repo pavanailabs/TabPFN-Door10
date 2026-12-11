@@ -1,0 +1,59 @@
+{
+ "task": "regression",
+ "entity": "StockCode",
+ "scale": "none",
+ "predict_window": [
+  "2011-11-25",
+  "2011-12-08"
+ ],
+ "target": {
+  "type": "amount"
+ },
+ "rows_predicted": 2,
+ "backtest": {
+  "origins": [
+   "2011-10-28"
+  ],
+  "rows": 2,
+  "mae": 834.33,
+  "wape": 0.5428,
+  "per_origin": [
+   {
+    "origin": "2011-10-28",
+    "actual": 758.0,
+    "predicted": 423.1
+   },
+   {
+    "origin": "2011-10-28",
+    "actual": 2316.0,
+    "predicted": 982.2
+   }
+  ],
+  "range_coverage_in_backtest": 0.0,
+  "mae_if_same_as_last_year": 439.5,
+  "mae_if_recent_pace": 1060.5,
+  "best_in_backtest": "same_as_last_year"
+ },
+ "predicted_total": 2635.2,
+ "top": [
+  {
+   "StockCode": "85123A",
+   "prediction": 2048.314,
+   "sum_same_window_last_year": 2781.0,
+   "sum_last_28d": 4513.0,
+   "recent_pace": 2256.5,
+   "low_80": 3768.76,
+   "high_80": 4697.193
+  },
+  {
+   "StockCode": "21733",
+   "prediction": 586.848,
+   "sum_same_window_last_year": 540.0,
+   "sum_last_28d": 1272.0,
+   "recent_pace": 636.0,
+   "low_80": 1080.36,
+   "high_80": 1346.682
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

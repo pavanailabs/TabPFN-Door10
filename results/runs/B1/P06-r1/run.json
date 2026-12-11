@@ -1,0 +1,19 @@
+{
+ "question": "For each of our German customers, how likely are they to order again within the next two weeks?",
+ "arm": "B1",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 72.2,
+ "turns": 14,
+ "claude_cost_usd": 0.35382539999999996,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [
+  "/tmp/de.pkl",
+  "/tmp/de_look.py"
+ ],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/B1/P06-r1"
+}

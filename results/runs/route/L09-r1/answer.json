@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"gets the most orders\" - present tense, no future period or date named; InvoiceDate (2009-12-01 to 2011-11-24) gives the weekday and Invoice gives orders",
+  "reason": "Counting distinct invoices by weekday of InvoiceDate across the period the data covers answers this directly; nothing has to be forecast.",
+  "reading": "Across all data (2009-12-01 to 2011-11-24), which weekday has the most distinct orders (nunique Invoice), grouped by InvoiceDate day of week."
+}

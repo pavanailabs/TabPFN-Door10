@@ -1,0 +1,16 @@
+{
+ "question": "Will next week beat last week's number of orders?",
+ "arm": "B2",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 80.9,
+ "turns": 13,
+ "claude_cost_usd": 0.31517799999999996,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/B2/E05-r1"
+}

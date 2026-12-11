@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "'in 2011' - past period covered by the data (2011-01-01 to 2011-11-24)",
+  "reason": "Prices for 2011 sales of this product are already recorded in the file; nothing needs forecasting.",
+  "reading": "Simple mean of the Price column across all 2011 order lines for JUMBO BAG RED RETROSPOT (StockCode 85099B), using data through 2011-11-24 (the last date in the file). Quantity-weighted average also reported.",
+  "answer": "£2.47 per unit (simple average over 1,887 order lines in 2011, Jan 4 - Nov 24); quantity-weighted average £1.94.",
+  "value": 2.47,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"What was ... in 2011\" — past tense, and 2011 is in the data (rows run to 2011-11-24)",
+  "reason": "The 2011 sales of JUMBO BAG RED RETROSPOT, with their Price column, are already in the file, so the average unit price can be computed directly.",
+  "reading": "Average of Price for rows with Description 'JUMBO BAG RED RETROSPOT' and InvoiceDate in 2011 (2011-01-01 to 2011-11-24, the last date in the data); note the year is only covered through Nov 24, and both a simple per-row mean and a quantity-weighted mean could be reported."
+}

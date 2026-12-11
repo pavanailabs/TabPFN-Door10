@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "\"December\" with no year; the data covers Dec 2009 and Dec 2010 but ends 2011-11-24, so the coming December 2011 is not in the file",
+  "reason": "\"Which products sell best in December\" can mean the habitual pattern in past Decembers (a lookup over Dec 2009 and Dec 2010) or the December coming up (Dec 2011, which starts a week after the data ends), and the more useful reading for stock planning is the coming one.",
+  "reading": "Rank products (StockCode) by units sold (sum of Quantity) in December 2011 (2011-12-01 to 2011-12-31, 31 days), predicted from data up to 2011-11-24 (today = 2011-11-25). Alternative reading: top products by units in past Decembers (2009 and 2010), which would be a lookup."
+}

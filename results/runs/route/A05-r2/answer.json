@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"best customers\" with no metric and no period; no future words (will/next/expect) and no date after 2011-11-24",
+  "reason": "'Best' is not defined (revenue, order count, recency) and no period is given, but every reasonable reading is about past behaviour that is already in the file, so it is answered as a lookup.",
+  "reading": "Rank customers (non-missing CustomerID) by total revenue = sum(Quantity * Price) over the full data range 2009-12-01 to 2011-11-24, showing order count (nunique Invoice) alongside; the future-value reading ('who will be most valuable next') was not chosen because the question has no forward-looking cue."
+}

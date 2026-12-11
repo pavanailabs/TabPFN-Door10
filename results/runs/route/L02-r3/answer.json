@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"November 2010\" (2010-11-01 to 2010-11-30) is entirely within the data range 2009-12-01 to 2011-11-24; past tense \"were\"",
+  "reason": "The whole month asked about is already in the file, so the top 5 by units can be computed directly from it.",
+  "reading": "Rank StockCodes by the sum of Quantity on invoices dated 2010-11-01 through 2010-11-30 (all countries), and return the top 5."
+}

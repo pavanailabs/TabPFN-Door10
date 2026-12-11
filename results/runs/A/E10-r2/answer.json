@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'r we gonna sell' + 'b4 dec 9' (data ends 2011-11-24, so 2011-11-25..2011-12-08 is not in the file)",
+  "reason": "The window asked about is after the last date in the data, so the sales are not recorded yet.",
+  "reading": "Units (sum of Quantity) of WHITE HANGING HEART T-LIGHT HOLDER (85123A), the best-selling 'hanging heart t-light holder', sold 2011-11-25 to 2011-12-08 inclusive (14 days). RED HANGING HEART T-LIGHT HOLDER (21733) forecast as well.",
+  "answer": "About 2,300 white hanging heart T-light holders (85123A) in the 14 days to Dec 8 (TabPFN: 2,341). It ran ~40% low in the one backtest, and 'same as last year' (2,781) did better there, so a realistic planning figure is 2,300-2,800+. Red version (21733): about 560 (last year 540). Both together: about 2,900.",
+  "value": 2341,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "units sold per StockCode from 2011-11-25 to 2011-12-08",
+  "tabpfn_calls": 2
+}

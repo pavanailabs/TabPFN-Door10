@@ -1,0 +1,18 @@
+{
+ "question": "So far in 2011, what was the revenue on our busiest day?",
+ "arm": "A",
+ "route_only": true,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 19.8,
+ "turns": 5,
+ "claude_cost_usd": 0.1276716,
+ "tabpfn_tokens": null,
+ "route": "lookup",
+ "answered_as": "lookup",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/route/L18-r5"
+}

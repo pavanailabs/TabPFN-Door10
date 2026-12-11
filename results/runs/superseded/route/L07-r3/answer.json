@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"in 2011\" vs data last date 2011-11-24: the year is only partly covered (Jan 1 - Nov 24 in the file, Nov 25 - Dec 31 not yet)",
+  "reason": "An average of lines per invoice is a descriptive statistic that the 2011 data already supports for ~11 months of invoices, so the most useful reading is a lookup over 2011 to date rather than a forecast of the missing five weeks.",
+  "reading": "Average number of rows (invoice lines) per distinct Invoice, over invoices dated 2011-01-01 to 2011-11-24 (2011 so far); note that late Nov-Dec invoices are not yet in the data."
+}

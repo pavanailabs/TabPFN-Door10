@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'tomorrow' = 2011-11-25, after the last date in the data (2011-11-24); 'how likely'; a hypothetical new customer",
+  "reason": "The customer and their orders do not exist in the data yet, so the answer is a probability learned from past first orders.",
+  "reading": "Probability that a new German customer whose first order is on 2011-11-25 places another order on any of the next 14 days (2011-11-26 to 2011-12-09). The basket is assumed to be a typical German first order (median 22 lines, 268 units, about 440 in revenue).",
+  "answer": "About 6% (roughly 1 in 16). The backtest suggests the model runs a little low, so 6-10% is a fair range. Historically, 7 of 83 German first-time customers (8.4%) reordered within two weeks.",
+  "value": 0.064,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability the new German customer places another order within 14 days after their first order, for a typical, small (p25) and large (p75) first basket",
+  "tabpfn_calls": 2
+}

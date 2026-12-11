@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "18 to 24 December 2010 is before the data's last date (2011-11-24)",
+  "reason": "The requested week is fully covered by the data, so the answer is a sum of recorded sales.",
+  "reading": "Total Quantity across all invoice lines dated 2010-12-18 00:00 through 2010-12-24 23:59, all countries.",
+  "answer": "43,005 units were sold 18-24 Dec 2010 (4,848 order lines, 181 invoices); sales were only recorded on 19-23 Dec.",
+  "value": 43005,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

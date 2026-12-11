@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"so far in 2011\" = 2011-01-01 to 2011-11-24, all inside the data (last date 2011-11-24)",
+  "reason": "The whole period asked about is already in the file, so the answer is a sum over existing rows.",
+  "reading": "Top 3 CustomerIDs by total spend (sum of Quantity * Price) on invoices dated 2011-01-01 through 2011-11-24; rows without a CustomerID excluded.",
+  "answer": "1) 14646 (Netherlands) £258,833.12; 2) 18102 (UK) £220,051.07; 3) 17450 (UK) £181,979.50",
+  "value": [14646, 18102, 17450],
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

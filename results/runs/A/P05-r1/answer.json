@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'likely' and 'before 9 December 2011', which is after the last date in the data (2011-11-24)",
+  "reason": "The window 25 Nov to 8 Dec 2011 is not in the file, so whether each customer orders in it has to be forecast.",
+  "reading": "For each customer active in the past year, the probability they place at least one order (invoice) between 2011-11-25 and 2011-12-08 inclusive (14 days).",
+  "answer": "242 customers have a 50% or higher chance of ordering by 8 Dec 2011, and 48 of them are above 80%. The most likely are 14606, 17841, 14527, 15311, 14156, 13089, 14646, 14911, 13798 and 12971, all at 94-98%. In total, about 687 of the 4,325 active customers are expected to order.",
+  "value": ["14606", "17841", "14527", "15311", "14156", "13089", "14646", "14911", "13798", "12971", "13408", "16422", "15039", "17811", "14096", "12748", "17377", "13694", "18102", "16029"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability the customer places at least one order between 2011-11-25 and 2011-12-08",
+  "tabpfn_calls": 2
+}

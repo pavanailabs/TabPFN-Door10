@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"came in last week\" (past tense); the data runs to 2011-11-24, so today is 2011-11-25 and last week falls inside the data",
+  "reason": "The period asked about is already in the file, so the order count can be read directly from it.",
+  "reading": "Number of distinct invoices (orders) dated in the 7 days 2011-11-18 through 2011-11-24, the last 7 days in the data, before today (2011-11-25)."
+}

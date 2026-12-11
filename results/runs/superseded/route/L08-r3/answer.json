@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"in 2011\" while the data ends 2011-11-24; past tense \"did ... place\"",
+  "reason": "The data covers 2011-01-01 to 2011-11-24 but not 2011-11-25 to 2011-12-31, so 'in 2011' could mean invoices so far (a lookup) or the full calendar year (which would need a forecast for the last ~5 weeks).",
+  "reading": "Count the distinct invoices for CustomerID 12347 dated 2011-01-01 through 2011-11-24 (year to date as of the last day in the data). The past tense 'did place' points to what already happened. Say that Nov 25 to Dec 31 is not in the data."
+}

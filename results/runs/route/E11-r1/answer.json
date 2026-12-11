@@ -1,0 +1,7 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"bought from us in 2010\" and \"have not ordered at all in 2011\" (present perfect = so far); data covers 2009-12-01 to 2011-11-24",
+  "reason": "Both periods are in the file: 2010 fully, and 2011 up to today (2011-11-25), so the count of 2010 customers with no 2011 orders so far can be read straight from the data.",
+  "reading": "Count distinct non-null CustomerIDs with at least one invoice in calendar 2010 and no invoice from 2011-01-01 through 2011-11-24 (the last date in the data). It does not forecast whether they will order in the remaining days of 2011."
+}

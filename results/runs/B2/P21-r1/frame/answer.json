@@ -1,0 +1,41 @@
+{
+ "task": "classification",
+ "entity": "entity",
+ "scale": "none",
+ "predict_window": [
+  "2011-11-25",
+  "2011-12-08"
+ ],
+ "target": {
+  "type": "above_last_year"
+ },
+ "rows_predicted": 1,
+ "backtest": {
+  "origins": [
+   "2011-09-23",
+   "2011-09-30",
+   "2011-10-07",
+   "2011-10-14",
+   "2011-10-21",
+   "2011-10-28",
+   "2011-11-04",
+   "2011-11-11"
+  ],
+  "rows": 8,
+  "auc": null,
+  "accuracy_at_0.5": 0.5,
+  "brier": 0.3298,
+  "predicted_positives": 6.3,
+  "actual_positives": 4
+ },
+ "expected_positives": 0.3,
+ "top": [
+  {
+   "entity": "ALL",
+   "probability": 0.261,
+   "sum_same_window_last_year": 610155.5,
+   "sum_last_28d": 1332619.84
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

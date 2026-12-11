@@ -1,0 +1,18 @@
+{
+ "question": "Give me next week's expected units for each of the 100 products that sold the most over the last 28 days.",
+ "arm": "A",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 299.7,
+ "turns": 25,
+ "claude_cost_usd": 0.8357415999999999,
+ "tabpfn_tokens": 165275,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/A/P18-r1"
+}

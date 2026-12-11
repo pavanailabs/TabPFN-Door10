@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"so far in 2011\"; data runs to 2011-11-24, so 2011-01-01 to 2011-11-24 is fully in the file",
+  "reason": "The period asked about is already covered by the data, so the answer is a count of existing invoices.",
+  "reading": "Number of distinct invoices for CustomerID 12347 dated 2011-01-01 through 2011-11-24 (the last date in the data).",
+  "answer": "Customer 12347 has placed 5 invoices in 2011 so far (through 2011-11-24).",
+  "value": 5,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

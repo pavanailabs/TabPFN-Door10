@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "'will' + 'December' (Dec 2011 is after the data's last date, 2011-11-24); 'look like' names no measure",
+  "reason": "December 2011 is not in the data yet, so it has to be a forecast, but 'look like' doesn't say which measure (revenue, units, orders, customers) or whether it means the whole business or by product/country.",
+  "reading": "I read it as total revenue (sum of Quantity * Price) for the whole business from 2011-12-01 to 2011-12-31 (31 days), entity null, target amount, compared with December 2010. Revenue is the most useful single headline number; units and orders could be forecast the same way.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

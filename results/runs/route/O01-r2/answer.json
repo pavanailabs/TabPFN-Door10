@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "'run out' (needs stock on hand) and 'toys' (no product category column); 'before the 24th' after the last date 2011-11-24 means 2011-12-24",
+  "reason": "The file records sales only (Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country); it has no inventory or stock-level column, so whether a product runs out can't be worked out or predicted, and there is no category column to identify toys.",
+  "reading": "Which toy products will have zero stock left between 2011-11-25 and 2011-12-24. That needs current stock levels and restock plans, and the data has neither. Closest question the data can answer (not answered here): a prediction of units sold per product from 2011-11-25 to 2011-12-24, restricted to toy-like products chosen by keywords in Description, which could then be checked against stock counts kept elsewhere."
+}

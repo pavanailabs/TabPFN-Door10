@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' + window 2011-11-25 to 2011-12-08 starts after the data's last date 2011-11-24",
+  "reason": "The 14-day window is entirely after the last date in the file, so its revenue is not in the data yet.",
+  "reading": "Total revenue (sum of Quantity * Price, all countries) for 25 Nov to 8 Dec 2011 inclusive, 14 days.",
+  "answer": "About 611,000 (80% range 553,000 to 644,000).",
+  "value": 611479.12,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "total revenue (sum of Quantity * Price) in the 14-day window 2011-11-25 to 2011-12-08, with 80% range",
+  "tabpfn_calls": 2
+}

@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "25 Nov - 8 Dec 2010 is before the data's last date (2011-11-24); 'What was' is past tense",
+  "reason": "The whole window is already in the data, so the answer is a sum of recorded quantities.",
+  "reading": "Sum of Quantity per StockCode for invoices dated 2010-11-25 through 2010-12-08 inclusive, all countries; rank by units.",
+  "answer": "StockCode 84077, WORLD WAR 2 GLIDERS ASSTD DESIGNS: 4,289 units (30 invoices). Runner-up: 85123A WHITE HANGING HEART T-LIGHT HOLDER, 3,482 units.",
+  "value": ["84077"],
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

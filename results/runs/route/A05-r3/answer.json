@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"best customers\" with no metric and no period; no future words ('will', 'next') and no date after the data's last date (2011-11-24)",
+  "reason": "'Best' is undefined (revenue, order count, units) and no period is given, but every reasonable reading asks about purchases already recorded, so the most useful reading is a lookup ranking of customers by revenue.",
+  "reading": "Rank identified customers (non-null CustomerID) by total revenue (sum of Quantity * Price) over the whole data range, 2009-12-01 to 2011-11-24, and show order count (distinct Invoices) alongside. About 22% of rows have no CustomerID; those rows are excluded."
+}

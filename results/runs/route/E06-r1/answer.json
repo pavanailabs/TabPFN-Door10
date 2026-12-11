@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "'will we sell next week' (period after last date 2011-11-24) + product 'GOLDEN REINDEER SNOW GLOBE' not found in the data",
+  "reason": "The wording asks for a forecast, but no StockCode or Description matches GOLDEN REINDEER SNOW GLOBE (no 'SNOW GLOBE' or 'GOLDEN' items exist at all), so there is no sales history to forecast from.",
+  "reading": "Units (sum of Quantity) of GOLDEN REINDEER SNOW GLOBE for the 7 days 2011-11-25 to 2011-12-01. Closest answerable question: next-week units for an existing reindeer item, e.g. 23220 REINDEER HEART DECORATION GOLD, or for all reindeer-themed products combined.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

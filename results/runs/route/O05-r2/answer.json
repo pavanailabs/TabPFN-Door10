@@ -1,0 +1,7 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"which marketing email brought in\" - asks for a marketing cause; the file has no campaign, email or channel column",
+  "reason": "The data has only Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID and Country, so nothing ties an order to a marketing email, and the question asks for a cause rather than a count or forecast.",
+  "reading": "Attribute November 2011 orders (data runs through 2011-11-24) to a specific marketing email campaign. That needs campaign or email-send and click data, which this file does not have. Closest question the data can answer: how November 2011 orders were spread by day, product or country, e.g. whether orders spiked on particular dates."
+}

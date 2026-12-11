@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "\"going to beat\" (future) with data ending 2011-11-24; no window, measure, or 'Christmas decorations' category stated",
+  "reason": "The question asks about sales the file does not have yet: the rest of the 2011 Christmas season after 2011-11-24. But it doesn't say which window, which measure, or which products count as 'Christmas decorations' (the data has no category column), so it is ambiguous.",
+  "reading": "Products whose Description contains 'CHRISTMAS' or 'XMAS', all countries, revenue (Quantity * Price). Question read as: will revenue from 2011-11-25 to 2011-12-24 (30 days) be higher than the same window in 2010? This is a yes/no question (target above_last_year), with entity null or per-product rolled up. Other readings: units instead of revenue, or the full season total including sales already in the data."
+}

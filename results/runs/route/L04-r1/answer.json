@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"September 2011\" is a past period fully inside the data (2009-12-01 to 2011-11-24); \"placed\" is past tense",
+  "reason": "The whole of September 2011 is already in the file, so the count of distinct customers can be read directly from the data.",
+  "reading": "Count of distinct non-null CustomerID values with at least one invoice dated 2011-09-01 to 2011-09-30 (rows without a CustomerID excluded)."
+}

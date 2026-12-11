@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"sitting in the warehouse right now\" asks for stock on hand; the file has only sales lines (Invoice, StockCode, Description, Quantity sold, InvoiceDate, Price, CustomerID, Country), with no inventory, stock level or receipts column",
+  "reason": "Current warehouse stock needs inventory data (opening stock, goods received, stock counts), and none of that is in this sales-only file, so the number can't be looked up or predicted.",
+  "reading": "On-hand stock of hanging heart holders (e.g. WHITE HANGING HEART T-LIGHT HOLDER, StockCode 85123A) as of 2011-11-25, the day after the last date in the data. Closest question the data can answer: how many hanging heart holders were sold (units, by period) up to 2011-11-24, or how many will sell in an upcoming window.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

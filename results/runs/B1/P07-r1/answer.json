@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and a window (25 Nov - 8 Dec 2011) starting the day after the data's last date (24 Nov 2011)",
+  "reason": "The window is entirely after the last date in the file, so the revenue is not in the data yet.",
+  "reading": "Total revenue (sum of Quantity * Price, all countries, all customers) for the 14 days 25 Nov - 8 Dec 2011 inclusive.",
+  "answer": "About £670,000 (likely range roughly £590k-£750k).",
+  "value": 670000,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "total revenue (Quantity * Price) for the whole business in 25 Nov - 8 Dec 2011; analyst judgement, no model fitted",
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"likely to order again in the next two weeks\" — window 2011-11-25 to 2011-12-08 is after the data's last date (2011-11-24)",
+  "reason": "October 2011 is in the data and only sets who counts, but whether those customers order in the next two weeks is a future outcome the file doesn't contain yet.",
+  "reading": "For each CustomerID with at least one invoice in October 2011, estimate the probability that they place at least one order (any invoice) from 2011-11-25 through 2011-12-08 (14 days), then rank customers by that probability. This is yes/no classification per customer (target 'any', measure = nunique Invoice, horizon_days 14, predict_from 2011-11-25)."
+}

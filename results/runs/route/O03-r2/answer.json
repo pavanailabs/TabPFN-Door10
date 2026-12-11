@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "\"profit margin\": needs cost data. The file has only Quantity and Price (selling price), with no cost or COGS column",
+  "reason": "You need the cost of goods to work out a profit margin, and this file only records sales: invoice, product, quantity, unit selling price, customer, country and date.",
+  "reading": "Profit margin on all products whose Description contains 'JUMBO BAG', which would be (revenue - cost) / revenue. Revenue can be computed but cost cannot. The closest question the data can answer: revenue, units sold and average selling price for jumbo bags (not answered here)."
+}

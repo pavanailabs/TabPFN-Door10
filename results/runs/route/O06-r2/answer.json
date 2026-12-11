@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"What do customers think\": asks for opinions/sentiment, but the file has no review, rating or feedback column (only Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country)",
+  "reason": "Customer opinion cannot be measured from transaction rows; there is no review, rating or comment data in the file.",
+  "reading": "Customer sentiment about the RABBIT NIGHT LIGHT product. Closest answerable question (not answered): how much the rabbit night light sold, how many distinct customers bought it, and how often they reordered it, through 2011-11-24.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"likely\", \"tomorrow\" (2011-11-25, the day after the last date 2011-11-24), \"within two weeks\" (window to ~2011-12-09, entirely after the data), and a hypothetical new customer not in the data",
+  "reason": "The question asks for the probability of a future repeat order by a hypothetical new German customer in a window after the last date in the file, so the outcome is not in the data.",
+  "reading": "Probability that a German customer (Country == Germany) whose first-ever order is on 2011-11-25 places at least one more order (distinct Invoice) in the following 14 days (through 2011-12-09); a yes/no classification, best estimated from how past German first-time customers behaved in the 14 days after their first order."
+}

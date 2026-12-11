@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'how likely' and 'next two weeks': the window 2011-11-25 to 2011-12-08 starts after the data's last date, 2011-11-24",
+  "reason": "The question asks about orders in a period after the end of the file, so the answer is not in the data yet.",
+  "reading": "For each German customer with an order in the past 365 days (92 customers), the probability that they place at least one order (one or more invoices) between 2011-11-25 and 2011-12-08.",
+  "answer": "About 16 of the 92 active German customers are expected to order in the next two weeks. Customer 12569 is by far the most likely (91%). Next come 12621 (57%), 12500 (52%), 12720 (52%) and 12708 (51%). The median customer is at 14%, and 31 customers are below 10%. Treat the ranking as a rough guide: in the backtest it beat random ordering, but not by much.",
+  "value": ["12569", "12621", "12500", "12720", "12708", "12474", "12477", "12712", "13813", "12647", "12481", "12709", "12471", "12626", "12476"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability that the customer places at least one order between 2011-11-25 and 2011-12-08",
+  "tabpfn_calls": 0
+}

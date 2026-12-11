@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"18 to 24 December\" 2010 and past tense \"did we sell\"; the window falls before the data's last date of 2011-11-24 (the data covers 2009-12-01 to 2011-11-24)",
+  "reason": "The week asked about is already in the file, so the answer is the sum of Quantity for invoices dated 18 to 24 Dec 2010.",
+  "reading": "Total units sold = sum of Quantity for rows with InvoiceDate from 2010-12-18 00:00 to 2010-12-24 23:59, all countries and products."
+}

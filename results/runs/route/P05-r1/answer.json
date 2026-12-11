@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"likely to place another order\" and \"before 9 December 2011\", which is after the last date in the data (2011-11-24)",
+  "reason": "The period asked about (2011-11-25 to 2011-12-08) comes after the last invoice in the file, so whether each customer orders again is not in the data yet.",
+  "reading": "For each known CustomerID, the probability of at least one order (distinct Invoice) from 2011-11-25 through 2011-12-08 (a 14-day window starting the day after the last date). This is a yes/no classification per customer (target 'any'), and the answer is the customers ranked by that probability."
+}

@@ -1,0 +1,12 @@
+{
+ "data": "retail_to_2011-11-24.csv",
+ "time_col": "InvoiceDate",
+ "entity": null,
+ "measure": {"agg": "sum", "expr": "Quantity * Price"},
+ "horizon_days": 14,
+ "predict_from": "2011-11-25",
+ "target": {"type": "above_last_year"},
+ "distinct_cols": ["Invoice", "CustomerID", "StockCode"],
+ "mean_cols": ["Price", "Quantity"],
+ "backtest": true
+}

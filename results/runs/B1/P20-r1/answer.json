@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and 'next two weeks'; data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is not in the file",
+  "reason": "The question asks about sales in a window after the last date in the data.",
+  "reading": "Top 5 StockCodes by units sold (sum of Quantity) to customers in the Netherlands, 2011-11-25 to 2011-12-08 (14 days).",
+  "answer": "1) 22492 MINI PAINT SET VINTAGE, 2) 23084 RABBIT NIGHT LIGHT, 3) 22629 SPACEBOY LUNCH BOX, 4) 22630 DOLLY GIRL LUNCH BOX, 5) 22326 ROUND SNACK BOXES SET OF4 WOODLAND. This is a judgement-based forecast with low certainty, because almost all Dutch sales come from one wholesale customer who orders in large, irregular lots.",
+  "value": ["22492", "23084", "22629", "22630", "22326"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "judgement estimate of units sold in the Netherlands, 2011-11-25 to 2011-12-08 (expected value: reorder chance x typical lot size)",
+  "tabpfn_calls": 0
+}

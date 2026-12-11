@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and 'next two weeks': 2011-11-25 to 2011-12-08, after the last date in the data (2011-11-24)",
+  "reason": "The two-week window starts after the last date in the file, so the sales are not in the data yet.",
+  "reading": "Top 5 StockCodes by units sold (sum of Quantity) to customers in the Netherlands from 2011-11-25 to 2011-12-08 inclusive.",
+  "answer": "Expected top 5 in the Netherlands, 25 Nov to 8 Dec 2011: 22629 SPACEBOY LUNCH BOX (~138 units), 22630 DOLLY GIRL LUNCH BOX (~125), 23084 RABBIT NIGHT LIGHT (~90), 22326 ROUND SNACK BOXES SET OF4 WOODLAND (~82), 21212 PACK OF 72 RETROSPOT CAKE CASES (~77). Low confidence: in the backtest it got none of the true top 5.",
+  "value": ["22629", "22630", "23084", "22326", "21212"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "predicted units (sum of Quantity) sold in the Netherlands per StockCode from 2011-11-25 to 2011-12-08, with an 80% range",
+  "tabpfn_calls": 2
+}

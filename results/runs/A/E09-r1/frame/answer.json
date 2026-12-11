@@ -1,0 +1,20 @@
+{
+ "ratio_vs_last_year": 0.9636010935379214,
+ "ref_window_last_year": 671641.61,
+ "march_2011_calendar": 689833.51,
+ "forecast": 647194.5898615702,
+ "low80": 536747.6035399055,
+ "high80": 768884.2355354949,
+ "alt_last_year_x_91d_growth": 707330.2994937613,
+ "alt_same_as_last_year": 671641.61,
+ "backtest_mape": {
+  "tabpfn": 0.06623402362016312,
+  "same_as_last_year": 0.058276677882442916,
+  "last_year_x_91d_growth": 0.07789291396668827,
+  "last_year_x_28d_growth": 0.09932772803567519
+ },
+ "best_in_backtest": "same_as_last_year",
+ "yoy_91d": 1.0531365075695076,
+ "yoy_28d": 1.021803000755951,
+ "last_28d": 1332619.84
+}

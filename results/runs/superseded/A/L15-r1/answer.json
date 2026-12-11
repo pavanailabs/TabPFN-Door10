@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"spent ... in 2011\" (past tense); 2011 is in the data only up to 2011-11-24",
+  "reason": "2011 is mostly in the file, but December 2011 is not, so the question could mean year-to-date (lookup) or full year (needs a forecast); the past-tense 'spent' points to what has been recorded.",
+  "reading": "Top 3 customers by revenue (Quantity * Price) from 2011-01-01 to 2011-11-24, excluding rows with no CustomerID.",
+  "answer": "14646 (Netherlands, 258,833.12), 18102 (UK, 220,051.07), 17450 (UK, 181,979.50). This covers 2011 up to 24 Nov.",
+  "value": [14646, 18102, 17450],
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

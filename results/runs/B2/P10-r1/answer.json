@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will spend' and 'next two weeks': the window is 2011-11-25 to 2011-12-08, which comes after the last date in the data (2011-11-24)",
+  "reason": "The spending window has not happened yet in the data, so it has to be forecast.",
+  "reading": "Revenue (Quantity * Price) per CustomerID from 2011-11-25 to 2011-12-08 (14 days). Rows with no CustomerID are left out. Customers are ranked by forecast spend.",
+  "answer": "Top 10 forecast spenders: 18102, 17450, 14298, 14646, 12415, 16333, 16029, 14156, 14911, 13777. 18102 and 17450 lead with about 17,500-17,800 each. In the backtest, 4 of the model's top 10 were in the true top 10.",
+  "value": ["18102", "17450", "14298", "14646", "12415", "16333", "16029", "14156", "14911", "13777"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast spend (sum of Quantity * Price) per customer from 2011-11-25 to 2011-12-08, from a scikit-learn gradient boosting model (TabPFN was not available)",
+  "tabpfn_calls": 0
+}

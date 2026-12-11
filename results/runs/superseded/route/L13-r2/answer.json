@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"What was ... in 2011\" (past tense); 2011 is in the data, which runs to 2011-11-24",
+  "reason": "The question asks for an average of the Price column over a period the file already covers, so the answer comes from existing rows rather than a forecast.",
+  "reading": "Average Price over rows with Description 'JUMBO BAG RED RETROSPOT' and InvoiceDate in 2011, i.e. 2011-01-01 to 2011-11-24 (the last date in the data). The remaining 2011 days are not in the file, so this is year-to-date."
+}

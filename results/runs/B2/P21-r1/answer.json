@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' + 'next two weeks' = 2011-11-25..2011-12-08, after the last date in the data (2011-11-24)",
+  "reason": "The window asked about is after the end of the data, so its revenue has to be forecast.",
+  "reading": "Will total revenue (sum of Quantity * Price, all countries) for 2011-11-25 to 2011-12-08 exceed revenue for the same 14-day window in 2010?",
+  "answer": "Probably not, but it is close to a toss-up. The model gives a 26% chance of beating last year (about £610k). Its backtest was weak (4 of 8 right), and the last 28 days ran about 6% above last year.",
+  "value": false,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability that whole-business revenue in the 14-day window beats the same window last year",
+  "tabpfn_calls": 0
+}

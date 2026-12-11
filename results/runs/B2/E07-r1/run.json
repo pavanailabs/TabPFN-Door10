@@ -1,0 +1,20 @@
+{
+ "question": "How many units of the IVORY RETRO KITCHEN WALL CLOCK will we sell over the next two weeks?",
+ "arm": "B2",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 715.9,
+ "turns": 5,
+ "claude_cost_usd": 0.40579779999999993,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [
+  "/private/tmp/claude-501/-private-var-folders-pb-lbk918216hz8p4vsspfc3fj40000gn-T-tinsel-i78rsn6i/a97e8728-36ed-4b8a-9c24-090ab01236d5/tasks/b7gx0xk52.output",
+  "/private/tmp/claude-501/-private-var-folders-pb-lbk918216hz8p4vsspfc3fj40000gn-T-tinsel-i78rsn6i/a97e8728-36ed-4b8a-9c24-090ab01236d5/tasks/b7gx0xk52.output;",
+  "/tmp/gbm_fit.py"
+ ],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/B2/E07-r1"
+}

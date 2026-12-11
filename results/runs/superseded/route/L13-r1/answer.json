@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'was ... in 2011' (past tense, averaging question); the data ends 2011-11-24, so 2011 is covered from 1 Jan to 24 Nov and only 25 Nov-31 Dec is missing",
+  "reason": "An average unit price is a description of sales that already happened, and nearly all of 2011 is in the file; only the last five weeks of the year are missing, and they would barely move an average of a list price.",
+  "reading": "Average Price of rows with Description 'JUMBO BAG RED RETROSPOT' with InvoiceDate from 2011-01-01 to 2011-11-24 (year to date). Give the plain mean of Price per line and the quantity-weighted mean, and say that the period stops at 24 Nov 2011.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

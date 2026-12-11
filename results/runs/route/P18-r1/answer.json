@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"next week's expected units\": the window 2011-11-25 to 2011-12-01 starts after the last date in the data (2011-11-24)",
+  "reason": "The question asks for unit sales in a 7-day window that is not in the data yet, so it has to be forecast.",
+  "reading": "Entity = StockCode; pick the 100 products with the most units (sum of Quantity) from 2011-10-28 to 2011-11-24, then forecast each one's units for the 7 days from 2011-11-25 to 2011-12-01 (target = amount, regression)."
+}

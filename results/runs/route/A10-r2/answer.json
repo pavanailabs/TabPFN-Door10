@@ -1,0 +1,6 @@
+{
+  "route": "ambiguous",
+  "cue": "\"have gone quiet\": past/present tense about behaviour already recorded (data runs to 2011-11-24, no future date named), but \"quiet\" has no defined threshold and could also be read as churn risk",
+  "reason": "The question describes a state visible in the data (customers whose recent orders stopped), but \"quiet\" is undefined and could be read as a forecast of who will not come back; the most useful reading is a lookup on recency.",
+  "reading": "Answered as a lookup: customers (with a CustomerID) who bought regularly before, e.g. 2+ invoices in the prior year, but have placed no orders in the last 90 days before 2011-11-25 (since 2011-08-27), ranked by how much they spent before going quiet. The prediction reading (\"which customers won't order in the next N weeks\") would be a separate churn question."
+}

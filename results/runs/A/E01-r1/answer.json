@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "'yesterday' = 2011-11-24, the last date in the data (today is taken as 2011-11-25)",
+  "reason": "Yesterday is the last day in the file, so its revenue is already recorded.",
+  "reading": "Total revenue (sum of Quantity * Price) across all invoices dated 2011-11-24, all countries.",
+  "answer": "£48,737.60 in revenue on 2011-11-24 (112 invoices, 3,637 line items).",
+  "value": 48737.6,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

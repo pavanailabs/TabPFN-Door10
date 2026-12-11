@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will order\" and the window 25 Nov - 8 Dec 2011, which starts the day after the data's last date (2011-11-24)",
+  "reason": "The whole window lies after the last date in the file, so the customer orders it asks about are not in the data yet.",
+  "reading": "Forecast the number of distinct CustomerIDs (non-missing) placing at least one order in the 14-day window 2011-11-25 to 2011-12-08, all countries."
+}

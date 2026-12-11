@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will ... over the next two weeks'; data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is not in the file",
+  "reason": "The question asks about future French sales after the last date in the data.",
+  "reading": "Units (sum of Quantity) bought by customers with Country == 'France', per StockCode, from 2011-11-25 to 2011-12-08 (14 days), top 10.",
+  "answer": "Forecast top 10 by units: 23084 Rabbit Night Light (~515), 22492 Mini Paint Set Vintage (~107), 21731 Red Toadstool LED Night Light (~91), 84879 Assorted Colour Bird Ornament (~84), 21212 Pack of 72 Retrospot Cake Cases (~73), 22554 Plasters in Tin Woodland Animals (~69), 21086 Set/6 Red Spotty Paper Cups (~68), 21080 Set/20 Red Retrospot Paper Napkins (~65), 21094 Set/6 Red Spotty Paper Plates (~63), 22556 Plasters in Tin Circus Parade (~61).",
+  "value": ["23084", "22492", "21731", "84879", "21212", "22554", "21086", "21080", "21094", "22556"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast units bought by French customers per StockCode from 2011-11-25 to 2011-12-08, with 80% range",
+  "tabpfn_calls": 2
+}

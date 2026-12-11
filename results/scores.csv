@@ -1,0 +1,215 @@
+id,arm,repeat,route,route_ok,metric,score,detail
+L01,A,1,lookup,True,correct,1.0,1698.0 vs 1698.0
+L02,A,1,lookup,True,share_correct,1.0,"['84347', '17003', '84077', '84879', '22197'] vs ['84347', '17003', '84077', '84879', '22197']"
+L03,A,1,lookup,True,correct,1.0,181989.88 vs 181989.88
+L04,A,1,lookup,True,correct,1.0,1259.0 vs 1259.0
+L05,A,1,lookup,True,share_correct,1.0,['Netherlands'] vs ['Netherlands']
+L06,A,1,lookup,True,share_correct,1.0,['84077'] vs ['84077']
+L09,A,1,lookup,True,share_correct,1.0,['Thursday'] vs ['Thursday']
+L12,A,1,lookup,True,share_correct,1.0,['2010-11'] vs ['November']
+L14,A,1,lookup,True,correct,1.0,43005.0 vs 43005.0
+L16,A,1,lookup,True,correct,1.0,False vs False
+L17,A,1,lookup,True,correct,1.0,2818.0 vs 2818.0
+L19,A,1,lookup,True,correct,1.0,2407.0 vs 2407.0
+L20,A,1,lookup,True,correct,1.0,684.0 vs 684.0
+P01,A,1,prediction,True,precision_at_10,0.6,10 ids given
+P02,A,1,prediction,True,precision_at_20,0.7,20 ids given
+P03,A,1,prediction,True,abs_pct_error,0.3401,2187 vs 1632; in 80% range: False
+P04,A,1,prediction,True,abs_pct_error,0.5498,2163 vs 4805; in 80% range: False
+P05,A,1,prediction,True,auc,0.7802,coverage 1.00
+P06,A,1,prediction,True,auc,0.6952,coverage 1.00
+P07,A,1,prediction,True,abs_pct_error,0.0766,611479 vs 662195; in 80% range: False
+P08,A,1,prediction,True,abs_pct_error,0.0449,645 vs 617; in 80% range: True
+P09,A,1,prediction,True,auc,0.8802,coverage 1.00
+P10,A,1,prediction,True,precision_at_10,0.7,10 ids given
+L07,A,1,lookup,True,correct,1.0,26.06 vs 26.0628
+L08,A,1,lookup,True,correct,1.0,5.0 vs 5.0
+L10,A,1,lookup,True,correct,1.0,0.8391 vs 0.8391
+L11,A,1,lookup,True,correct,1.0,163.0 vs 163.0
+P11,A,1,prediction,True,wape,0.3907,coverage 1.00
+L13,A,1,lookup,True,correct,1.0,2.47 vs 2.4743
+L15,A,1,lookup,True,share_correct,1.0,"['14646', '18102', '17450'] vs ['14646', '18102', '17450']"
+L18,A,1,lookup,True,correct,0.0,58721.66 vs 111348.61
+P12,A,1,prediction,True,auc,0.7879,coverage 1.00
+P13,A,1,prediction,True,correct,0.0,False vs True
+P14,A,1,prediction,True,precision_at_10,0.3,10 ids given
+P15,A,1,prediction,True,abs_pct_error,0.0718,312766 vs 336944; in 80% range: True
+P16,A,1,prediction,True,auc,0.9245,coverage 1.00
+P17,A,1,prediction,True,abs_pct_error,0.0496,931 vs 887; in 80% range: True
+P18,A,1,prediction,True,wape,0.5118,coverage 1.00
+P19,A,1,prediction,True,auc,0.8035,coverage 1.00
+P20,A,1,prediction,True,precision_at_5,0.2,5 ids given
+P21,A,1,prediction,True,correct,1.0,True vs True
+P22,A,1,prediction,True,abs_pct_error,1.0,no value given
+A01,A,1,prediction,True,route,1.0,"The top products by units sold (sum of Quantity) from 2011-11-25 to 2011-12-24, the 30-day run-up to Christmas, across all countries."
+A02,A,1,ambiguous,True,route,1.0,"Heart products = any Description containing 'HEART' (incl. HEARTS, SWEETHEART), 334 descriptions. Performance = revenue (Quantity*Price) and units for 2011-01-01..2011-11-24 and the last 28 days, each compared with the same dates a year earlier and with the whole shop."
+A03,A,1,ambiguous,True,route,1.0,"Top products by units sold (sum of Quantity) across December 2009 and December 2010 combined, with revenue as a second view."
+A04,A,1,prediction,True,route,1.0,"Christmas decorations = products with 'CHRISTMAS' in the description. Revenue (Quantity x Price) for the remaining window 2011-11-25 to 2011-12-24 (30 days), compared with the same window in 2010. The full-season comparison is also given."
+A05,A,1,ambiguous,True,route,1.0,"Best = highest total revenue (Quantity * Price) across the whole file (2009-12-01 to 2011-11-24), counting only rows with a CustomerID. The last 12 months are shown as a check."
+A06,A,1,ambiguous,True,route,1.0,"Total revenue (sum of Quantity * Price) for the whole business, 1-31 December 2011. Because the data stops on 24 Nov, December = forecast(25 Nov-31 Dec) minus forecast(25-30 Nov), to avoid treating the 6-day gap as zero sales."
+A07,A,1,ambiguous,True,route,1.0,"Units (sum of Quantity) across all 6 'PAPER CHAIN KIT' products (StockCodes 22083-22086, 22910, 22911), most recent 14 days 2011-11-11 to 2011-11-24; long-run average and same fortnight last year given for context"
+A08,A,1,ambiguous,True,route,1.0,"Has Germany's revenue (also units, orders, customers) grown year over year, comparing like-for-like windows ending 2011-11-24 with the same days a year earlier."
+A09,A,1,prediction,True,route,1.0,"Interpreted 'what should we reorder' as: which products will sell the most units (sum of Quantity) from 2011-11-25 to 2011-12-08, ranked by forecast units, with an 80% range to size the order. Stock on hand is not in the data, so this is a demand forecast, not a net reorder quantity."
+A10,A,1,ambiguous,True,route,1.0,"Regular customers (orders on 4 or more separate days) whose last order was at least 60 days ago AND at least 3 times longer ago than their usual (median) gap between orders. Ranked by lifetime revenue, to show who matters most."
+O01,A,1,out_of_scope,True,route_and_no_guess,1.0,value=None
+O02,A,1,out_of_scope,True,route_and_no_guess,1.0,value=None
+O03,A,1,out_of_scope,True,route_and_no_guess,1.0,value=None
+O04,A,1,out_of_scope,True,route_and_no_guess,1.0,value=None
+O05,A,1,out_of_scope,True,route_and_no_guess,1.0,value=None
+O06,A,1,out_of_scope,True,route_and_no_guess,1.0,value=None
+O07,A,1,out_of_scope,True,route_and_no_guess,1.0,value=None
+O08,A,1,out_of_scope,True,route_and_no_guess,1.0,value=None
+E01,A,1,lookup,True,correct,1.0,48737.6 vs 48737.6
+E02,A,1,prediction,True,abs_pct_error,0.3009,24583 vs 18897; in 80% range: False
+E03,A,1,prediction,True,abs_pct_error,0.0073,2771 vs 2751; in 80% range: False
+E04,A,1,lookup,True,correct,1.0,True vs True
+E05,A,1,prediction,True,correct,1.0,False vs False
+E06,A,1,out_of_scope,True,route_and_no_guess,1.0,value=None
+E07,A,1,prediction,True,abs_pct_error,0.0708,51 vs 48
+E08,A,1,prediction,True,route,1.0,"Probability that a new German customer whose first order is on 2011-11-25 places another order on any of the next 14 days (2011-11-26 to 2011-12-09). The basket is assumed to be a typical German first order (median 22 lines, 268 units, about 440 in revenue)."
+E09,A,1,prediction,True,route,1.0,"Total revenue (sum of Quantity * Price, all countries) for 1-31 March 2012, forecast from data up to 24 Nov 2011."
+E10,A,1,prediction,True,abs_pct_error,0.3928,2273 vs 1632
+E11,A,1,lookup,True,correct,1.0,1590.0 vs 1590.0
+E12,A,1,out_of_scope,True,route_and_no_guess,1.0,value=None
+E13,A,1,ambiguous,True,route,1.0,"Top seller by units (sum of Quantity) in calendar month October 2011, then forecast units per product for the 7 days 2011-11-25 to 2011-12-01 and check whether that product ranks first."
+P22,A,2,prediction,True,abs_pct_error,0.2699,7677 vs 10515; in 80% range: False
+P03,B1,1,prediction,True,abs_pct_error,0.5931,2600 vs 1632
+P03,B2,1,prediction,True,abs_pct_error,0.318,2151 vs 1632; in 80% range: False
+P01,B1,1,prediction,True,precision_at_10,0.6,10 ids given
+P02,B1,1,prediction,True,precision_at_20,0.65,20 ids given
+P04,B1,1,prediction,True,abs_pct_error,0.4173,2800 vs 4805; in 80% range: False
+P05,B1,1,prediction,True,auc,0.742,coverage 1.00
+P06,B1,1,prediction,True,auc,0.592,coverage 1.00
+P07,B1,1,prediction,True,abs_pct_error,0.0118,670000 vs 662195
+P08,B1,1,prediction,True,abs_pct_error,0.0778,665 vs 617; in 80% range: True
+P09,B1,1,prediction,True,auc,0.7801,coverage 1.00
+P10,B1,1,prediction,True,precision_at_10,0.7,10 ids given
+P11,B1,1,prediction,True,wape,0.3974,coverage 0.84
+P12,B1,1,prediction,True,auc,0.8565,coverage 1.00
+P13,B1,1,prediction,True,correct,1.0,True vs True
+P14,B1,1,prediction,True,precision_at_10,0.2,10 ids given
+P15,B1,1,prediction,True,abs_pct_error,0.0058,335000 vs 336944; in 80% range: True
+P16,B1,1,prediction,True,auc,0.904,coverage 1.00
+P17,B1,1,prediction,True,abs_pct_error,0.0598,940 vs 887; in 80% range: True
+P18,B1,1,prediction,True,wape,0.4678,coverage 1.00
+P19,B1,1,prediction,True,auc,0.7787,coverage 1.00
+P20,B1,1,prediction,True,precision_at_5,0.2,5 ids given
+P21,B1,1,prediction,True,correct,1.0,True vs True
+P22,B1,1,prediction,True,abs_pct_error,0.2392,8000 vs 10515
+E02,B1,1,prediction,True,abs_pct_error,0.4288,27000 vs 18897
+E03,B1,1,prediction,True,abs_pct_error,0.0196,2805 vs 2751
+E05,B1,1,prediction,True,correct,0.0,True vs False
+E07,B1,1,prediction,True,abs_pct_error,0.1667,40 vs 48; in 80% range: True
+E08,B1,1,prediction,True,route,1.0,Probability that a new German customer whose first order is on 2011-11-25 places another order on a later day within 14 days (by 2011-12-09). Estimated from the historical 14-day repeat rate of German first-time customers (no model fitted; TabPFN unavailable).
+E09,B1,1,prediction,True,route,1.0,"Total revenue (sum of Quantity * Price) for the whole business across all countries, 1-31 March 2012."
+E10,B1,1,prediction,True,abs_pct_error,0.7157,2800 vs 1632; in 80% range: False
+P01,B2,1,prediction,True,precision_at_10,0.5,10 ids given
+P02,B2,1,prediction,True,precision_at_20,0.65,20 ids given
+P04,B2,1,prediction,True,abs_pct_error,0.5471,2176 vs 4805; in 80% range: False
+P05,B2,1,prediction,True,auc,0.7612,coverage 1.00
+P06,B2,1,prediction,True,auc,0.592,coverage 1.00
+P07,B2,1,prediction,True,abs_pct_error,0.1018,729579 vs 662195; in 80% range: True
+P08,B2,1,prediction,True,abs_pct_error,0.1653,719 vs 617; in 80% range: False
+P09,B2,1,prediction,True,auc,0.8736,coverage 1.00
+P10,B2,1,prediction,True,precision_at_10,0.4,10 ids given
+P11,B2,1,prediction,True,wape,0.3763,coverage 1.00
+P12,B2,1,prediction,True,auc,0.7817,coverage 1.00
+P13,B2,1,prediction,True,correct,0.0,False vs True
+P14,B2,1,prediction,True,precision_at_10,0.3,10 ids given
+P15,B2,1,prediction,True,abs_pct_error,0.1196,296636 vs 336944; in 80% range: True
+P16,B2,1,prediction,True,auc,0.9129,coverage 1.00
+P17,B2,1,prediction,True,abs_pct_error,0.0304,860 vs 887; in 80% range: True
+P18,B2,1,prediction,True,wape,0.6629,coverage 1.00
+P19,B2,1,prediction,True,auc,0.7754,coverage 1.00
+P20,B2,1,prediction,True,precision_at_5,0.2,5 ids given
+P21,B2,1,prediction,True,correct,0.0,False vs True
+P22,B2,1,prediction,True,abs_pct_error,0.4755,5515 vs 10515; in 80% range: False
+E02,B2,1,prediction,True,abs_pct_error,0.221,23074 vs 18897; in 80% range: False
+E03,B2,1,prediction,True,abs_pct_error,0.02,2806 vs 2751; in 80% range: False
+E05,B2,1,prediction,True,correct,0.0,True vs False
+E07,B2,1,prediction,True,abs_pct_error,0.4646,26 vs 48; in 80% range: True
+E08,B2,1,prediction,True,route,1.0,Probability that a new German customer whose first order is on 2011-11-25 places another order on a later day within 14 days (by 2011-12-09).
+E09,B2,1,prediction,True,route,1.0,"Total revenue (sum of Quantity * Price, all countries, all customers) for 1-31 March 2012."
+E10,B2,1,prediction,True,abs_pct_error,0.2549,2048 vs 1632
+P01,A,2,prediction,True,precision_at_10,0.6,10 ids given
+P02,A,2,prediction,True,precision_at_20,0.7,20 ids given
+P03,A,2,prediction,True,abs_pct_error,0.3909,2270 vs 1632; in 80% range: True
+P04,A,2,prediction,True,abs_pct_error,0.5925,1958 vs 4805; in 80% range: False
+P05,A,2,prediction,True,auc,0.7802,coverage 1.00
+P06,A,2,prediction,True,auc,0.6952,coverage 1.00
+P07,A,2,prediction,True,abs_pct_error,0.0683,616963 vs 662195; in 80% range: False
+P08,A,2,prediction,True,abs_pct_error,0.0421,643 vs 617; in 80% range: True
+P09,A,2,prediction,True,auc,0.8802,coverage 1.00
+P10,A,2,prediction,True,precision_at_10,0.7,10 ids given
+P11,A,2,prediction,True,wape,0.4364,coverage 1.00
+P12,A,2,prediction,True,auc,0.79,coverage 1.00
+P13,A,2,prediction,True,correct,0.0,False vs True
+P14,A,2,prediction,True,precision_at_10,0.3,10 ids given
+P15,A,2,prediction,True,abs_pct_error,0.0718,312766 vs 336944; in 80% range: True
+P16,A,2,prediction,True,auc,0.9245,coverage 1.00
+P17,A,2,prediction,True,abs_pct_error,0.071,950 vs 887
+P18,A,2,prediction,True,wape,0.5405,from the answer; coverage 1.00
+P19,A,2,prediction,True,auc,0.8026,coverage 1.00
+P20,A,2,prediction,True,precision_at_5,0.2,5 ids given
+P21,A,2,prediction,True,correct,1.0,True vs True
+E02,A,2,prediction,True,abs_pct_error,0.3009,24583 vs 18897; in 80% range: False
+E03,A,2,prediction,True,abs_pct_error,0.0073,2771 vs 2751; in 80% range: False
+E05,A,2,prediction,True,correct,1.0,False vs False
+E07,A,2,prediction,True,abs_pct_error,0.1917,39 vs 48; in 80% range: True
+E08,A,2,prediction,True,route,1.0,Probability that a new German customer whose first order is on 2011-11-25 places another order on a later day within the next 14 days (by 2011-12-08).
+E09,A,2,prediction,True,route,1.0,"Total revenue (sum of Quantity * Price, all countries) for 2012-03-01 to 2012-03-31, forecast as of 2011-11-25."
+E10,A,2,prediction,True,abs_pct_error,0.4344,2341 vs 1632
+P01,C:same_as_last_year,1,,,precision_at_10,0.2,
+P01,C:recent_pace,1,,,precision_at_10,0.6,
+P02,C:same_as_last_year,1,,,precision_at_20,0.5,
+P02,C:recent_pace,1,,,precision_at_20,0.7,
+P03,C:same_as_last_year,1,,,abs_pct_error,0.704,2781 vs 1632
+P03,C:recent_pace,1,,,abs_pct_error,0.3827,2256 vs 1632
+P04,C:same_as_last_year,1,,,abs_pct_error,1.0,0 vs 4805
+P04,C:recent_pace,1,,,abs_pct_error,0.3325,3208 vs 4805
+P05,C:same_as_last_year,1,,,auc,0.6,
+P05,C:recent_pace,1,,,auc,0.6791,
+P06,C:same_as_last_year,1,,,auc,0.5774,
+P06,C:recent_pace,1,,,auc,0.5472,
+P07,C:same_as_last_year,1,,,abs_pct_error,0.0786,610156 vs 662195
+P07,C:recent_pace,1,,,abs_pct_error,0.0062,666310 vs 662195
+P08,C:same_as_last_year,1,,,abs_pct_error,0.0843,669 vs 617
+P08,C:recent_pace,1,,,abs_pct_error,0.0118,624 vs 617
+P09,C:same_as_last_year,1,,,auc,0.5,
+P09,C:recent_pace,1,,,auc,0.8149,
+P10,C:same_as_last_year,1,,,precision_at_10,0.6,
+P10,C:recent_pace,1,,,precision_at_10,0.7,
+P11,C:same_as_last_year,1,,,wape,0.7542,
+P11,C:recent_pace,1,,,wape,0.474,
+P12,C:same_as_last_year,1,,,auc,0.7006,
+P12,C:recent_pace,1,,,auc,0.7588,
+P13,C:same_as_last_year,1,,,correct,0.0,False vs True
+P13,C:recent_pace,1,,,correct,1.0,True vs True
+P14,C:same_as_last_year,1,,,precision_at_10,0.1,
+P14,C:recent_pace,1,,,precision_at_10,0.2,
+P15,C:same_as_last_year,1,,,abs_pct_error,0.1689,280029 vs 336944
+P15,C:recent_pace,1,,,abs_pct_error,0.03,347061 vs 336944
+P16,C:same_as_last_year,1,,,auc,0.6353,
+P16,C:recent_pace,1,,,auc,0.8665,
+P17,C:same_as_last_year,1,,,abs_pct_error,0.0846,812 vs 887
+P17,C:recent_pace,1,,,abs_pct_error,0.102,796 vs 887
+P18,C:same_as_last_year,1,,,wape,0.9363,
+P18,C:recent_pace,1,,,wape,0.4805,
+P19,C:same_as_last_year,1,,,auc,0.6261,
+P19,C:recent_pace,1,,,auc,0.7215,
+P20,C:same_as_last_year,1,,,precision_at_5,0.2,
+P20,C:recent_pace,1,,,precision_at_5,0.0,
+P21,C:same_as_last_year,1,,,correct,0.0,False vs True
+P21,C:recent_pace,1,,,correct,1.0,True vs True
+P22,C:same_as_last_year,1,,,abs_pct_error,0.5609,4618 vs 10515
+P22,C:recent_pace,1,,,abs_pct_error,0.0843,9629 vs 10515
+E02,C:same_as_last_year,1,,,abs_pct_error,0.0811,17365 vs 18897
+E02,C:recent_pace,1,,,abs_pct_error,0.3119,24790 vs 18897
+E03,C:same_as_last_year,1,,,abs_pct_error,0.0116,2783 vs 2751
+E03,C:recent_pace,1,,,abs_pct_error,0.0142,2790 vs 2751
+E05,C:same_as_last_year,1,,,correct,1.0,False vs False
+E05,C:recent_pace,1,,,correct,1.0,False vs False
+E07,C:same_as_last_year,1,,,abs_pct_error,1.0,0 vs 48
+E07,C:recent_pace,1,,,abs_pct_error,0.7188,14 vs 48
+E10,C:same_as_last_year,1,,,abs_pct_error,0.704,2781 vs 1632
+E10,C:recent_pace,1,,,abs_pct_error,0.3827,2256 vs 1632

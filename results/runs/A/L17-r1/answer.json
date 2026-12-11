@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "'so far this month' = 2011-11-01 to 2011-11-24; data ends 2011-11-24",
+  "reason": "The whole period asked about (1-24 November 2011) is already in the data.",
+  "reading": "Count of distinct StockCodes on sales lines dated 2011-11-01 through 2011-11-24 (today taken as 2011-11-25).",
+  "answer": "2,818 different products (distinct StockCodes) sold from 1 to 24 November 2011.",
+  "value": 2818,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

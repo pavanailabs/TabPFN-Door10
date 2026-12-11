@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' + 'next two weeks'; data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is not in the file",
+  "reason": "The two weeks asked about come after the last date in the data, so the outcome has to be forecast.",
+  "reading": "Total revenue (sum of Quantity * Price, all countries) for 2011-11-25..2011-12-08 vs the same 14 days in 2010 (2010-11-25..2010-12-08, revenue 610,155.50).",
+  "answer": "Probably yes, but only slightly more likely than not: 62% chance that revenue for 25 Nov to 8 Dec 2011 beats last year's 610,155.50. In the backtest the method got 4 of 8 recent weeks right, so treat this as a weak lean.",
+  "value": true,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability that total revenue in 2011-11-25..2011-12-08 exceeds revenue in the same 14 days of 2010",
+  "tabpfn_calls": 2
+}

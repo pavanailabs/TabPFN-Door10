@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will we sell\" + \"next two weeks\": the window 2011-11-25 to 2011-12-08 starts after the data's last date (2011-11-24)",
+  "reason": "The question asks for unit sales in a 14-day window that falls entirely after the last date in the file, so the answer is not in the data yet.",
+  "reading": "For each product whose Description contains 'CHRISTMAS', forecast units sold (sum of Quantity) from 2011-11-25 through 2011-12-08 (horizon 14 days); entity = StockCode, measure = units, target = amount (regression), filtered to Description containing CHRISTMAS."
+}

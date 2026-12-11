@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "'next two weeks' = 2011-11-25 to 2011-12-08, after the data's last date 2011-11-24; 'reorder' implies stock levels, which the file does not contain",
+  "reason": "The window is after the last date in the file, so demand has to be forecast; but a reorder decision also needs stock on hand and lead times, which the data lacks, so the question can only be answered as a demand forecast.",
+  "reading": "Forecast units sold per product (StockCode, sum of Quantity) for the 14 days 2011-11-25 to 2011-12-08 and rank the products with the highest expected demand as reorder candidates; the user must compare these against their own stock levels."
+}

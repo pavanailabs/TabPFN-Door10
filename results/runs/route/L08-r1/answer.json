@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"placed so far in 2011\" — past tense, period 2011-01-01 to 2011-11-24 is fully inside the data (last date 2011-11-24)",
+  "reason": "The question counts invoices already recorded in the file; nothing after the last date is asked about.",
+  "reading": "Number of distinct Invoice values for CustomerID 12347 with InvoiceDate from 2011-01-01 through 2011-11-24 (today = 2011-11-25)."
+}

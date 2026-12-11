@@ -1,0 +1,4 @@
+scenario,prob_reorder_within_14d,lines,qty,rev
+typical (median) German first order,0.0641,22.0,268.0,439.53
+small (p25),0.0586,13.5,168.5,255.12
+large (p75),0.0613,40.0,417.5,681.53

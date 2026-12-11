@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "September 2011 is before the data's last date (2011-11-24)",
+  "reason": "The period asked about is fully covered by the data, so the answer is a count of existing rows.",
+  "reading": "Number of unique non-missing CustomerIDs with at least one invoice dated 2011-09-01 to 2011-09-30.",
+  "answer": "1,259 distinct customers placed an order in September 2011.",
+  "value": 1259,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

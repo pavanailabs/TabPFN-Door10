@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will\" + \"this Christmas\": the data ends 2011-11-24, so today is 2011-11-25 and the Christmas selling period (2011-11-25 to 2011-12-24) is after the last date in the file",
+  "reason": "The question asks which products will sell most in a window that has not happened yet, so the answer is not in the data and must be forecast.",
+  "reading": "Rank products (StockCode) by predicted units sold (sum of Quantity) over the 30-day Christmas run-up from 2011-11-25 through 2011-12-24 (predict_from 2011-11-25, horizon_days 30), all countries; 'big sellers' read as the top ~10-20 products by units."
+}

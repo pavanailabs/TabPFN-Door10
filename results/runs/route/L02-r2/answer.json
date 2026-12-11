@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"November 2010\" (past tense \"were\"); the data runs 2009-12-01 to 2011-11-24, so all of November 2010 is in the file",
+  "reason": "The period asked about lies entirely within the data's date range, so the answer can be computed directly rather than predicted.",
+  "reading": "Rank StockCodes by total Quantity summed over invoices dated 2010-11-01 to 2010-11-30 (all countries), and return the top 5."
+}

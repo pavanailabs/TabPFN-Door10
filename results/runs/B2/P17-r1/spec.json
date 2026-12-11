@@ -1,0 +1,5 @@
+{"data": "retail_to_2011-11-24.csv", "time_col": "InvoiceDate", "entity": null,
+ "measure": {"agg": "nunique", "column": "CustomerID"},
+ "horizon_days": 14, "predict_from": "2011-11-25", "target": {"type": "amount"},
+ "distinct_cols": ["Invoice", "StockCode", "Country"], "mean_cols": ["Price", "Quantity"],
+ "backtest": true}

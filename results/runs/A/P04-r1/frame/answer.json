@@ -1,0 +1,45 @@
+{
+ "task": "regression",
+ "entity": "StockCode",
+ "scale": "none",
+ "predict_window": [
+  "2011-11-25",
+  "2011-12-01"
+ ],
+ "target": {
+  "type": "amount"
+ },
+ "rows_predicted": 1,
+ "backtest": {
+  "origins": [
+   "2011-11-18"
+  ],
+  "rows": 1,
+  "mae": 138.31,
+  "wape": 0.0643,
+  "per_origin": [
+   {
+    "origin": "2011-11-18",
+    "actual": 2152.0,
+    "predicted": 2290.3
+   }
+  ],
+  "range_coverage_in_backtest": 0.0,
+  "mae_if_same_as_last_year": 2152.0,
+  "mae_if_recent_pace": 1468.5,
+  "best_in_backtest": "tabpfn"
+ },
+ "predicted_total": 2162.6,
+ "top": [
+  {
+   "StockCode": "23084",
+   "prediction": 2162.618,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 12830.0,
+   "recent_pace": 3207.5,
+   "low_80": 2032.018,
+   "high_80": 2032.018
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

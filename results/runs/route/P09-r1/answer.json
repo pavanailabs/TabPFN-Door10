@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will outsell\" — the coming fortnight starts 2011-11-25, after the data's last date (2011-11-24)",
+  "reason": "The next two weeks (2011-11-25 to 2011-12-08) are not in the file yet, so whether each product beats its same-fortnight-last-year figure has to be forecast.",
+  "reading": "For each product (StockCode), will units sold (sum of Quantity) in the 14 days from 2011-11-25 to 2011-12-08 be higher than in the same 14 days of 2010? This is a yes/no classification per product (target above_last_year, horizon_days 14), and the answer lists the products most likely to say yes."
+}

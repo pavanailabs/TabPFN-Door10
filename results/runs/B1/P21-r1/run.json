@@ -1,0 +1,19 @@
+{
+ "question": "Will revenue in the next two weeks beat the same two weeks last year?",
+ "arm": "B1",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 44.5,
+ "turns": 12,
+ "claude_cost_usd": 0.2381414,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [
+  "/tmp/tz",
+  "/tmp/tz/a.py"
+ ],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/B1/P21-r1"
+}

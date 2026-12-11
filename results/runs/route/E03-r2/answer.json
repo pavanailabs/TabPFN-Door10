@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will end up with\" + November 2011 runs to 2011-11-30, past the data's last date 2011-11-24",
+  "reason": "November is only partly in the data: Nov 1-24 is observed, but Nov 25-30 has not happened yet, so the month total needs a forecast.",
+  "reading": "Total distinct orders (nunique Invoice) for November 2011 = orders already recorded Nov 1-24 (lookup) + forecast orders for Nov 25-30 (6-day prediction, whole business, predict_from 2011-11-25, horizon_days 6)."
+}

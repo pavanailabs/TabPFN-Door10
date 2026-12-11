@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"probably won't order in the next two weeks\" — the window 2011-11-25 to 2011-12-08 is after the data's last date (2011-11-24)",
+  "reason": "Whether a customer orders in the next 14 days is not in the data yet; the top-50 spend ranking is a lookup that only sets which customers to score.",
+  "reading": "Entities = the 50 CustomerIDs with the highest 2011 revenue (sum of Quantity * Price, 2011-01-01 to 2011-11-24). Predict for each the probability of at least one order (distinct Invoice) from 2011-11-25 to 2011-12-08 (predict_from 2011-11-25, horizon 14 days, target 'any'), and list those with a low probability, ranked from least to most likely to order."
+}

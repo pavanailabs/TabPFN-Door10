@@ -1,0 +1,96 @@
+{
+ "spec": {
+  "data": "retail_to_2011-11-24.csv",
+  "time_col": "InvoiceDate",
+  "entity": "StockCode",
+  "measure": {
+   "agg": "sum",
+   "column": "Quantity"
+  },
+  "horizon_days": 14,
+  "predict_from": "2011-11-25",
+  "target": {
+   "type": "amount"
+  },
+  "entities": [
+   "85123A"
+  ],
+  "distinct_cols": [
+   "CustomerID",
+   "Invoice"
+  ],
+  "mean_cols": [
+   "Price"
+  ],
+  "backtest": true
+ },
+ "frame": {
+  "ok": true,
+  "task": "regression",
+  "target": {
+   "type": "amount"
+  },
+  "entity": "StockCode",
+  "scale": "none",
+  "predict_window": [
+   "2011-11-25",
+   "2011-12-08"
+  ],
+  "train_rows": 90229,
+  "test_rows": 1,
+  "features": [
+   "sum_last_7d",
+   "sum_last_28d",
+   "sum_last_91d",
+   "sum_last_365d",
+   "sum_same_window_last_year",
+   "sum_window_before_last_year",
+   "active_days_last_91d",
+   "days_since_first",
+   "days_since_last",
+   "origin_day_of_year",
+   "origin_month",
+   "distinct_CustomerID_last_91d",
+   "distinct_Invoice_last_91d",
+   "mean_Price_last_91d"
+  ],
+  "origins": [
+   "2010-01-22",
+   "2010-02-19",
+   "2010-03-19",
+   "2010-04-16",
+   "2010-05-14",
+   "2010-06-11",
+   "2010-07-09",
+   "2010-08-06",
+   "2010-09-03",
+   "2010-10-01",
+   "2010-10-29",
+   "2010-11-26",
+   "2010-12-24",
+   "2011-01-21",
+   "2011-02-18",
+   "2011-03-18",
+   "2011-04-15",
+   "2011-05-13",
+   "2011-06-10",
+   "2011-07-08",
+   "2011-08-05",
+   "2011-09-02",
+   "2011-09-30",
+   "2011-10-28"
+  ],
+  "label_mean": 54.5698,
+  "backtest": {
+   "origins": [
+    "2011-10-28"
+   ],
+   "train_rows": 86361,
+   "test_rows": 1
+  },
+  "estimated_tokens": null,
+  "estimated_tokens_backtest": null,
+  "notes": [],
+  "out": "frame"
+ }
+}

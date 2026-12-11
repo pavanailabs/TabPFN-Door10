@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "'will we sell next week' (after the last date, 2011-11-24) for 'GOLDEN REINDEER SNOW GLOBE', a product that does not appear in the data",
+  "reason": "No product description contains 'GOLDEN REINDEER SNOW GLOBE', 'SNOW GLOBE', 'SNOWGLOBE' or 'GOLDEN', so there is no sales history to forecast from.",
+  "reading": "Forecast of units sold for 2011-11-25 to 2011-12-01 for a product named GOLDEN REINDEER SNOW GLOBE",
+  "answer": "Can't answer: the GOLDEN REINDEER SNOW GLOBE isn't in the data (no snow globes at all), so there is no history to forecast its sales from.",
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

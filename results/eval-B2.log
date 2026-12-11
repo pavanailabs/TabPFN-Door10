@@ -1,0 +1,31 @@
+1 runs to do; TabPFN tokens spent so far 1,886,337; estimate for these 0; cap 3,500,000
+P03 r1 B2: prediction (ok) 83.3s tokens=0 total=1,886,337
+28 runs to do; TabPFN tokens spent so far 1,886,337; estimate for these 0; cap 3,500,000
+P01 r1 B2: prediction (ok) 79.6s tokens=0 total=1,886,337
+P02 r1 B2: prediction (ok) 117.9s tokens=0 total=1,886,337
+P04 r1 B2: prediction (ok) 133.0s tokens=0 total=1,886,337
+P05 r1 B2: prediction (ok) 69.3s tokens=0 total=1,886,337
+P06 r1 B2: prediction (ok) 93.4s tokens=0 total=1,886,337
+P07 r1 B2: prediction (ok) 59.4s tokens=0 total=1,886,337
+P08 r1 B2: prediction (ok) 57.1s tokens=0 total=1,886,337
+P09 r1 B2: prediction (ok) 95.7s tokens=0 total=1,886,337
+P10 r1 B2: prediction (ok) 106.6s tokens=0 total=1,886,337
+P11 r1 B2: prediction (ok) 119.0s tokens=0 total=1,886,337
+P12 r1 B2: prediction (ok) 72.9s tokens=0 total=1,886,337
+P13 r1 B2: prediction (ok) 108.4s tokens=0 total=1,886,337
+P14 r1 B2: prediction (ok) 115.7s tokens=0 total=1,886,337
+P15 r1 B2: prediction (ok) 49.6s tokens=0 total=1,886,337
+P16 r1 B2: prediction (ok) 76.6s tokens=0 total=1,886,337
+P17 r1 B2: prediction (ok) 77.2s tokens=0 total=1,886,337
+P18 r1 B2: prediction (ok) 65.7s tokens=0 total=1,886,337
+P19 r1 B2: prediction (ok) 59.0s tokens=0 total=1,886,337
+P20 r1 B2: prediction (ok) 52.4s tokens=0 total=1,886,337
+P21 r1 B2: prediction (ok) 67.4s tokens=0 total=1,886,337
+P22 r1 B2: prediction (ok) 244.7s tokens=0 total=1,886,337
+E02 r1 B2: prediction (ok) 53.9s tokens=0 total=1,886,337
+E03 r1 B2: prediction (ok) 58.1s tokens=0 total=1,886,337
+E05 r1 B2: prediction (ok) 80.9s tokens=0 total=1,886,337
+E07 r1 B2: prediction (ok) 715.9s tokens=0 total=1,886,337
+E08 r1 B2: prediction (ok) 72.9s tokens=0 total=1,886,337
+E09 r1 B2: prediction (ok) 113.2s tokens=0 total=1,886,337
+E10 r1 B2: prediction (ok) 148.4s tokens=0 total=1,886,337

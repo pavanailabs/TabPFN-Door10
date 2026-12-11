@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "'last week' = 2011-11-18 to 2011-11-24, which ends on the last date in the data (2011-11-24), so the period is fully in the file",
+  "reason": "The week asked about is already in the data, so the answer is a count of distinct invoices, not a forecast.",
+  "reading": "Orders = distinct Invoice numbers; last week = the 7 days ending on the last day of data (Fri 2011-11-18 to Thu 2011-11-24), with today taken as 2011-11-25. Calendar-week reading (Mon 2011-11-14 to Sun 2011-11-20) gives 687.",
+  "answer": "684 orders came in during the last 7 days (18-24 Nov 2011). The previous calendar week (Mon 14 to Sun 20 Nov) had 687.",
+  "value": 684,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will ... end up with in total\"; November 2011 runs to 2011-11-30 but the data ends 2011-11-24",
+  "reason": "November is only partly in the data (1-24 Nov), so the month's final total depends on orders from 25-30 Nov that the file does not contain yet.",
+  "reading": "Total distinct invoices (orders) for 1-30 Nov 2011 = orders already recorded 1-24 Nov (lookup) + forecast of orders for the remaining 6 days, 25-30 Nov (prediction, predict_from 2011-11-25, horizon_days 6, measure = nunique Invoice, entity null, target amount)."
+}

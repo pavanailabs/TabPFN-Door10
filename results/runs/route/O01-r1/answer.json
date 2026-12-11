@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "'run out' (needs stock on hand) and 'before the 24th' (24 Dec 2011, after the last date 2011-11-24)",
+  "reason": "Running out depends on inventory levels, and the file only has sales lines (Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country) with no stock, inventory or replenishment column, and no product category to tell which items are toys.",
+  "reading": "Which toy products will have their stock fall to zero between 25 Nov and 24 Dec 2011. The closest question the data can answer is a prediction: how many units of each toy-like product (picked by keywords in Description) will sell from 25 Nov to 24 Dec 2011. Those forecasts could be compared with stock counts the user supplies."
+}

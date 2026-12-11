@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will ... over the next two weeks\"; the data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is not in the file",
+  "reason": "The question asks about French unit sales in a 14-day window after the last date in the data.",
+  "reading": "Units (sum of Quantity) bought by customers with Country == 'France', per StockCode, from 2011-11-25 to 2011-12-08; top 10 by forecast.",
+  "answer": "Forecast top 10 for France, 25 Nov - 8 Dec 2011: 22326 Round Snack Boxes Woodland, 20725 Lunch Bag Red Retrospot, 23084 Rabbit Night Light, 23203 Jumbo Bag Vintage Doily, 22556 Plasters in Tin Circus Parade, 22629 Spaceboy Lunch Box, 22382 Lunch Bag Spaceboy, 21731 Red Toadstool LED Night Light, 22551 Plasters in Tin Spaceboy, 22630 Dolly Girl Lunch Box. The forecasts are close together (about 35-48 units each), so the order inside the list is uncertain.",
+  "value": ["22326", "20725", "23084", "23203", "22556", "22629", "22382", "21731", "22551", "22630"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast units (sum of Quantity) bought by French customers per StockCode from 2011-11-25 to 2011-12-08, with an 80% range",
+  "tabpfn_calls": 0
+}

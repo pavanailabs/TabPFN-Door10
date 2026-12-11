@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'November 2011' vs data last date 2011-11-24 (Nov 25-30 not in the file); past tense 'placed'",
+  "reason": "November 2011 is only partly covered (1-24 of 30 days), so the question can be read as a count of what has already happened or as a forecast for the full month; the past-tense 'placed' favours counting what is in the data.",
+  "reading": "Count distinct CustomerIDs whose earliest invoice in the data (history from 2009-12-01) falls between 2011-11-01 and 2011-11-24, i.e. new customers in November so far; rows without CustomerID are excluded. The full-month figure would need a forecast for Nov 25-30.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

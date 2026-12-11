@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"so far this month\" -- today is 2011-11-25 (day after last date 2011-11-24), so the period 2011-11-01 to 2011-11-24 is fully in the data",
+  "reason": "The question asks about sales that already happened in November 2011, which the file covers through 2011-11-24.",
+  "reading": "Count distinct StockCodes on invoices dated 2011-11-01 through 2011-11-24 (month-to-date as of 2011-11-25)."
+}

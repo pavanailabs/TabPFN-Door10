@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will sell nothing at all in the next two weeks\" — data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 (14 days) is not in the file",
+  "reason": "The question asks about sales in a period after the last date in the data, so the answer has to be forecast.",
+  "reading": "Entity = StockCode, restricted to products with at least one sale in the last three months (2011-08-25 to 2011-11-24). Binary target per product: zero units sold (sum of Quantity = 0) in the 14 days 2011-11-25 to 2011-12-08, i.e. the inverse of target 'any'. Answer = the products most likely to have no sales in that window."
+}

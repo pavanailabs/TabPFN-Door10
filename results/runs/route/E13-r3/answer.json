@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "'will it still be the top seller next week' — next week (2011-11-25 to 2011-12-01) is after the data's last date, 2011-11-24; 'last month' (October 2011) is in the data and is a lookup sub-step",
+  "reason": "The first half is a lookup, but the final answer depends on sales in a week the file does not contain yet, so the question as a whole needs a prediction.",
+  "reading": "Today is 2011-11-25. Part 1 (lookup): the product with the most units sold (sum of Quantity) in the last full calendar month, October 2011. Part 2 (prediction): predict units per product for the 7 days 2011-11-25 to 2011-12-01 and check whether last month's top product is still ranked first."
+}

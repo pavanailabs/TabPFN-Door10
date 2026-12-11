@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"Will next week\" — the data ends 2011-11-24, so next week (2011-11-25 to 2011-12-01) is after the last date in the file",
+  "reason": "Next week's order count is not in the data yet; only last week's (2011-11-18 to 2011-11-24) is, so the comparison needs a forecast.",
+  "reading": "Will the number of distinct orders (nunique Invoice) in the 7 days 2011-11-25 to 2011-12-01 be higher than in the 7 days 2011-11-18 to 2011-11-24? A yes/no question for the whole business (entity null, measure orders, horizon 7 days, target 'above')."
+}

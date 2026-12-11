@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"so far in 2011\" -- the period 2011-01-01 to 2011-11-24 is fully inside the data (last date 2011-11-24)",
+  "reason": "Customer spending from 1 Jan 2011 up to today (2011-11-25) is already recorded in the file, so this is a ranking of existing data, not a forecast.",
+  "reading": "Rank CustomerIDs by total spend (sum of Quantity * Price) on invoices dated 2011-01-01 through 2011-11-24, excluding rows with no CustomerID, and return the top 3."
+}

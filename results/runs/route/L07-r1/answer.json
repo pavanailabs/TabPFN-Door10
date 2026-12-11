@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"So far in 2011\" — the period 2011-01-01 to 2011-11-24 is fully covered by the data (last date 2011-11-24)",
+  "reason": "The average number of lines per invoice for 2011 to date can be computed directly from rows already in the file.",
+  "reading": "Average count of rows (invoice lines) per distinct Invoice, over invoices dated 2011-01-01 through 2011-11-24."
+}

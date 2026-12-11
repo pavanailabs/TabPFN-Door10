@@ -1,0 +1,13 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and 'next two weeks'; the data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is not in the file",
+  "reason": "The revenue for the two weeks after the last date in the file is not in the data yet, so it has to be forecast.",
+  "reading": "Will total revenue (sum of Quantity * Price, all countries) for 2011-11-25 to 2011-12-08 be higher than for the same 14 days a year earlier (GBP 610,155)?",
+  "answer": "Leaning yes, but it is close to a coin flip: TabPFN gives a 59% chance that revenue beats last year's GBP 610,155. In the backtest the model could not tell beating weeks from missing weeks (4 of 8 right).",
+  "value": true,
+  "probability": 0.586,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability that total revenue in the 14-day window beats the same 14 days last year",
+  "tabpfn_calls": 2
+}

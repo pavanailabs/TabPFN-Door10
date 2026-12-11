@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"busiest day of 2011\" - 2011 is in the data (2011-01-04 to 2011-11-24); \"busiest\" could mean most orders, most revenue or most units",
+  "reason": "The period is already in the file, so it is a lookup; only the meaning of 'busiest' is unclear, so I read it as the day with the most orders.",
+  "reading": "Busiest = day in 2011 with the most distinct invoices (orders), using data through 2011-11-24 (Dec 2011 is not in the file); revenue = sum of Quantity * Price on that day.",
+  "answer": "The busiest day of 2011 was Thursday 17 November 2011 (136 orders, 125 customers), with revenue of 58,721.66.",
+  "value": 58721.66,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

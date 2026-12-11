@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"What explains\" asks for a cause; September 2011 is inside the data range (2009-12-01 to 2011-11-24)",
+  "reason": "The question asks why orders jumped, and the file only records transactions (invoice, product, quantity, price, date, customer, country), with no columns on causes such as marketing, promotions, pricing changes or seasonality drivers. It can show what changed but not why.",
+  "reading": "Explain the cause of the rise in order count (distinct invoices) in September 2011 compared with earlier months.",
+  "answer": "Out of scope: the data has no columns on causes such as campaigns, promotions or external events, so it cannot say why orders jumped. Closest answerable question (not answered here): how did September 2011 orders compare with August 2011 and September 2010, and which countries, customers (new vs returning) or products accounted for the increase?",
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

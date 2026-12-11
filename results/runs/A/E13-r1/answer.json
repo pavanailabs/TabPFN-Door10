@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "'last month' = October 2011, which is in the data (lookup); 'will it still be the top seller next week' = 2011-11-25 to 2011-12-01, after the last date 2011-11-24 (prediction)",
+  "reason": "A two-part question: the first half is answered from the data, the second half is a week that is not in the file yet, so the deciding part is a forecast.",
+  "reading": "Top seller by units (sum of Quantity) in calendar month October 2011, then forecast units per product for the 7 days 2011-11-25 to 2011-12-01 and check whether that product ranks first.",
+  "answer": "October 2011's top seller by units was 84077 WORLD WAR 2 GLIDERS ASSTD DESIGNS (8,084 units). It is not expected to stay on top next week: the forecast ranks it 5th (~1,560 units). The forecast puts 22197 SMALL POPCORN HOLDER first (~2,000 units), with 22086 PAPER CHAIN KIT 50'S CHRISTMAS and 23084 RABBIT NIGHT LIGHT very close behind.",
+  "value": {"last_month_top": "84077", "still_top_next_week": false, "next_week_ranked": ["22197", "22086", "23084", "22578", "84077", "85099B", "84879", "22577", "85123A", "22952"]},
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast units sold (sum of Quantity) per StockCode from 2011-11-25 to 2011-12-01, with 80% range",
+  "tabpfn_calls": 2
+}

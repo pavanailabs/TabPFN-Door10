@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "'bought in 2010' and 'have not ordered in 2011' (so far): both periods are in the data, which runs to 2011-11-24",
+  "reason": "Both 2010 and 2011-to-date are in the file, so this is a count of existing records, not a forecast.",
+  "reading": "Distinct CustomerIDs with at least one order in calendar 2010 and no order from 2011-01-01 through 2011-11-24 (the last date in the data). Rows without a CustomerID are excluded.",
+  "answer": "1,590 of the 4,205 customers who bought in 2010 (37.8%) have not ordered in 2011 so far (through 24 Nov 2011).",
+  "value": 1590,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

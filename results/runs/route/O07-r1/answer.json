@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"visited the website\" — the data has only completed invoice lines (Invoice, StockCode, Quantity, InvoiceDate, Price, CustomerID, Country); there is no visit, session or traffic column",
+  "reason": "The file records purchases, not website visits, so visitors who didn't buy anything are missing and no visitor count can be derived.",
+  "reading": "Count of website visitors in the week ending 2011-11-24 (today is taken as 2011-11-25). That period is in the data, but visits are not recorded. The closest question the data can answer: how many distinct customers (CustomerID) placed orders, or how many orders (distinct Invoice) were placed, from 2011-11-18 to 2011-11-24. Note that 22% of rows have no CustomerID.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

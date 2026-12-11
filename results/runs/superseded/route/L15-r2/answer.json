@@ -1,0 +1,6 @@
+{
+  "route": "ambiguous",
+  "cue": "\"in 2011\" while the data ends 2011-11-24: Jan 1 to Nov 24 is in the file, but Nov 25 to Dec 31 is not",
+  "reason": "2011 is only partly covered by the data, so 'spent the most in 2011' can mean year-to-date spend (lookup) or full-year spend including the missing ~5 weeks (prediction); the most useful reading is the year-to-date lookup, because 11 of 12 months are already recorded and the top 3 are unlikely to change in the last 5 weeks.",
+  "reading": "Answer as a lookup: top 3 CustomerIDs by revenue (sum of Quantity * Price) from 2011-01-01 to 2011-11-24, excluding rows with no CustomerID, labelled clearly as 2011 to date (through Nov 24)."
+}

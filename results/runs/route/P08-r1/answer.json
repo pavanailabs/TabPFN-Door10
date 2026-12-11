@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"should we expect next week\" — the data ends 2011-11-24, so next week (2011-11-25 to 2011-12-01) is after the last date in the file",
+  "reason": "The question asks about a 7-day period that is not in the data yet, so the order count has to be forecast.",
+  "reading": "Number of distinct invoices (orders) across the whole business in the 7 days from 2011-11-25 through 2011-12-01."
+}

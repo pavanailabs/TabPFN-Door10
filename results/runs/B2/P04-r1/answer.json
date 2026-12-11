@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'expected' and 'the week starting tomorrow' = 2011-11-25 to 2011-12-01, after the last date in the data (2011-11-24)",
+  "reason": "The week asked about is after the last date in the file, so the answer has to be a forecast.",
+  "reading": "Units (sum of Quantity) of StockCode 23084 RABBIT NIGHT LIGHT, all countries, 2011-11-25 to 2011-12-01 inclusive.",
+  "answer": "About 2,200 units (plausible range about 1,100 to 3,200). The product has sold 2,150 to 4,200 units a week for the last 5 weeks.",
+  "value": 2176,
+  "predictions_file": "frame2/predictions.csv",
+  "predictions_meaning": "units sold in the 7-day window from the recent-pace model (3,219). The level model's 1,134 is in frame/predictions.csv. The answer is the average of the two.",
+  "tabpfn_calls": 0
+}

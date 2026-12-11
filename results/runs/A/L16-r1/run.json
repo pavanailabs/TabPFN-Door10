@@ -1,0 +1,18 @@
+{
+ "question": "Did December 2010 revenue beat December 2009 revenue?",
+ "arm": "A",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 35.4,
+ "turns": 8,
+ "claude_cost_usd": 0.1798248,
+ "tabpfn_tokens": 0,
+ "route": "lookup",
+ "answered_as": "lookup",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/A/L16-r1"
+}

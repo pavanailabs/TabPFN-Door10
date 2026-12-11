@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'do we shift in a fortnight': present habitual tense, no date, no 'will'/'next'",
+  "reason": "No period is named, so this could mean the current rate (in the data) or the next two weeks (a forecast). I read it as the current fortnightly rate, which is the most recent 14 days in the file.",
+  "reading": "Units (sum of Quantity) across all 6 'PAPER CHAIN KIT' products (StockCodes 22083-22086, 22910, 22911), most recent 14 days 2011-11-11 to 2011-11-24; long-run average and same fortnight last year given for context",
+  "answer": "About 6,400 paper chain kits (6,406 units) in the last fortnight, 11-24 Nov 2011. That is peak-season pace: the average across the whole year is only about 1,440 per fortnight.",
+  "value": 6406,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'Is Germany growing?' has no period, no future words ('will', 'next') and no date after 2011-11-24; 'growing' could mean recent trend or the outlook",
+  "reason": "The question gives no period or measure, so it could be read as 'has Germany grown' or 'will Germany keep growing'. The most useful reading is the trend already in the data, so it is a lookup.",
+  "reading": "Compare Germany's revenue (sum of Quantity * Price, Country == 'Germany') for 2011-01-01 to 2011-11-24 with the same dates in 2010, and check recent months against the same months a year earlier. Germany is growing if those are higher."
+}

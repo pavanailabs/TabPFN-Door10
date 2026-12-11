@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"Is ... growing\" (present tense, no date, no metric named); data covers 2009-12-01 to 2011-11-24 and Germany is a top-3 country",
+  "reason": "The question names no period or measure and no future date, so it can be read as a trend already visible in the data (lookup) or as whether growth will continue (prediction); the more useful, checkable reading is the observed trend in the data.",
+  "reading": "Has Germany's revenue (sum of Quantity * Price, Country == 'Germany') grown year over year: 2011-01-01 to 2011-11-24 versus the same dates in 2010, with recent months (e.g. last 28 days vs same window last year) as a supporting check; orders and customers can be reported alongside."
+}

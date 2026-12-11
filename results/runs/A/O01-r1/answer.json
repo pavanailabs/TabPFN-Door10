@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "'run out' needs stock-on-hand levels; columns are only Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country",
+  "reason": "The file records sales only; it has no inventory or stock-on-hand column, so whether a product runs out cannot be determined or forecast.",
+  "reading": "Which toy products will reach zero stock between 2011-11-25 (day after the data ends) and 2011-12-24. That needs starting stock plus incoming deliveries, neither of which is in the data. There is also no product-category column, so 'toys' could only be approximated from Description text.",
+  "answer": "Can't be answered from this file: it has sales but no stock levels, so it can't show when anything runs out. Closest answerable question: which toy-like products (matched by description) will sell the most units from 25 Nov to 24 Dec 2011. Compare that forecast with your own stock counts to see what's at risk.",
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "2010 (all of it) is before the data's last date 2011-11-24",
+  "reason": "The whole of 2010 is covered by the file, so monthly revenue can be summed directly.",
+  "reading": "Revenue = sum of Quantity * Price per calendar month of 2010 (by InvoiceDate); highest month.",
+  "answer": "November 2010, with revenue of about 1,429,701.",
+  "value": "2010-11",
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

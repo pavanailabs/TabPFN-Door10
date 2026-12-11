@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'What will' + window 2011-11-25..2011-12-08, after the data's last date 2011-11-24",
+  "reason": "The whole window falls after the last transaction in the file, so revenue for it is not in the data yet.",
+  "reading": "Total revenue (sum of Quantity * Price, all countries, all customers) for the 14 days 25 Nov to 8 Dec 2011 inclusive.",
+  "answer": "About £617,000 (TabPFN). The 80% range is £522k to £607k, so the point estimate sits just above it. The 'same as last year' rule did better in the backtest and gives £610,000.",
+  "value": 616963.4,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "total revenue (sum of Quantity * Price) in the 14-day window starting 2011-11-25",
+  "tabpfn_calls": 2
+}

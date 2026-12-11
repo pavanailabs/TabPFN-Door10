@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will ship over the next fortnight\": the data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is after the last date in the file",
+  "reason": "The question asks for units shipped in a 14-day period that is not in the data yet, so the answer has to be forecast.",
+  "reading": "For each product (StockCode), forecast total units (sum of Quantity) shipped from 2011-11-25 through 2011-12-08 (14 days), rank products by that forecast, and return the top 10."
+}

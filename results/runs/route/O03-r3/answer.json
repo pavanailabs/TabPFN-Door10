@@ -1,0 +1,7 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"profit margin\": needs cost data; the file has only Quantity and Price (selling price), no cost/COGS column",
+  "reason": "Profit margin needs the cost of each item, and the file only has selling prices, so margin cannot be calculated or predicted.",
+  "reading": "Profit margin (revenue minus cost, divided by revenue) on products whose Description contains 'JUMBO BAG' (e.g. JUMBO BAG RED RETROSPOT). Closest answerable question: revenue (Quantity * Price), units sold, or average selling price of the jumbo bags over a given period."
+}

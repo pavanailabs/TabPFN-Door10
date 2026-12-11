@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will bring in' and the window 25 Nov - 8 Dec 2011 starts the day after the data ends (2011-11-24)",
+  "reason": "The 14-day window is entirely after the last date in the file, so revenue for it is not in the data.",
+  "reading": "Revenue = sum of Quantity * Price per StockCode, all countries, for 2011-11-25 to 2011-12-08 inclusive (14 days); rank products and return the top 20.",
+  "answer": "Top 20 forecast: 22423 Regency Cakestand 3 Tier (~£7.3k), 84347 Rotating Silver Angels T-light Hldr, 85123A White Hanging Heart T-light Holder, 85099B Jumbo Bag Red Retrospot, 22086 Paper Chain Kit 50's Christmas, 22910, 22114, 23084, 21137, 22112, 23355, 22111, 84879, 23344, 22158, 22138, 23284, 79321, 84029E, 47566.",
+  "value": ["22423", "84347", "85123A", "85099B", "22086", "22910", "22114", "23084", "21137", "22112", "23355", "22111", "84879", "23344", "22158", "22138", "23284", "79321", "84029E", "47566"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast revenue (sum of Quantity * Price, in the data's currency) per StockCode for 2011-11-25 to 2011-12-08; produced by a scikit-learn gradient boosting model because TabPFN was not available",
+  "tabpfn_calls": 0
+}

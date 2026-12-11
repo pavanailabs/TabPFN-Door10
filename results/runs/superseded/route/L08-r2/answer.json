@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"did place\" (past tense) + \"in 2011\", while the data ends 2011-11-24, so 2011 is only covered through Nov 24 (Nov 25 - Dec 31 is not in the file)",
+  "reason": "The past-tense question asks what happened, which is a lookup, but the calendar year 2011 runs 37 days past the last date in the data, so a full-year count would need a forecast for the remaining days.",
+  "reading": "Count of distinct invoices for CustomerID 12347 with InvoiceDate from 2011-01-01 through 2011-11-24 (2011 year to date, as far as the data goes); a full-calendar-2011 figure would need a prediction for 2011-11-25 to 2011-12-31."
+}

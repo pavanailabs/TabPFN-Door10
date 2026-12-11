@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'2011 revenue' vs. last date in data 2011-11-24; past tense 'came from'",
+  "reason": "The data covers 2011 only through 2011-11-24, so '2011 revenue' could mean year-to-date revenue already in the file (lookup) or full calendar-year 2011 including the missing 25 Nov-31 Dec peak season (prediction); the past tense 'came from' and the share-style question favor the year-to-date lookup.",
+  "reading": "UK share of revenue (sum of Quantity * Price) for invoices dated 2011-01-01 through 2011-11-24, the 2011 data available; noted that December 2011 is not yet in the file.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

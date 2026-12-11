@@ -1,0 +1,7 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"visited the website\" — the file has no visit, session or traffic column; rows are invoice lines (purchases) only",
+  "reason": "The data records purchases, not website visits, so visitors who did not buy are invisible and no visitor count can be derived.",
+  "reading": "Number of website visitors in the week before 2011-11-25 (2011-11-18 to 2011-11-24). The period is in the data, but the visit measure is missing. Closest answerable question: how many distinct customers (CustomerID) placed orders, or how many orders (distinct Invoice), in that week."
+}

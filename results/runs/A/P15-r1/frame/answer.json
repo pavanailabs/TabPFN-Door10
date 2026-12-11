@@ -1,0 +1,87 @@
+{
+ "task": "regression",
+ "entity": "entity",
+ "scale": "recent",
+ "predict_window": [
+  "2011-11-25",
+  "2011-12-08"
+ ],
+ "target": {
+  "type": "amount"
+ },
+ "rows_predicted": 1,
+ "backtest": {
+  "origins": [
+   "2011-09-23",
+   "2011-09-30",
+   "2011-10-07",
+   "2011-10-14",
+   "2011-10-21",
+   "2011-10-28",
+   "2011-11-04",
+   "2011-11-11"
+  ],
+  "rows": 8,
+  "mae": 39065.2,
+  "wape": 0.1248,
+  "per_origin": [
+   {
+    "origin": "2011-09-23",
+    "actual": 294055.0,
+    "predicted": 296400.8
+   },
+   {
+    "origin": "2011-09-30",
+    "actual": 292518.0,
+    "predicted": 266225.6
+   },
+   {
+    "origin": "2011-10-07",
+    "actual": 276254.0,
+    "predicted": 268546.2
+   },
+   {
+    "origin": "2011-10-14",
+    "actual": 284210.0,
+    "predicted": 238333.5
+   },
+   {
+    "origin": "2011-10-21",
+    "actual": 280780.0,
+    "predicted": 257963.2
+   },
+   {
+    "origin": "2011-10-28",
+    "actual": 334640.0,
+    "predicted": 285434.8
+   },
+   {
+    "origin": "2011-11-04",
+    "actual": 382281.0,
+    "predicted": 299792.7
+   },
+   {
+    "origin": "2011-11-11",
+    "actual": 359482.0,
+    "predicted": 283693.3
+   }
+  ],
+  "range_coverage_in_backtest": 0.75,
+  "mae_if_same_as_last_year": 38924.38,
+  "mae_if_recent_pace": 39802.06,
+  "best_in_backtest": "same_as_last_year"
+ },
+ "predicted_total": 312766.1,
+ "top": [
+  {
+   "entity": "ALL",
+   "prediction": 312766.063,
+   "sum_same_window_last_year": 280029.0,
+   "sum_last_28d": 694122.0,
+   "recent_pace": 347061.0,
+   "low_80": 318263.701,
+   "high_80": 397070.639
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

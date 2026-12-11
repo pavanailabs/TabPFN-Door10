@@ -1,0 +1,18 @@
+{
+ "question": "How many units in total will we sell in the next 14 days?",
+ "arm": "B2",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 49.6,
+ "turns": 12,
+ "claude_cost_usd": 0.2645678,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [
+  "/tmp/fit_gb.py"
+ ],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/B2/P15-r1"
+}

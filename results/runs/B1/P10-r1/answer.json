@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will\", \"next two weeks\" -> 2011-11-25 to 2011-12-08, after the data's last date 2011-11-24",
+  "reason": "The window asked about is after the last date in the file, so spend in it is not in the data yet.",
+  "reading": "Top 10 CustomerIDs by revenue (sum of Quantity * Price) from 2011-11-25 to 2011-12-08 inclusive (14 days).",
+  "answer": "18102, 14646, 17450, 14911, 14096, 12415, 16684, 17511, 14088, 14156",
+  "value": [18102, 14646, 17450, 14911, 14096, 12415, 16684, 17511, 14088, 14156],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "judgment estimate of the customer's revenue (GBP) in the 14-day window; top 25 customers only",
+  "tabpfn_calls": 0
+}

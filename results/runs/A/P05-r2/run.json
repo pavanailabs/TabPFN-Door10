@@ -1,0 +1,18 @@
+{
+ "question": "Which customers are likely to place another order before 9 December 2011?",
+ "arm": "A",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 169.4,
+ "turns": 26,
+ "claude_cost_usd": 0.6919235999999999,
+ "tabpfn_tokens": 46877,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/A/P05-r2"
+}

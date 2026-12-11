@@ -1,0 +1,7 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "'bad review' — no review, rating, complaint or feedback column exists (columns: Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country); 'will ... next month' is after the last date 2011-11-24",
+  "reason": "The question asks for a future outcome (reviews) that the data does not record for any customer, so there is no target to look up or to train a prediction on.",
+  "reading": "Which customers are likely to post a negative review in the month after 2011-11-24 (2011-11-25 to 2011-12-24). Closest answerable question: which customers are likely to stop ordering (churn) or reduce spend next month, a purchase-based prediction the data can support."
+}

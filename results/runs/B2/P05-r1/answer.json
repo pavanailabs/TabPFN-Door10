@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'likely', 'another order before 9 December 2011' while the data ends 24 November 2011",
+  "reason": "The window 25 Nov to 8 Dec 2011 comes after the last date in the file, so no one's orders in it are recorded yet.",
+  "reading": "For each customer who has ordered in the last 365 days, the probability they place at least one invoice between 25 Nov and 8 Dec 2011 (14 days). Customers are ranked by that probability.",
+  "answer": "192 customers have a probability of 50% or more of ordering by 8 Dec 2011. 68 of them are at 70% or more. The most likely are 17841, 14606, 13089, 14527, 15311, 12971, 12748, 13408, 14911 and 13798, each at about 93-96%. The model expects about 474 of the 4,325 active customers to order, but that figure is probably too low: in the backtest it expected 386 and 748 ordered.",
+  "value": ["17841", "14606", "13089", "14527", "15311", "12971", "12748", "13408", "14911", "13798", "14646", "14156", "16422", "16029", "18102", "15039", "13694", "14298", "16684", "17961"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability the customer places at least one order (invoice) between 2011-11-25 and 2011-12-08",
+  "tabpfn_calls": 0
+}

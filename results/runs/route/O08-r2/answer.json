@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "\"Who supplies\": the file has no supplier/vendor column (columns: Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country)",
+  "reason": "The data records sales to customers only, so it cannot say which supplier provides paper chain kits.",
+  "reading": "Identify the supplier/vendor of the paper chain kit products (e.g. Description containing 'PAPER CHAIN KIT'); closest answerable question: which paper chain kit products we sell and who buys them (customers, countries, volumes)."
+}

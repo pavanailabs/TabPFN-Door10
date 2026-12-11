@@ -1,0 +1,580 @@
+{
+ "task": "classification",
+ "entity": "CustomerID",
+ "scale": "none",
+ "predict_window": [
+  "2011-11-25",
+  "2011-12-08"
+ ],
+ "target": {
+  "type": "any"
+ },
+ "rows_predicted": 92,
+ "backtest": {
+  "origins": [
+   "2011-10-28"
+  ],
+  "rows": 87,
+  "auc": 0.6644,
+  "accuracy_at_0.5": 0.862,
+  "brier": 0.1233,
+  "predicted_positives": 14.5,
+  "actual_positives": 14
+ },
+ "expected_positives": 13.8,
+ "top": [
+  {
+   "CustomerID": "12569",
+   "probability": 0.612,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 5.0
+  },
+  {
+   "CustomerID": "12720",
+   "probability": 0.469,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 4.0
+  },
+  {
+   "CustomerID": "12621",
+   "probability": 0.463,
+   "sum_same_window_last_year": 2.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12471",
+   "probability": 0.417,
+   "sum_same_window_last_year": 3.0,
+   "sum_last_28d": 4.0
+  },
+  {
+   "CustomerID": "12474",
+   "probability": 0.349,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 2.0
+  },
+  {
+   "CustomerID": "12627",
+   "probability": 0.345,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12708",
+   "probability": 0.333,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 2.0
+  },
+  {
+   "CustomerID": "12500",
+   "probability": 0.322,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12712",
+   "probability": 0.295,
+   "sum_same_window_last_year": 2.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12709",
+   "probability": 0.288,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12647",
+   "probability": 0.284,
+   "sum_same_window_last_year": 3.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12626",
+   "probability": 0.269,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12600",
+   "probability": 0.265,
+   "sum_same_window_last_year": 2.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12518",
+   "probability": 0.263,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "13812",
+   "probability": 0.26,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12524",
+   "probability": 0.239,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12472",
+   "probability": 0.236,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "13813",
+   "probability": 0.235,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12528",
+   "probability": 0.222,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12520",
+   "probability": 0.221,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12662",
+   "probability": 0.216,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 2.0
+  },
+  {
+   "CustomerID": "12481",
+   "probability": 0.212,
+   "sum_same_window_last_year": 2.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12526",
+   "probability": 0.192,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12476",
+   "probability": 0.188,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 2.0
+  },
+  {
+   "CustomerID": "12609",
+   "probability": 0.182,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12477",
+   "probability": 0.179,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12522",
+   "probability": 0.175,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12613",
+   "probability": 0.169,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12530",
+   "probability": 0.161,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12628",
+   "probability": 0.155,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12517",
+   "probability": 0.154,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12492",
+   "probability": 0.154,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12473",
+   "probability": 0.153,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12633",
+   "probability": 0.152,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12619",
+   "probability": 0.149,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 2.0
+  },
+  {
+   "CustomerID": "13810",
+   "probability": 0.147,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12710",
+   "probability": 0.146,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12642",
+   "probability": 0.145,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12654",
+   "probability": 0.136,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12527",
+   "probability": 0.135,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12693",
+   "probability": 0.126,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12601",
+   "probability": 0.126,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12498",
+   "probability": 0.124,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 2.0
+  },
+  {
+   "CustomerID": "13815",
+   "probability": 0.123,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 2.0
+  },
+  {
+   "CustomerID": "12705",
+   "probability": 0.122,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 3.0
+  },
+  {
+   "CustomerID": "13816",
+   "probability": 0.121,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12645",
+   "probability": 0.12,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12701",
+   "probability": 0.117,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12649",
+   "probability": 0.116,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12635",
+   "probability": 0.113,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12516",
+   "probability": 0.111,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "13814",
+   "probability": 0.109,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12480",
+   "probability": 0.107,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12475",
+   "probability": 0.106,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12592",
+   "probability": 0.105,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12703",
+   "probability": 0.105,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12519",
+   "probability": 0.104,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12668",
+   "probability": 0.099,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12572",
+   "probability": 0.099,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12497",
+   "probability": 0.095,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12612",
+   "probability": 0.09,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12581",
+   "probability": 0.09,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12427",
+   "probability": 0.089,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12566",
+   "probability": 0.088,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "13817",
+   "probability": 0.086,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12504",
+   "probability": 0.076,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 2.0
+  },
+  {
+   "CustomerID": "12644",
+   "probability": 0.073,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12468",
+   "probability": 0.072,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "14335",
+   "probability": 0.069,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12648",
+   "probability": 0.067,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12625",
+   "probability": 0.064,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "13811",
+   "probability": 0.064,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12603",
+   "probability": 0.061,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12658",
+   "probability": 0.06,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12585",
+   "probability": 0.059,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12702",
+   "probability": 0.057,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1.0
+  },
+  {
+   "CustomerID": "12426",
+   "probability": 0.056,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12534",
+   "probability": 0.056,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12521",
+   "probability": 0.054,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12560",
+   "probability": 0.054,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12623",
+   "probability": 0.049,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12580",
+   "probability": 0.048,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12559",
+   "probability": 0.047,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12590",
+   "probability": 0.044,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12665",
+   "probability": 0.044,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12622",
+   "probability": 0.042,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12673",
+   "probability": 0.041,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12605",
+   "probability": 0.04,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12614",
+   "probability": 0.04,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12738",
+   "probability": 0.039,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12561",
+   "probability": 0.039,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  },
+  {
+   "CustomerID": "12501",
+   "probability": 0.037,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 0.0
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

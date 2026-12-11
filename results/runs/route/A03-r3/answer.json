@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"in December\" with no year, present tense \"sell\" (no will/next); data runs 2009-12-01 to 2011-11-24, so it contains Dec 2009 and Dec 2010 in full, while Dec 2011 starts 7 days after the last date",
+  "reason": "December with no year could mean the habitual December pattern (Dec 2009 and Dec 2010 are in the file, so lookup) or the coming December 2011 (not in the file, so prediction); the habitual present tense with no future cue makes the historical reading the more direct one.",
+  "reading": "Rank products by units sold (sum of Quantity) across the Decembers in the data (Dec 2009 and Dec 2010), also showing each December separately. If the user meant the upcoming December 2011, that would be a prediction (predict_from 2011-11-25, ranking products for 2011-12-01 to 2011-12-31).",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

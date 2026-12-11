@@ -1,0 +1,7 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"over the last 12 months\" = 2010-11-25 to 2011-11-24, entirely before the data's last date (2011-11-24)",
+  "reason": "The 12-month window is already fully covered by the data, so the answer is a ranking of summed Quantity by Country, not a forecast.",
+  "reading": "Sum Quantity per Country for InvoiceDate from 2010-11-25 through 2011-11-24 inclusive, exclude United Kingdom, and return the country with the highest total units."
+}

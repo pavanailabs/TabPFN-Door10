@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"gonna sell b4 dec 9\" - data ends 2011-11-24, so 25 Nov to 8 Dec 2011 is not in the file yet",
+  "reason": "The 14-day window 2011-11-25 to 2011-12-08 is after the last date in the data.",
+  "reading": "Units (sum of Quantity) of WHITE HANGING HEART T-LIGHT HOLDER (85123A) sold 25 Nov to 8 Dec 2011 inclusive, all countries. Judged by eye from history; no model was fitted because TabPFN was unavailable.",
+  "answer": "About 2,800 units (likely range 2,000-3,800) of the white hanging heart T-light holder.",
+  "value": 2800,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "units sold of 85123A from 2011-11-25 to 2011-12-08",
+  "tabpfn_calls": 0
+}

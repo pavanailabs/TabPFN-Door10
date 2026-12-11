@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"gonna sell b4 dec 9\": Dec 9 2011 is after the data's last date (2011-11-24)",
+  "reason": "The window 25 Nov to 8 Dec 2011 is not in the file, so the units must be forecast.",
+  "reading": "Units (sum of Quantity) of WHITE HANGING HEART T-LIGHT HOLDER (StockCode 85123A, the product usually meant by 'hanging heart t-light holder') sold from 2011-11-25 to 2011-12-08 inclusive (14 days). The four other hanging-heart t-light holders were forecast as well, for context.",
+  "answer": "About 2,300 units of the White Hanging Heart T-Light Holder (85123A) between 25 Nov and 8 Dec; 80% range 920 to 4,870. The simple 'same as last year' rule did better in the backtest and gives 2,781. All five hanging-heart t-light holders together: about 3,600.",
+  "value": 2273,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "units sold per StockCode from 2011-11-25 to 2011-12-08, with an 80% range",
+  "tabpfn_calls": 2
+}

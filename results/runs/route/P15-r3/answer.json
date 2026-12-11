@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will we sell\" and \"next 14 days\": the window 2011-11-25 to 2011-12-08 is after the data's last date (2011-11-24)",
+  "reason": "The question asks about a 14-day period that starts after the last date in the file, so the answer is not in the data yet.",
+  "reading": "Total units (sum of Quantity) across the whole business, all countries and products, for the 14 days 2011-11-25 through 2011-12-08."
+}

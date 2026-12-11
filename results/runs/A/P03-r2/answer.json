@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will we sell' + 'next two weeks'; data ends 2011-11-24, so the window 2011-11-25..2011-12-08 is not in the file",
+  "reason": "The question asks about a 14-day window that starts after the last date in the data.",
+  "reading": "Total units (sum of Quantity) of StockCode 85123A, WHITE HANGING HEART T-LIGHT HOLDER, across all countries, from 2011-11-25 to 2011-12-08 inclusive.",
+  "answer": "About 2,270 units (80% range roughly 750 to 3,950). The 'same as last year' rule would say 2,781.",
+  "value": 2270,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "units sold in the window 2011-11-25..2011-12-08; low_80/high_80 come from the all-product backtest residuals",
+  "tabpfn_calls": 3
+}

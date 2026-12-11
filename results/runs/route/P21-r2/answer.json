@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"Will ... next two weeks\" — the window 2011-11-25 to 2011-12-08 starts after the data's last date (2011-11-24)",
+  "reason": "The next two weeks are not in the file yet, so whether their revenue beats last year's same window has to be forecast.",
+  "reading": "Total business revenue (sum of Quantity * Price) for 2011-11-25 through 2011-12-08 (14 days), compared with revenue for 2010-11-25 through 2010-12-08; yes/no classification (target above_last_year, entity null)."
+}

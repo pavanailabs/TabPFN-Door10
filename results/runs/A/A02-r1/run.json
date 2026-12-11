@@ -1,0 +1,20 @@
+{
+ "question": "How are the heart products doing?",
+ "arm": "A",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 70.9,
+ "turns": 11,
+ "claude_cost_usd": 0.342719,
+ "tabpfn_tokens": 0,
+ "route": "ambiguous",
+ "answered_as": "lookup",
+ "outside_access": [
+  "/tmp/heart.py"
+ ],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/A/A02-r1"
+}

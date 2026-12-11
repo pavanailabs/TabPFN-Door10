@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"over the last 12 months\" (past tense \"bought\"); data runs to 2011-11-24, so the window 2010-11-25 to 2011-11-24 is fully in the file",
+  "reason": "The 12-month window ends on the data's last date, so the answer is a sum of Quantity by Country already in the data.",
+  "reading": "Sum Quantity by Country for InvoiceDate 2010-11-25 through 2011-11-24 inclusive, excluding 'United Kingdom', and return the top country."
+}

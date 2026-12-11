@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"visited the website\" — the file has no visit, session or traffic column",
+  "reason": "The data records purchase line items (invoices) only, so website visitors, including those who did not buy, cannot be counted from it.",
+  "reading": "Number of people who visited the website in the week before 2011-11-25 (i.e. 2011-11-18 to 2011-11-24).",
+  "answer": "Cannot be answered from this file: it contains purchases, not website visits. The closest answerable question is how many distinct customers placed an order last week.",
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

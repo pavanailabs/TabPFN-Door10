@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"month of 2010\" - all of 2010 (Jan-Dec) lies inside the data range 2009-12-01 to 2011-11-24",
+  "reason": "The period asked about is fully covered by the data, so monthly revenue for 2010 can be summed directly.",
+  "reading": "Revenue = sum of Quantity * Price per calendar month of 2010 (all countries); return the month with the largest total."
+}

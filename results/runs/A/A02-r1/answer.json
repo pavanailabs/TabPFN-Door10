@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'How are ... doing' (present tense, no period named, no future words); 'heart products' is not a column",
+  "reason": "No period or measure is given and 'heart products' must be defined, so I read it as recent sales performance of heart-named products, which is already in the data.",
+  "reading": "Heart products = any Description containing 'HEART' (incl. HEARTS, SWEETHEART), 334 descriptions. Performance = revenue (Quantity*Price) and units for 2011-01-01..2011-11-24 and the last 28 days, each compared with the same dates a year earlier and with the whole shop.",
+  "answer": "Heart products are lagging. Year to date (1 Jan to 24 Nov 2011) they took £742k, down 11% on the same period of 2010 (£834k), and units fell 13.5%. Over the same period the whole shop grew 3.4%. Their share of revenue fell from 10.0% to 8.6%. In the last 28 days revenue was down 6% (£123k vs £131k), units were flat (+1.6%) and the shop was up 5.6%. Most of the drop comes from the best seller, WHITE HANGING HEART T-LIGHT HOLDER (85123A): £91k, down 32% (−£42k). Wicker hearts are growing: HEART OF WICKER SMALL is up 74%, and the new white wicker hearts are adding sales.",
+  "value": {"ytd_revenue": 742332, "ytd_revenue_last_year": 834012, "ytd_revenue_change_pct": -11.0, "ytd_units_change_pct": -13.5, "last28d_revenue": 122555, "last28d_revenue_change_pct": -6.1, "shop_ytd_revenue_change_pct": 3.4, "heart_share_of_revenue_pct": 8.6},
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

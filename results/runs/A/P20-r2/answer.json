@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and 'next two weeks'; data ends 2011-11-24, so the window is 2011-11-25 to 2011-12-08, which is not in the file",
+  "reason": "The two weeks asked about come after the last date in the data, so the sales have to be forecast.",
+  "reading": "Rank Netherlands products (StockCode) by units sold (sum of Quantity) from 2011-11-25 to 2011-12-08 inclusive (14 days), and return the top 5.",
+  "answer": "Forecast top 5 in the Netherlands, 25 Nov-8 Dec 2011, by units: 1) 22629 SPACEBOY LUNCH BOX (~160), 2) 22630 DOLLY GIRL LUNCH BOX (~156), 3) 22326 ROUND SNACK BOXES SET OF4 WOODLAND (~95), 4) 21731 RED TOADSTOOL LED NIGHT LIGHT (~87), 5) 22029 SPACEBOY BIRTHDAY CARD (~80). Low confidence: the Dutch market is driven by a few large orders, and in the backtest none of the predicted top 5 made the actual top 5.",
+  "value": ["22629", "22630", "22326", "21731", "22029"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast units sold (sum of Quantity) per StockCode in the Netherlands, 2011-11-25 to 2011-12-08, with an 80% range (low_80, high_80)",
+  "tabpfn_calls": 2
+}

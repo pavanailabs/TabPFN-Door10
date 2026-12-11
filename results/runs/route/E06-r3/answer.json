@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "'will we sell next week' points to a forecast for 2011-11-25 to 2011-12-01, after the data's last date of 2011-11-24. But 'GOLDEN REINDEER SNOW GLOBE' matches no Description or StockCode in the file. No row contains 'SNOW GLOBE', and the closest gold reindeer items are 23220 REINDEER HEART DECORATION GOLD and 85033G SET/6 GOLD REINDEER T-LIGHT CANDLES.",
+  "reason": "The product has no sales history in the data, so there is nothing to count and nothing to base a forecast on.",
+  "reading": "Units (sum of Quantity) of a product called GOLDEN REINDEER SNOW GLOBE over the 7 days 2011-11-25 to 2011-12-01. This would be a prediction if the product existed, but it does not appear in the catalogue. The closest questions the data can answer are next-week units for an existing gold reindeer item, such as 23220 REINDEER HEART DECORATION GOLD or 85033G SET/6 GOLD REINDEER T-LIGHT CANDLES."
+}

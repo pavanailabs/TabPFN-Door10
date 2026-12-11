@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"So far in 2011\" = 2011-01-01 to 2011-11-24, fully inside the data (last date 2011-11-24); past tense \"what was\"",
+  "reason": "The period asked about is already in the file, so the busiest day and its revenue can be computed directly from the rows.",
+  "reading": "Among days from 2011-01-01 to 2011-11-24, find the busiest day, taken as the day with the most orders (distinct Invoice numbers), and report that day's revenue (sum of Quantity * Price). Ties or the alternative reading (busiest = highest revenue) can be noted alongside.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

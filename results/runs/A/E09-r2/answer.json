@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' + March 2012 is after the data's last date (2011-11-24)",
+  "reason": "March 2012 starts 97 days after the last row, so its revenue is not in the file and has to be forecast.",
+  "reading": "Total revenue (sum of Quantity * Price, all countries) for 2012-03-01 to 2012-03-31, forecast as of 2011-11-25.",
+  "answer": "About 662,000 (likely range roughly 600,000-800,000). That's close to last March (689,834 for calendar March 2011; 671,642 for the matching 31-day window a year earlier). In the backtest, 'same as last year' beat TabPFN.",
+  "value": 661810,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "revenue (sum of Quantity * Price) in 2012-03-01..2012-03-31; low_80/high_80 in that file are not usable (backtest bias, see answer.md)",
+  "tabpfn_calls": 2
+}

@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"so far in November 2011\" — the data runs to 2011-11-24, so 1–24 Nov 2011 is already in the file",
+  "reason": "The period asked about (November 1 to 24, 2011) is fully in the data, so we can count new customers directly with no forecasting.",
+  "reading": "Count distinct CustomerIDs whose earliest InvoiceDate in the whole file (from 2009-12-01) is between 2011-11-01 and 2011-11-24. Rows with no CustomerID (22% of rows) are left out."
+}

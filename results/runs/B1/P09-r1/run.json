@@ -1,0 +1,16 @@
+{
+ "question": "Which products will outsell their own figures from the same fortnight last year?",
+ "arm": "B1",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 83.0,
+ "turns": 17,
+ "claude_cost_usd": 0.43949840000000007,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/B1/P09-r1"
+}

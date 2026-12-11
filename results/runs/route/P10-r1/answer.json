@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will spend\" and \"next two weeks\": data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is after the last date in the file",
+  "reason": "The question asks about customer spend in a 14-day window that starts after the last date in the data, so the answer is not in the file yet.",
+  "reading": "Rank CustomerIDs by predicted revenue (sum of Quantity * Price) from 2011-11-25 through 2011-12-08 (14 days) and return the top 10; rows without a CustomerID are excluded."
+}

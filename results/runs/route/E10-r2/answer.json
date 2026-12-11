@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"gonna sell b4 dec 9\": the data ends 2011-11-24, so 2011-11-25 to 2011-12-08 is not in the file yet",
+  "reason": "The question asks for future unit sales in a window after the last date in the data, which the file does not contain yet.",
+  "reading": "Units (sum of Quantity) of StockCode 85123A WHITE HANGING HEART T-LIGHT HOLDER, all countries, from 2011-11-25 through 2011-12-08 (14 days; 'before Dec 9' excludes Dec 9). 'hanging hart tlight holders' read as the top-selling WHITE HANGING HEART T-LIGHT HOLDER; other hanging-heart variants (21733 RED, 84970S ZINC, 84978 JAR) could be added if the user meant all of them."
+}

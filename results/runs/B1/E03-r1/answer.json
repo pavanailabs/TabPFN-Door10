@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will ... end up with'; November 2011 runs to 30 Nov but the data ends 24 Nov 2011",
+  "reason": "2,255 orders are already recorded for 1-24 Nov; the remaining 25-30 Nov is not in the data and must be forecast.",
+  "reading": "Total distinct invoices (orders) dated 1-30 Nov 2011 = 2,255 observed through 24 Nov + forecast for 25-30 Nov (5 trading days: Fri, Sun, Mon, Tue, Wed; the shop does not trade Saturdays).",
+  "answer": "About 2,805 orders (80% range roughly 2,745-2,865): 2,255 already booked plus ~550 expected on 25-30 Nov.",
+  "value": 2805,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "total distinct orders (invoices) in November 2011, with 80% range",
+  "tabpfn_calls": 0
+}

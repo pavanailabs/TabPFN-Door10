@@ -1,0 +1,121 @@
+{
+ "task": "regression",
+ "entity": "StockCode",
+ "scale": "none",
+ "predict_window": [
+  "2011-11-25",
+  "2011-12-08"
+ ],
+ "target": {
+  "type": "amount"
+ },
+ "rows_predicted": 1510,
+ "backtest": {
+  "origins": [
+   "2011-10-28"
+  ],
+  "rows": 1439,
+  "mae": 7.1,
+  "wape": 0.9664,
+  "spearman": 0.3591,
+  "precision_at_10": 0.6,
+  "range_coverage_in_backtest": 0.798,
+  "mae_if_same_as_last_year": 7.85,
+  "mae_if_recent_pace": 7.9,
+  "best_in_backtest": "tabpfn"
+ },
+ "predicted_total": 2864.6,
+ "top": [
+  {
+   "StockCode": "22326",
+   "prediction": 47.588,
+   "sum_same_window_last_year": 72.0,
+   "sum_last_28d": 186.0,
+   "recent_pace": 93.0,
+   "low_80": 11.373,
+   "high_80": 445.654
+  },
+  {
+   "StockCode": "20725",
+   "prediction": 47.002,
+   "sum_same_window_last_year": 40.0,
+   "sum_last_28d": 160.0,
+   "recent_pace": 80.0,
+   "low_80": 11.224,
+   "high_80": 440.275
+  },
+  {
+   "StockCode": "23084",
+   "prediction": 46.014,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 2080.0,
+   "recent_pace": 1040.0,
+   "low_80": 10.972,
+   "high_80": 431.184
+  },
+  {
+   "StockCode": "23203",
+   "prediction": 43.926,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 385.0,
+   "recent_pace": 192.5,
+   "low_80": 10.44,
+   "high_80": 411.991
+  },
+  {
+   "StockCode": "22556",
+   "prediction": 41.707,
+   "sum_same_window_last_year": 48.0,
+   "sum_last_28d": 156.0,
+   "recent_pace": 78.0,
+   "low_80": 9.876,
+   "high_80": 391.598
+  },
+  {
+   "StockCode": "22629",
+   "prediction": 40.1,
+   "sum_same_window_last_year": 48.0,
+   "sum_last_28d": 120.0,
+   "recent_pace": 60.0,
+   "low_80": 9.466,
+   "high_80": 376.82
+  },
+  {
+   "StockCode": "22382",
+   "prediction": 36.585,
+   "sum_same_window_last_year": 20.0,
+   "sum_last_28d": 140.0,
+   "recent_pace": 70.0,
+   "low_80": 8.571,
+   "high_80": 344.505
+  },
+  {
+   "StockCode": "21731",
+   "prediction": 35.824,
+   "sum_same_window_last_year": 168.0,
+   "sum_last_28d": 235.0,
+   "recent_pace": 117.5,
+   "low_80": 8.377,
+   "high_80": 337.511
+  },
+  {
+   "StockCode": "22551",
+   "prediction": 35.393,
+   "sum_same_window_last_year": 36.0,
+   "sum_last_28d": 157.0,
+   "recent_pace": 78.5,
+   "low_80": 8.267,
+   "high_80": 333.548
+  },
+  {
+   "StockCode": "22630",
+   "prediction": 34.885,
+   "sum_same_window_last_year": 24.0,
+   "sum_last_28d": 48.0,
+   "recent_pace": 24.0,
+   "low_80": 8.138,
+   "high_80": 328.881
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

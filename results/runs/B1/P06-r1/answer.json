@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'how likely ... order again within the next two weeks'; data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is not in the file",
+  "reason": "The question asks about a future window that the data does not cover yet, so it needs a forecast.",
+  "reading": "For each of the 105 German customers with a CustomerID, the probability of at least one order (invoice) between 2011-11-25 and 2011-12-08 (14 days).",
+  "answer": "About 29 of 105 German customers are expected to order. 12 frequent, recent buyers (e.g. 12569, 12720, 12471, 12474, 12476) are about 75% likely. 21 more are about 50% likely. 50 customers who have not ordered for over 60 days are 15% or less. TabPFN was not available, so these come from a hand-set recency/frequency rule.",
+  "value": [12569, 12720, 12471, 12474, 12476, 12500, 12621, 12709, 12477, 12619, 12705, 12708],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability the customer places at least one order between 2011-11-25 and 2011-12-08 (hand-set rule from recency and 90-day order count, not a fitted model)",
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' + window 25 Nov-8 Dec 2011 starts the day after the data's last date (24 Nov 2011)",
+  "reason": "The 14-day window is entirely after the last date in the file, so revenue there has to be forecast.",
+  "reading": "Top 20 StockCodes by revenue (sum of Quantity * Price) over the 14 days 25 Nov-8 Dec 2011, all countries, excluding postage/fee codes. Estimated by analyst judgement (TabPFN not available): recent pace (last 14 days and last 28 days scaled to 14) adjusted by last year's mid-Nov to early-Dec change, with Christmas decorations damped.",
+  "answer": "1 Rabbit Night Light (23084), 2 Paper Chain Kit 50's Christmas (22086), 3 Chilli Lights (79321), 4 White Hanging Heart T-Light Holder (85123A), 5 Regency Cakestand 3 Tier (22423), 6 Hot Water Bottle Tea and Sympathy (22114), 7 Hot Water Bottle Keep Calm (23355), 8 Small Popcorn Holder (22197), 9 Jumbo Bag Red Retrospot (85099B), 10 Paper Chain Kit Vintage Christmas (22910), 11 Jumbo Bag Vintage Doily (23203), 12 Red Woolly Hottie White Heart (84029E), 13 Jumbo Bag Paisley Park (23581), 14 Chocolate Hot Water Bottle (22112), 15 Jumbo Bag 50's Christmas (23344), 16 Rotating Silver Angels T-Light Holder (84347), 17 White Skull Hot Water Bottle (21479), 18 Baking Set 9 Piece Retrospot (22138), 19 Doormat Keep Calm and Come In (23284), 20 Set 6 School Milk Bottles in Crate (23328)",
+  "value": ["23084", "22086", "79321", "85123A", "22423", "22114", "23355", "22197", "85099B", "22910", "23203", "84029E", "23581", "22112", "23344", "84347", "21479", "22138", "23284", "23328"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "estimated revenue (GBP, Quantity * Price) per StockCode in 25 Nov-8 Dec 2011; judgement-based, not a fitted model",
+  "tabpfn_calls": 0
+}

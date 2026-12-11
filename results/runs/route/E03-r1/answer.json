@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will ... end up with in total\"; November 2011 runs to 2011-11-30, but the data ends 2011-11-24",
+  "reason": "Nov 1-24 is in the data, but Nov 25-30 (6 days) is after the last date, so the month total depends on orders not yet recorded.",
+  "reading": "Total distinct invoices (orders) dated 2011-11-01 to 2011-11-30 = known count for Nov 1-24 (lookup) plus a forecast of orders for Nov 25-30 (predict_from 2011-11-25, horizon_days 6, entity null, measure orders, target amount)."
+}

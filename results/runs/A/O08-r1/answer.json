@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"Who supplies\" - asks for a supplier; the file has no supplier/vendor column",
+  "reason": "The data records sales (Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country) and contains no supplier information.",
+  "reading": "Identify the vendor(s) the shop buys paper chain kits from (StockCodes 22083, 22084, 22085, 22086, 22910, 22911).",
+  "answer": "The data cannot answer this: it has no supplier column. It only records sales to customers.",
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

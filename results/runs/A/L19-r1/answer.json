@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "25 Nov - 8 Dec 2010 is before the data's last date (2011-11-24)",
+  "reason": "The whole period asked about is already in the file, so the answer is a sum of recorded sales.",
+  "reading": "Sum of Quantity for StockCode 22086 (PAPER CHAIN KIT 50'S CHRISTMAS), invoices dated 2010-11-25 through 2010-12-08 inclusive, all countries.",
+  "answer": "2,407 units",
+  "value": 2407,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

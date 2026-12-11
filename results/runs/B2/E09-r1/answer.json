@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' + March 2012 is after the last date in the data (2011-11-24)",
+  "reason": "March 2012 starts 97 days after the data ends, so its revenue is not in the file.",
+  "reading": "Total revenue (sum of Quantity * Price, all countries, all customers) for 1-31 March 2012.",
+  "answer": "About 672,000 (80% range roughly 648,000 to 787,000), in the currency of the Price column.",
+  "value": 671642,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

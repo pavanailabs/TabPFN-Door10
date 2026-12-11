@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"On average ... in 2011\"; 2011 is in the data (2011-01-01 to 2011-11-24, last date in file), no 'will'/'next' wording",
+  "reason": "Average lines per invoice is a descriptive ratio over invoices already recorded in 2011, so it can be computed directly from the file.",
+  "reading": "Mean number of rows (lines) per distinct Invoice for invoices dated 2011-01-01 through 2011-11-24, the last date in the data; December 2011 is not in the file, and a per-invoice average does not need it, so this is reported as 2011 to date."
+}

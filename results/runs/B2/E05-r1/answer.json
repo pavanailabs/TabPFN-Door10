@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'Will next week': the week 2011-11-25 to 2011-12-01 is after the last date in the data (2011-11-24)",
+  "reason": "Next week's orders are not in the file yet, so they have to be forecast and compared with last week's actual count.",
+  "reading": "Orders = distinct invoices. Last week = 2011-11-18..2011-11-24 (684 orders). Next week = 2011-11-25..2011-12-01. Will next week have more than 684?",
+  "answer": "Probably yes, but it's close. The model forecasts about 752 orders (80% range 642-774) against 684 last week. The simpler 'same as last year' rule did better in the backtest and says about 669, which would be a no.",
+  "value": true,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast number of orders (distinct invoices) in 2011-11-25..2011-12-01",
+  "tabpfn_calls": 0
+}

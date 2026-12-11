@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will order\" + window 25 Nov-8 Dec 2011 starts after the data's last date (24 Nov 2011)",
+  "reason": "The 14-day window is entirely after the last date in the file, so the answer is not in the data yet.",
+  "reading": "Number of distinct CustomerIDs placing at least one order from 25 Nov to 8 Dec 2011 inclusive (orders without a CustomerID cannot be counted).",
+  "answer": "About 860 different customers (80% range roughly 750-1,040).",
+  "value": 860,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

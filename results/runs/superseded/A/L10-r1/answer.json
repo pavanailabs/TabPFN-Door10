@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "'2011 revenue' — 2011 data runs 2011-01-04 to 2011-11-24, all inside the file",
+  "reason": "The share of revenue is a sum over a period already in the data, so it is a lookup.",
+  "reading": "2011 year to date (1 Jan to 24 Nov 2011, the last date in the data); revenue = Quantity * Price; UK revenue divided by revenue from all countries.",
+  "answer": "About 83.9% of 2011 revenue (to 24 Nov) came from the United Kingdom: £7,226,057 of £8,611,291.",
+  "value": 0.8391,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

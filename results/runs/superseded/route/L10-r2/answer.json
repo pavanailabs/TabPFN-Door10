@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"2011 revenue\" vs. data last date 2011-11-24: the year 2011 is only partly in the file (Jan 1 to Nov 24; Nov 25 to Dec 31 missing)",
+  "reason": "Full calendar 2011 would need about five weeks of revenue not in the data yet, but the share asked about can be computed for 2011 so far, and a share is unlikely to shift much over the missing weeks.",
+  "reading": "UK share of revenue (sum of Quantity * Price) for 2011 year to date, 2011-01-01 through 2011-11-24, answered as a lookup; noted that the full-year figure would need the missing Nov 25 to Dec 31 data."
+}

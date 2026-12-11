@@ -1,0 +1,7 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"sitting in the warehouse right now\" (stock on hand); the file has only sales lines: Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country",
+  "reason": "The question asks for current inventory, and the data has no stock, receipt or warehouse column. Units sold cannot be turned into units on hand without knowing opening stock and deliveries.",
+  "reading": "Stock on hand of hanging heart holders (e.g. WHITE HANGING HEART T-LIGHT HOLDER, 85123A) as of 2011-11-25, the day after the last date in the data. Closest question the data can answer: how many hanging heart holders were sold (e.g. in total, or in the last 28 days up to 2011-11-24)."
+}

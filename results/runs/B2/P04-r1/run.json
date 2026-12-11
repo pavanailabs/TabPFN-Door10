@@ -1,0 +1,16 @@
+{
+ "question": "What are the expected sales of the RABBIT NIGHT LIGHT, in units, for the week starting tomorrow?",
+ "arm": "B2",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 133.0,
+ "turns": 22,
+ "claude_cost_usd": 0.41243799999999997,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/B2/P04-r1"
+}

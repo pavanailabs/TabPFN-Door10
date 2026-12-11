@@ -1,0 +1,5 @@
+4 runs to do; TabPFN tokens spent so far 1,750,703; estimate for these 120,000; cap 3,500,000
+E10 r1 A: prediction (ok) 174.8s tokens=44599 total=1,795,302
+E11 r1 A: lookup (ok) 31.8s tokens=0 total=1,795,302
+E12 r1 A: out_of_scope (ok) 28.1s tokens=0 total=1,795,302
+E13 r1 A: ambiguous (ok) 175.8s tokens=47195 total=1,842,497

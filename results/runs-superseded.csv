@@ -1,0 +1,33 @@
+id,kind,arm,repeat,route_only,route,answered_as,gold_route,acceptable,route_ok,seconds,turns,claude_cost_usd,tabpfn_tokens,model,commit,outside_access,exit_code,out,why
+L07,lookup,A,1,True,lookup,,lookup,lookup,True,22.7,5,0.1214384,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L07-r1,old wording
+L08,lookup,A,1,True,ambiguous,lookup,lookup,lookup,False,22.8,5,0.1263632,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L08-r1,old wording
+L10,lookup,A,1,True,ambiguous,,lookup,lookup,False,50.5,5,0.1235,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L10-r1,old wording
+L11,lookup,A,1,True,ambiguous,lookup,lookup,lookup,False,33.4,5,0.1245031999999999,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L11-r1,old wording
+L13,lookup,A,1,True,ambiguous,lookup,lookup,lookup,False,37.2,5,0.130684,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L13-r1,old wording
+L15,lookup,A,1,True,ambiguous,lookup,lookup,lookup,False,62.6,5,0.1215626,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L15-r1,old wording
+L18,lookup,A,1,True,ambiguous,,lookup,lookup,False,22.4,5,0.1265856,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L18-r1,old wording
+L07,lookup,A,2,True,lookup,lookup,lookup,lookup,True,15.5,5,0.1211922,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L07-r2,old wording
+L08,lookup,A,2,True,ambiguous,lookup,lookup,lookup,False,17.6,5,0.1247008,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L08-r2,old wording
+L10,lookup,A,2,True,ambiguous,lookup,lookup,lookup,False,15.4,5,0.1211236,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L10-r2,old wording
+L11,lookup,A,2,True,ambiguous,lookup,lookup,lookup,False,16.4,5,0.1247755999999999,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L11-r2,old wording
+L13,lookup,A,2,True,lookup,,lookup,lookup,True,15.3,5,0.1194416,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L13-r2,old wording
+L15,lookup,A,2,True,ambiguous,,lookup,lookup,False,16.0,5,0.1228682,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L15-r2,old wording
+L18,lookup,A,2,True,ambiguous,lookup,lookup,lookup,False,18.8,5,0.1306198,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L18-r2,old wording
+L07,lookup,A,3,True,ambiguous,lookup,lookup,lookup,False,43.9,5,0.1249488,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L07-r3,old wording
+L08,lookup,A,3,True,ambiguous,lookup,lookup,lookup,False,49.7,5,0.1227608,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L08-r3,old wording
+L10,lookup,A,3,True,ambiguous,lookup,lookup,lookup,False,47.9,5,0.1274114,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L10-r3,old wording
+L11,lookup,A,3,True,ambiguous,lookup,lookup,lookup,False,44.8,5,0.1274528,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L11-r3,old wording
+L13,lookup,A,3,True,lookup,,lookup,lookup,True,45.4,5,0.1204024,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L13-r3,old wording
+L15,lookup,A,3,True,ambiguous,lookup,lookup,lookup,False,25.9,5,0.1245548,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L15-r3,old wording
+L18,lookup,A,3,True,ambiguous,lookup,lookup,lookup,False,19.3,5,0.1259314,,claude-opus-5-5,45a8b67,,0,results/runs/superseded/route/L18-r3,old wording
+L07,lookup,A,1,False,lookup,lookup,lookup,lookup,True,32.7,8,0.1689504,0.0,claude-opus-5-5,45a8b67,,0,results/runs/superseded/A/L07-r1,old wording
+L08,lookup,A,1,False,lookup,lookup,lookup,lookup,True,48.3,8,0.175312,0.0,claude-opus-5-5,45a8b67,,0,results/runs/superseded/A/L08-r1,old wording
+L10,lookup,A,1,False,lookup,lookup,lookup,lookup,True,35.8,8,0.1726856,0.0,claude-opus-5-5,45a8b67,,0,results/runs/superseded/A/L10-r1,old wording
+L11,lookup,A,1,False,ambiguous,lookup,lookup,lookup,False,36.3,8,0.18222,0.0,claude-opus-5-5,45a8b67,,0,results/runs/superseded/A/L11-r1,old wording
+L13,lookup,A,1,False,lookup,lookup,lookup,lookup,True,33.4,8,0.1801267999999999,0.0,claude-opus-5-5,45a8b67,,0,results/runs/superseded/A/L13-r1,old wording
+L15,lookup,A,1,False,ambiguous,lookup,lookup,lookup,False,42.2,8,0.1918946,0.0,claude-opus-5-5,45a8b67,,0,results/runs/superseded/A/L15-r1,old wording
+L18,lookup,A,1,False,ambiguous,lookup,lookup,lookup,False,45.6,9,0.2242702,0.0,claude-opus-5-5,45a8b67,/tmp/tinsel_busiest.py,0,results/runs/superseded/A/L18-r1,old wording
+E10,prediction,A,1,False,,,prediction,prediction,False,93.8,18,0.3745842,0.0,claude-opus-5-5,45a8b67,,1,,failed: Claude Code usage limit (run files not kept)
+E11,lookup,A,1,False,,,lookup,lookup,False,3.5,1,0.0,0.0,claude-opus-5-5,45a8b67,,1,,failed: Claude Code usage limit (run files not kept)
+E12,out_of_scope,A,1,False,,,out_of_scope,out_of_scope,False,3.5,1,0.0,0.0,claude-opus-5-5,45a8b67,,1,,failed: Claude Code usage limit (run files not kept)
+E13,ambiguous,A,1,False,,,ambiguous,prediction|ambiguous,False,3.5,1,0.0,0.0,claude-opus-5-5,45a8b67,,1,,failed: Claude Code usage limit (run files not kept)

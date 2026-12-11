@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will we sell\" and \"next two weeks\"; data ends 2011-11-24, so the window is 2011-11-25 to 2011-12-08",
+  "reason": "The window asked about is after the last date in the file, so the sales are not in the data yet.",
+  "reading": "Units (sum of Quantity) of StockCode 23428 IVORY RETRO KITCHEN WALL CLOCK sold 2011-11-25 through 2011-12-08 (14 days).",
+  "answer": "About 40 units (rough 80% range 20-70). Judgement-based estimate: no model was run, because the product only launched on 2011-11-17.",
+  "value": 40,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "units sold in the 14-day window 2011-11-25 to 2011-12-08 (analyst estimate, not a model output)",
+  "tabpfn_calls": 0
+}

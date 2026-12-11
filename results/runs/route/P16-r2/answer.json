@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will sell nothing at all in the next two weeks\" — the window 2011-11-25 to 2011-12-08 is after the data's last date (2011-11-24)",
+  "reason": "The question asks about sales in a two-week period that starts after the last date in the file, so the answer is not in the data yet and must be forecast.",
+  "reading": "Entity = product (StockCode), limited to products with at least one sale in the last three months (2011-08-25 to 2011-11-24). For each one, predict whether it sells zero units (sum of Quantity = 0) from 2011-11-25 to 2011-12-08 (horizon 14 days, predict_from 2011-11-25). This is a yes/no classification (target 'any', with 'no sale' as the answer) and returns the products most likely to sell nothing."
+}

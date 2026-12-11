@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"placed an order in September 2011\" — past tense, and September 2011 falls fully inside the data (2009-12-01 to 2011-11-24)",
+  "reason": "The whole period asked about is already in the file, so the answer is a count of what happened, not a forecast.",
+  "reading": "Count the unique non-missing CustomerID values with at least one invoice dated 2011-09-01 to 2011-09-30 (rows without a CustomerID can't be told apart and are left out)."
+}

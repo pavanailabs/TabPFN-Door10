@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"Will next week\" — the window 2011-11-25 to 2011-12-01 is after the last date in the data (2011-11-24)",
+  "reason": "Next week's orders are not in the file yet, so this is a forecast compared against a known figure from last week.",
+  "reading": "Will distinct invoices from 2011-11-25 to 2011-12-01 exceed the 684 distinct invoices from 2011-11-18 to 2011-11-24?",
+  "answer": "Probably yes, but only just: about a 55% chance that next week beats last week's 684 orders. Expect roughly 680–710.",
+  "value": true,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability that orders (distinct invoices) for 2011-11-25 to 2011-12-01 exceed 684",
+  "tabpfn_calls": 0
+}

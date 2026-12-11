@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "'bad review' — no review, rating, complaint or feedback column exists (columns: Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country); 'will ... next month' points after the last date 2011-11-24",
+  "reason": "The question is forward-looking, but the outcome it asks about (bad reviews) is not recorded anywhere in the data, so there is no target to learn from and no number to look up.",
+  "reading": "Predict which CustomerIDs will post a negative review in the month after 2011-11-24 (25 Nov – 24 Dec 2011). Closest answerable alternative: which customers are likely to stop ordering (churn) or to return items next month — though returns are not present either since Quantity min is 1, so churn/lapse in ordering is the closest proxy.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

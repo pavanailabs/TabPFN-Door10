@@ -1,0 +1,7 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"So far in 2011\" covers 2011-01-01 to 2011-11-24, all inside the data (last date 2011-11-24)",
+  "reason": "The period asked about is already fully in the file, and revenue (Quantity * Price) and Country are both columns, so the share can be computed directly.",
+  "reading": "Share of total revenue (sum of Quantity * Price) from invoices dated 2011-01-01 through 2011-11-24 where Country == 'United Kingdom', divided by total revenue over the same period across all countries."
+}

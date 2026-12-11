@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "October 2011 is before the data's last date (2011-11-24)",
+  "reason": "The whole of October 2011 is in the file, so the answer is a sum over existing rows.",
+  "reading": "Sum of Quantity for StockCode 85123A (WHITE HANGING HEART T-LIGHT HOLDER), invoices dated 2011-10-01 to 2011-10-31, all countries.",
+  "answer": "1,698 units sold in October 2011 (168 order lines across 162 invoices).",
+  "value": 1698,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

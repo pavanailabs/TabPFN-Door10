@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"places their first order tomorrow\" (2011-11-25, the day after the data's last date 2011-11-24), \"how likely\", \"within two weeks\" (window 2011-11-25 to 2011-12-09, entirely after the data)",
+  "reason": "The question is about a hypothetical new German customer and a 14-day window that starts after the last date in the file, so the outcome is not in the data and must be predicted.",
+  "reading": "Probability that a new customer from Germany whose first invoice is on 2011-11-25 places at least one more order (a distinct Invoice) within the 14 days after it. This is a yes/no classification for a hypothetical customer. Training examples can be built from past German first-time customers, labelled by whether they reordered within 14 days of their first order."
+}

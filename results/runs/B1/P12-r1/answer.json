@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"won't order in the next two weeks\": 2011-11-25 to 2011-12-08, after the last date in the data (2011-11-24)",
+  "reason": "The window comes after the end of the data, so whether these customers order is not known yet.",
+  "reading": "Top 50 customers with a CustomerID by 2011 revenue (Quantity*Price, 2011-01-01 to 2011-11-24). For each one, estimate the chance of at least one order between 2011-11-25 and 2011-12-08 and flag those under 50%. TabPFN was not available, so the estimates are an analyst's judgement from recency, the usual gap between orders, the last 28 days and the same window in 2010.",
+  "answer": "11 of the top 50 probably won't order: 12346, 15098 and 15749 look lapsed (no orders for 5-10 months), 12753 (Japan) orders only every ~2.5 months, and 17404, 13081, 12731, 12931, 12678, 13881 and 15838 order only about once a month and are less likely than not to fall in this window.",
+  "value": [12346, 15098, 15749, 12753, 17404, 13081, 12731, 12931, 12678, 13881, 15838],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "judgement-based probability that the customer places at least one order between 2011-11-25 and 2011-12-08",
+  "tabpfn_calls": 0
+}

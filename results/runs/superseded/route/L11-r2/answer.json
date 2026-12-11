@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'November 2011' vs. data last date 2011-11-24 (today = 2011-11-25); past tense 'placed'",
+  "reason": "November 2011 is only partly in the data (1-24 Nov), so the question could mean new customers so far this month (lookup) or the full-month total including 25-30 Nov (prediction); the past tense 'placed' points to what has already happened.",
+  "reading": "Count distinct CustomerIDs whose earliest invoice in the whole file (back to 2009-12-01) falls between 2011-11-01 and 2011-11-24, ignoring rows with no CustomerID; month-to-date, with a note that 25-30 Nov is not in the data yet."
+}

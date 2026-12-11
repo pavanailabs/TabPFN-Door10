@@ -1,0 +1,148 @@
+{
+ "task": "classification",
+ "entity": "StockCode",
+ "scale": "none",
+ "predict_window": [
+  "2011-11-25",
+  "2011-12-08"
+ ],
+ "target": {
+  "type": "above_last_year"
+ },
+ "rows_predicted": 3802,
+ "backtest": {
+  "origins": [
+   "2011-10-28"
+  ],
+  "rows": 3868,
+  "auc": 0.9086,
+  "accuracy_at_0.5": 0.828,
+  "brier": 0.1201,
+  "predicted_positives": 1120.5,
+  "actual_positives": 1398
+ },
+ "expected_positives": 1362.9,
+ "top": [
+  {
+   "StockCode": "23209",
+   "probability": 0.997,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1549.0
+  },
+  {
+   "StockCode": "23240",
+   "probability": 0.997,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 522.0
+  },
+  {
+   "StockCode": "22993",
+   "probability": 0.996,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1653.0
+  },
+  {
+   "StockCode": "22720",
+   "probability": 0.996,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 489.0
+  },
+  {
+   "StockCode": "23245",
+   "probability": 0.996,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 703.0
+  },
+  {
+   "StockCode": "23202",
+   "probability": 0.996,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1327.0
+  },
+  {
+   "StockCode": "23206",
+   "probability": 0.996,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1193.0
+  },
+  {
+   "StockCode": "22138",
+   "probability": 0.996,
+   "sum_same_window_last_year": 2.0,
+   "sum_last_28d": 1182.0
+  },
+  {
+   "StockCode": "23480",
+   "probability": 0.996,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 957.0
+  },
+  {
+   "StockCode": "23254",
+   "probability": 0.995,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 298.0
+  },
+  {
+   "StockCode": "23382",
+   "probability": 0.995,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 767.0
+  },
+  {
+   "StockCode": "23200",
+   "probability": 0.995,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 639.0
+  },
+  {
+   "StockCode": "23198",
+   "probability": 0.995,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 540.0
+  },
+  {
+   "StockCode": "23307",
+   "probability": 0.995,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 985.0
+  },
+  {
+   "StockCode": "23296",
+   "probability": 0.995,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 938.0
+  },
+  {
+   "StockCode": "23494",
+   "probability": 0.995,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 349.0
+  },
+  {
+   "StockCode": "23199",
+   "probability": 0.995,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1430.0
+  },
+  {
+   "StockCode": "23569",
+   "probability": 0.995,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 459.0
+  },
+  {
+   "StockCode": "22698",
+   "probability": 0.995,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 408.0
+  },
+  {
+   "StockCode": "22992",
+   "probability": 0.994,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 760.0
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'how are ... doing' (present tense, no period, no metric named); 'heart products' (no category column, only Description text)",
+  "reason": "The question names no period or measure and 'heart products' is not a defined category, but present-tense 'are doing' asks about performance already recorded in the data (through 2011-11-24), so no future window is involved.",
+  "reading": "Products whose Description contains 'HEART'; report their recent sales (units and revenue = Quantity * Price) for the latest period in the data, e.g. last 28 days to 2011-11-24 and year to date, compared with the same period a year earlier, plus top heart products."
+}

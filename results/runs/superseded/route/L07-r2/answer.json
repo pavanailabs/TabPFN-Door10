@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"on average ... in 2011\" with no forward-looking words; data covers 2011-01-01 to 2011-11-24",
+  "reason": "Lines per invoice is a descriptive average over invoices already recorded in 2011. The file covers 2011 through 24 Nov, so it can be computed directly. A partial year doesn't bias an average the way it would a total.",
+  "reading": "Mean number of rows (lines) per distinct Invoice, over invoices dated 2011-01-01 to 2011-11-24 (year to date, all countries).",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

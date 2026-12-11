@@ -1,0 +1,16 @@
+{
+ "question": "What will total revenue be for 25 Nov to 8 Dec 2011?",
+ "arm": "B1",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 41.2,
+ "turns": 9,
+ "claude_cost_usd": 0.2161528,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/B1/P07-r1"
+}

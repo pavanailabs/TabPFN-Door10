@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "profit margin (needs cost; the file has only Price and Quantity)",
+  "reason": "Profit margin needs cost of goods, and the data has no cost, margin or supplier price column.",
+  "reading": "Profit margin = (revenue - cost) / revenue for products whose Description contains 'JUMBO BAG'.",
+  "answer": "Can't be answered from this data: it records selling price and quantity but no cost, so margin is unknown. Closest answerable question: how much revenue (Quantity x Price) the jumbo bags brought in, overall or by period.",
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "'marketing email' and 'brought in' (asks for a cause/attribution); no campaign, email or channel column exists",
+  "reason": "The file has only invoice lines (Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country), with no marketing, campaign, email or referral data, so no order can be tied to an email.",
+  "reading": "Attribute November 2011 orders to a specific marketing email campaign.",
+  "answer": "Can't be answered from this data: there is no marketing email, campaign or traffic-source column, so orders can't be linked to any email.",
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

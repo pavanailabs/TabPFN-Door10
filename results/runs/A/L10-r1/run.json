@@ -1,0 +1,18 @@
+{
+ "question": "So far in 2011, what share of revenue has come from the United Kingdom?",
+ "arm": "A",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 29.3,
+ "turns": 8,
+ "claude_cost_usd": 0.1716156,
+ "tabpfn_tokens": 21694,
+ "route": "lookup",
+ "answered_as": "lookup",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/A/L10-r2"
+}

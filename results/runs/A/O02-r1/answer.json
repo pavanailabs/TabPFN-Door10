@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"What explains\" asks for a cause; September 2011 is inside the data (2009-12-01 to 2011-11-24)",
+  "reason": "The file records what was sold (invoices, products, quantities, prices, customers, countries) but has no columns for causes such as marketing campaigns, promotions, new sales channels or customer events, so it cannot say why orders rose.",
+  "reading": "Why did the number of orders (distinct invoices) rise in September 2011?",
+  "answer": "The data cannot explain why orders jumped in September 2011: it has no information on causes (campaigns, promotions, pricing decisions, seasonal buying plans, new accounts won). Closest answerable question: how did September 2011 orders break down versus August 2011 and September 2010 by country, customer (new vs returning) and product, i.e. where the extra orders came from.",
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

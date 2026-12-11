@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will outsell' and 'the same fortnight': the data ends 2011-11-24, so the next fortnight is 2011-11-25 to 2011-12-08, which is not in the file yet",
+  "reason": "The fortnight being asked about comes after the last date in the data, so the outcome has to be forecast.",
+  "reading": "For each product active in the last year: will its units sold (sum of Quantity) from 2011-11-25 to 2011-12-08 be higher than its units from the same 14 days in 2010? Products are ranked by how likely that is.",
+  "answer": "About 830 of 3,802 active products are more likely than not to beat last year's fortnight (the probabilities add up to about 960 expected). Most of these (570) sold nothing in that fortnight last year, mainly 2011 launches such as JUMBO BAG VINTAGE DOILY (23203), BOX OF 6 CHRISTMAS CAKE DECORATIONS (23382) and the pantry/regency tin sets, each about 98-99% likely. Among products that sold at least 50 units in that fortnight last year, only 12 are favoured, led by FOLKART STAR CHRISTMAS DECORATIONS (35953, 73%), GLITTER CHRISTMAS STAR (21819, 63%) and GROW A FLYTRAP OR SUNFLOWER IN TIN (22693, 62%).",
+  "value": ["23203", "23382", "22720", "23243", "23240", "23245", "23480", "23298", "23173", "22722", "23569", "23355", "23293", "23296", "23254", "23256", "23238", "23389", "23108", "23209"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability that the product's units sold from 2011-11-25 to 2011-12-08 are higher than in the same 14 days of 2010",
+  "tabpfn_calls": 0
+}

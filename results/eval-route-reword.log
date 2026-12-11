@@ -1,0 +1,22 @@
+21 runs to do; TabPFN tokens spent so far 687,055; estimate for these 0; cap 3,500,000
+L07 r4 A: lookup (ok) 14.9s tokens=None total=687,055
+L08 r4 A: lookup (ok) 15.1s tokens=None total=687,055
+L10 r4 A: lookup (ok) 15.0s tokens=None total=687,055
+L11 r4 A: lookup (ok) 15.8s tokens=None total=734,250
+L13 r4 A: lookup (ok) 15.7s tokens=None total=734,250
+L15 r4 A: lookup (ok) 16.5s tokens=None total=734,250
+L18 r4 A: ambiguous (WRONG) 17.3s tokens=None total=734,250
+L07 r5 A: lookup (ok) 15.3s tokens=None total=734,250
+L08 r5 A: lookup (ok) 15.0s tokens=None total=734,250
+L10 r5 A: lookup (ok) 15.4s tokens=None total=734,250
+L11 r5 A: lookup (ok) 16.2s tokens=None total=734,250
+L13 r5 A: lookup (ok) 17.6s tokens=None total=734,250
+L15 r5 A: lookup (ok) 27.7s tokens=None total=737,294
+L18 r5 A: lookup (ok) 19.8s tokens=None total=780,171
+L07 r6 A: lookup (ok) 19.3s tokens=None total=781,353
+L08 r6 A: lookup (ok) 15.3s tokens=None total=781,353
+L10 r6 A: lookup (ok) 15.0s tokens=None total=781,353
+L11 r6 A: lookup (ok) 20.0s tokens=None total=781,353
+L13 r6 A: lookup (ok) 16.1s tokens=None total=781,353
+L15 r6 A: lookup (ok) 15.1s tokens=None total=781,353
+L18 r6 A: ambiguous (WRONG) 20.2s tokens=None total=781,353

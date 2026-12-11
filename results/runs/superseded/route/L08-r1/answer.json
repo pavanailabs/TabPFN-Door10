@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"did place ... in 2011\" (past tense) vs. data ending 2011-11-24, so 2011 is only covered through Nov 24 and Nov 25-Dec 31 is not in the file",
+  "reason": "The past tense asks what already happened, and Jan 1-Nov 24 2011 is fully in the data; only a full-calendar-year reading would need a forecast for the last ~5 weeks.",
+  "reading": "Count of distinct invoices for CustomerID 12347 dated 2011-01-01 through 2011-11-24 (year to date, today being 2011-11-25), noting the year is not yet complete.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

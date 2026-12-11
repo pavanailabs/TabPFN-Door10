@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "December 2009 and December 2010 both fall inside the data range (2009-12-01 to 2011-11-24)",
+  "reason": "Both months are fully covered by the file, so revenue for each can be summed directly and compared.",
+  "reading": "Compare total revenue (sum of Quantity * Price) for all invoices dated 2010-12-01..2010-12-31 against 2009-12-01..2009-12-31, all countries; yes if December 2010 is higher."
+}

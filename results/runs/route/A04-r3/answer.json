@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "\"going to beat last year\" with data ending 2011-11-24 (today = 2011-11-25); the rest of the 2011 Christmas season is not in the file. \"Christmas decorations\" has no category column and no measure or window is named.",
+  "reason": "The outcome lies after the last date in the data, so it needs a forecast, but the product group, the measure and the comparison window are not stated, so it can be read more than one way.",
+  "reading": "Christmas decorations = products whose Description contains CHRISTMAS or XMAS (185 StockCodes). Forecast their total revenue (Quantity * Price) from 2011-11-25 to 2011-12-24 (30 days, the run-up to Christmas) and compare it with the same window in 2010 (2010-11-25 to 2010-12-24). Yes/no: above_last_year. Other readings: per-product rather than group total, units instead of revenue, or the full season since September (partly already in the data)."
+}

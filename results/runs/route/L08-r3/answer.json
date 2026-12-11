@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"so far in 2011\" — the period 2011-01-01 to 2011-11-24 is entirely inside the data (last date 2011-11-24); 'today' is 2011-11-25",
+  "reason": "The question asks for a count over a period the file already covers, so the answer is in the data.",
+  "reading": "Number of distinct Invoice values for CustomerID 12347 with InvoiceDate from 2011-01-01 through 2011-11-24 (the last date in the data)."
+}

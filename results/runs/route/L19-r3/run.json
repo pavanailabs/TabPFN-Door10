@@ -1,0 +1,18 @@
+{
+ "question": "How many units of PAPER CHAIN KIT 50'S CHRISTMAS did we sell between 25 Nov and 8 Dec 2010?",
+ "arm": "A",
+ "route_only": true,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 15.3,
+ "turns": 5,
+ "claude_cost_usd": 0.12074399999999999,
+ "tabpfn_tokens": null,
+ "route": "lookup",
+ "answered_as": null,
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/route/L19-r3"
+}

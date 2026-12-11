@@ -1,0 +1,12 @@
+{
+ "route": "prediction",
+ "answered_as": "prediction",
+ "cue": "'probably won't order in the next two weeks': the window 2011-11-25 to 2011-12-08 is after the data's last date, 2011-11-24",
+ "reason": "The question asks about orders in a window the data does not cover yet.",
+ "reading": "Take the top 50 CustomerIDs by 2011 revenue (Quantity*Price, 1 Jan to 24 Nov 2011). For each one, estimate the probability of at least one invoice from 25 Nov to 8 Dec 2011, and flag those under 50%.",
+ "answer": "9 of the top 50 probably won't order: 12346, 15749 and 15098 (each under 5%, and none has ordered in over 5 months), then 12753 (7%), 17404 (18%), 14088 (29%), 13081 (34%), 12731 (36%) and 14607 (41%). 12678 (50%) and 17381 (51%) are close to even.",
+ "value": ["12346", "15749", "15098", "12753", "17404", "14088", "13081", "12731", "14607"],
+ "predictions_file": "frame/predictions.csv",
+ "predictions_meaning": "probability the customer places at least one order (invoice) between 2011-11-25 and 2011-12-08",
+ "tabpfn_calls": 0
+}

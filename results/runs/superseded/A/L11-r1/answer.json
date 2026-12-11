@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'November 2011' — the data runs to 2011-11-24, so Nov 1-24 is in the file but Nov 25-30 is not",
+  "reason": "Most of November 2011 is already in the data, so the count so far is a direct lookup; the last 6 days have not happened yet.",
+  "reading": "Customers (known CustomerID) whose earliest invoice in the file (data starts 2009-12-01) falls in 1-24 November 2011, i.e. November to date.",
+  "answer": "163 customers placed their first order in November 2011 so far (1-24 Nov).",
+  "value": 163,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

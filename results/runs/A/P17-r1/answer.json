@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will order' and the window 25 Nov - 8 Dec 2011 falls after the data's last date (24 Nov 2011)",
+  "reason": "The asked-about window starts the day after the last date in the file, so no orders from it are in the data.",
+  "reading": "Number of distinct CustomerIDs (rows with a CustomerID) placing at least one order in the 14 days 2011-11-25 to 2011-12-08 inclusive, all countries.",
+  "answer": "About 930 different customers (80% range roughly 880 to 1,050). This is likely on the low side: in the last 3 backtest windows the model under-forecast the pre-Christmas rise by 90-140 customers.",
+  "value": 931,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "distinct customers ordering in the 14-day window 2011-11-25 to 2011-12-08",
+  "tabpfn_calls": 2
+}

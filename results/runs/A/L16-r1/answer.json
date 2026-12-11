@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "December 2009 and December 2010 are both before the data's last date (2011-11-24)",
+  "reason": "Both months are fully covered by the file, so the answer is a sum of what already happened.",
+  "reading": "Revenue = sum of Quantity * Price over all rows with InvoiceDate in the calendar month, all countries; Dec 2010 vs Dec 2009.",
+  "answer": "No. December 2010 revenue was £775,638 vs £797,901 in December 2009, about £22,263 (2.8%) lower.",
+  "value": false,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

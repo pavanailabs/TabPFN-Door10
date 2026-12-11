@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"have not ordered at all in 2011\" (present perfect, i.e. so far); 2010 and 2011-01-01..2011-11-24 are both inside the data (last date 2011-11-24)",
+  "reason": "Both periods are already in the file, so it is a set difference of CustomerIDs in 2010 minus CustomerIDs seen in 2011 up to 2011-11-24; no future window is asked about.",
+  "reading": "Count distinct non-null CustomerIDs with at least one order in calendar 2010 that have no order from 2011-01-01 through the last date in the data (2011-11-24). Not a forecast of whether they will order in the rest of 2011."
+}

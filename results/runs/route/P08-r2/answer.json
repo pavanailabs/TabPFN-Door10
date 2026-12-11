@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"should we expect\" + \"next week\": the data ends 2011-11-24, so next week (2011-11-25 to 2011-12-01) is after the last date in the file",
+  "reason": "The question asks about a 7-day window that starts after the last date in the data, so the order count is not in the file yet and has to be forecast.",
+  "reading": "Total number of distinct orders (nunique of Invoice) across the whole business, all countries, in the 7 days from 2011-11-25 to 2011-12-01 (entity null, measure orders, horizon_days 7, target amount)."
+}

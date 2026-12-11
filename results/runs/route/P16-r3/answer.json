@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will sell nothing at all in the next two weeks\" — the window 2011-11-25 to 2011-12-08 starts after the data's last date (2011-11-24)",
+  "reason": "The next two weeks are not in the file, so whether each product sells zero units must be forecast.",
+  "reading": "For each StockCode with sales in the last three months (2011-08-25 to 2011-11-24), predict whether it will sell zero units in the 14 days from 2011-11-25 to 2011-12-08 (yes/no classification: target 'any' on units, flagging products with low probability of any sale)."
+}

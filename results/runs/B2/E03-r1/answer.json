@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will ... end up with'; November 2011 runs to 2011-11-30 but the data ends 2011-11-24",
+  "reason": "Nov 1-24 is already in the data (2,255 orders), but Nov 25-30 is after the last date, so the total needs a 6-day forecast.",
+  "reading": "Total distinct invoices (orders) dated 1-30 Nov 2011 = observed Nov 1-24 + forecast for Nov 25-30.",
+  "answer": "About 2,806 orders (2,255 already placed Nov 1-24 + about 551 forecast for Nov 25-30; 80% range roughly 2,820-2,950). The 'same as last year' rule did better in the backtest and gives 2,783.",
+  "value": 2806,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "number of distinct invoices (orders) forecast for 2011-11-25 to 2011-11-30",
+  "tabpfn_calls": 0
+}

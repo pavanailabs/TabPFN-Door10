@@ -1,0 +1,18 @@
+{
+ "question": "Of the customers who ordered in October 2011, which are likely to order again in the next two weeks?",
+ "arm": "B2",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 59.0,
+ "turns": 11,
+ "claude_cost_usd": 0.27856780000000003,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [
+  "/tmp/fit_tinsel.py"
+ ],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/B2/P19-r1"
+}

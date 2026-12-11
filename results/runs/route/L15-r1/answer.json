@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"so far in 2011\": the period 2011-01-01 to 2011-11-24 is fully covered by the data (last date 2011-11-24)",
+  "reason": "Spending to date is a sum over invoices already in the file, so the answer is a ranking of recorded revenue, not a forecast.",
+  "reading": "Top 3 CustomerIDs by revenue (sum of Quantity * Price) on invoices dated 2011-01-01 through 2011-11-24, excluding rows with no CustomerID."
+}

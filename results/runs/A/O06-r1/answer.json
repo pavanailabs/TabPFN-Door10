@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"what do customers think\": asks for opinion/sentiment",
+  "reason": "The file has transaction records only (Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country), with no reviews, ratings, comments or returns-reason column, so customer opinion cannot be measured.",
+  "reading": "Customer opinion or sentiment about StockCode 23084 'RABBIT NIGHT LIGHT'",
+  "answer": "The data cannot answer this: it has no reviews, ratings or feedback columns. Purchase behaviour for RABBIT NIGHT LIGHT (StockCode 23084) is in the data, e.g. units sold, how many customers bought it, and how many reordered it.",
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

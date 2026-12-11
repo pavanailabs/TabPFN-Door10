@@ -1,0 +1,22 @@
+{
+ "question": "How many units of each product with CHRISTMAS in its name will we sell over the next two weeks?",
+ "arm": "A",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 207.0,
+ "turns": 30,
+ "claude_cost_usd": 0.8979954000000001,
+ "tabpfn_tokens": 48997,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [
+  "/tmp/xcodes.json",
+  "/tmp/xtable.txt",
+  "/tmp/xtable.txt;"
+ ],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/A/P11-r2"
+}

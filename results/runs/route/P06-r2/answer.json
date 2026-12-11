@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"how likely\", \"order again\", \"within the next two weeks\" — the window 2011-11-25 to 2011-12-08 is after the last date in the data (2011-11-24)",
+  "reason": "The question asks for each German customer's chance of placing an order in a two-week window that the file does not contain yet, so the answer has to be predicted.",
+  "reading": "For each CustomerID with Country = Germany, the probability of at least one order (distinct Invoice) from 2011-11-25 through 2011-12-08 (14 days). This is a per-customer yes/no classification: entity = CustomerID, measure = orders, target = any, horizon_days = 14, filter Country == Germany."
+}

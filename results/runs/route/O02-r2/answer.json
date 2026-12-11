@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "\"What explains\": the question asks for the cause of the September 2011 jump, not a count or a forecast",
+  "reason": "September 2011 falls inside the data (2009-12-01 to 2011-11-24), but the file has no columns about causes such as promotions, marketing, pricing changes, stock or wider events, so it can show that orders rose but not why.",
+  "reading": "Why orders (distinct invoices) rose in September 2011 compared with earlier months. Closest question the data can answer, not answered here: how did September 2011 orders compare with August 2011 and September 2010, broken down by country, customer (new vs returning) and product, to show where the increase came from?"
+}

@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"in 2011\" while the data ends 2011-11-24, so 2011 is only partly covered (Jan 1 to Nov 24, with Nov 25 to Dec 31 still to come)",
+  "reason": "\"In 2011\" could mean spending so far this year, which is in the data, or spending over the whole calendar year, which needs a forecast for the last ~5 weeks; the most useful reading is the year so far, since the top 3 are unlikely to change in 5 weeks.",
+  "reading": "Top 3 CustomerIDs by revenue (sum of Quantity * Price) on invoices dated 2011-01-01 to 2011-11-24, rows with a missing CustomerID excluded",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

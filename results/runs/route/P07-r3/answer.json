@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"What will\" + window 25 Nov–8 Dec 2011 starts the day after the data's last date (2011-11-24 19:59)",
+  "reason": "The whole window comes after the last date in the file, so none of its revenue is in the data yet.",
+  "reading": "Total revenue (sum of Quantity * Price) for the whole business, all countries, over the 14 days 2011-11-25 to 2011-12-08 inclusive; entity null, target amount (regression)."
+}

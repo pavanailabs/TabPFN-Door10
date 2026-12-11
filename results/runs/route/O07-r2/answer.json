@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "\"visited the website\" — the file has no visit, session or traffic data; it only records purchase line items (Invoice, StockCode, Quantity, InvoiceDate, Price, CustomerID, Country)",
+  "reason": "Website visits aren't recorded in this transaction-only data, and visitors who didn't buy leave no trace, so any visitor count would be a guess.",
+  "reading": "Number of website visitors in the week before 2011-11-25 (the day after the last date in the data, 2011-11-24). That week is in the file's date range, but the measure needed (visits) doesn't exist. Closest question the data can answer: how many distinct customers placed orders (or how many orders were placed) in 2011-11-18 to 2011-11-24. Not answered here."
+}

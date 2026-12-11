@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' + 'March 2012', which is after the last date in the data (2011-11-24)",
+  "reason": "March 2012 starts 97 days after the data ends, so its revenue is not in the file and has to be forecast.",
+  "reading": "Total revenue (sum of Quantity * Price, all countries) for 1-31 March 2012, forecast from data up to 24 Nov 2011.",
+  "answer": "About £647,000 for March 2012 (80% range £537,000 to £769,000). That is roughly 4% below March 2011. The simple 'same as last year' rule did slightly better in the backtest and gives £672,000.",
+  "value": 647195,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "predicted total revenue (GBP) for 2012-03-01 to 2012-03-31, with an 80% range",
+  "tabpfn_calls": 2
+}

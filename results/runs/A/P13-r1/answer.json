@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"Will ... in the next two weeks\": the window 2011-11-25 to 2011-12-08 is after the data's last date, 2011-11-24",
+  "reason": "The two-week window is after the last date in the file, so its sales have not happened yet.",
+  "reading": "Units (sum of Quantity) of StockCode 22086 PAPER CHAIN KIT 50'S CHRISTMAS, 2011-11-25 to 2011-12-08 (14 days), compared with the same 14 days a year earlier (2,354 units).",
+  "answer": "Probably not: TabPFN gives about a 36% chance that it beats last year's 2,354 units. Recent sales are strong (6,753 units in the last 28 days), so this is close to a coin flip that leans no.",
+  "value": false,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability that the product's units in 2011-11-25..2011-12-08 exceed its units in the same window last year",
+  "tabpfn_calls": 2
+}

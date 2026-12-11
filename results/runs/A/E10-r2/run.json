@@ -1,0 +1,18 @@
+{
+ "question": "how many hanging hart tlight holders r we gonna sell b4 dec 9??",
+ "arm": "A",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 161.3,
+ "turns": 36,
+ "claude_cost_usd": 0.7496966,
+ "tabpfn_tokens": 48660,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/A/E10-r2"
+}

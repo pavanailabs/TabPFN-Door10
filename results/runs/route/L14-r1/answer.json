@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "18 to 24 December 2010 is before the data's last date (2011-11-24); the data covers 2009-12-01 to 2011-11-24",
+  "reason": "The week asked about is already in the file, so the units sold can be summed directly rather than forecast.",
+  "reading": "Total units sold = sum of Quantity across all invoices dated 2010-12-18 00:00 through 2010-12-24 23:59, all countries and products."
+}

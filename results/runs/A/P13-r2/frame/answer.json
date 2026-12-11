@@ -1,0 +1,34 @@
+{
+ "task": "classification",
+ "entity": "StockCode",
+ "scale": "none",
+ "predict_window": [
+  "2011-11-25",
+  "2011-12-08"
+ ],
+ "target": {
+  "type": "above_last_year"
+ },
+ "rows_predicted": 1,
+ "backtest": {
+  "origins": [
+   "2011-10-28"
+  ],
+  "rows": 1,
+  "auc": null,
+  "accuracy_at_0.5": 1.0,
+  "brier": 0.0059,
+  "predicted_positives": 0.1,
+  "actual_positives": 0
+ },
+ "expected_positives": 0.4,
+ "top": [
+  {
+   "StockCode": "22086",
+   "probability": 0.356,
+   "sum_same_window_last_year": 2354.0,
+   "sum_last_28d": 6753.0
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

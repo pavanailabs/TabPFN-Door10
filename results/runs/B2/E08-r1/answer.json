@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'first order tomorrow' (2011-11-25, after the last date 2011-11-24), 'how likely', a hypothetical new customer",
+  "reason": "The customer and their order don't exist in the data yet, so the answer has to be estimated from how past new customers behaved.",
+  "reading": "Probability that a new German customer whose first order is on 2011-11-25 places another order on a later day within 14 days (by 2011-12-09).",
+  "answer": "About 10%, roughly 1 in 10 (plausible range 5-13%).",
+  "value": 0.10,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

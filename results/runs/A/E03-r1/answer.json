@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will ... end up with'; data ends 2011-11-24, so Nov 25-30 2011 is not in the file yet",
+  "reason": "November 2011 is only partly in the data: Nov 1-24 is counted, Nov 25-30 has to be forecast.",
+  "reading": "Total distinct invoices (orders) in November 2011 = observed orders Nov 1-24 (2,255) + forecast orders Nov 25-30 (6 days), all countries.",
+  "answer": "About 2,771 orders (80% range roughly 2,701 to 2,807): 2,255 already placed Nov 1-24 plus about 516 forecast for Nov 25-30.",
+  "value": 2771,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast number of distinct invoices (orders) placed 2011-11-25 to 2011-11-30; add 2,255 observed Nov 1-24 orders for the month total",
+  "tabpfn_calls": 2
+}

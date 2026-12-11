@@ -1,0 +1,94 @@
+{
+ "spec": {
+  "data": "retail_to_2011-11-24.csv",
+  "time_col": "InvoiceDate",
+  "entity": "CustomerID",
+  "measure": {
+   "agg": "nunique",
+   "column": "Invoice"
+  },
+  "horizon_days": 14,
+  "predict_from": "2011-11-25",
+  "target": {
+   "type": "any"
+  },
+  "filter": "Country == 'Germany' and CustomerID == CustomerID",
+  "distinct_cols": [
+   "StockCode"
+  ],
+  "mean_cols": [
+   "Price",
+   "Quantity"
+  ],
+  "backtest": true
+ },
+ "frame": {
+  "ok": true,
+  "task": "classification",
+  "target": {
+   "type": "any"
+  },
+  "entity": "CustomerID",
+  "scale": "none",
+  "predict_window": [
+   "2011-11-25",
+   "2011-12-08"
+  ],
+  "train_rows": 1451,
+  "test_rows": 92,
+  "features": [
+   "sum_last_7d",
+   "sum_last_28d",
+   "sum_last_91d",
+   "sum_last_365d",
+   "sum_same_window_last_year",
+   "sum_window_before_last_year",
+   "active_days_last_91d",
+   "days_since_first",
+   "days_since_last",
+   "origin_day_of_year",
+   "origin_month",
+   "distinct_StockCode_last_91d",
+   "mean_Price_last_91d",
+   "mean_Quantity_last_91d"
+  ],
+  "origins": [
+   "2010-01-22",
+   "2010-02-19",
+   "2010-03-19",
+   "2010-04-16",
+   "2010-05-14",
+   "2010-06-11",
+   "2010-07-09",
+   "2010-08-06",
+   "2010-09-03",
+   "2010-10-01",
+   "2010-10-29",
+   "2010-11-26",
+   "2010-12-24",
+   "2011-01-21",
+   "2011-02-18",
+   "2011-03-18",
+   "2011-04-15",
+   "2011-05-13",
+   "2011-06-10",
+   "2011-07-08",
+   "2011-08-05",
+   "2011-09-02",
+   "2011-09-30",
+   "2011-10-28"
+  ],
+  "label_mean": 0.1688,
+  "backtest": {
+   "origins": [
+    "2011-10-28"
+   ],
+   "train_rows": 1364,
+   "test_rows": 87
+  },
+  "estimated_tokens": 12000,
+  "estimated_tokens_backtest": 12000,
+  "notes": [],
+  "out": "frame"
+ }
+}

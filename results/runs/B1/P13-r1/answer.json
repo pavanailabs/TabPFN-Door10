@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will ... next two weeks\"; data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is not in the file",
+  "reason": "The two weeks asked about come after the last date in the data, so the units are not known yet.",
+  "reading": "Units (sum of Quantity) of StockCode 22086 sold 2011-11-25..2011-12-08 vs 2010-11-25..2010-12-08 (2,407 units).",
+  "answer": "Likely yes (about 75%): recent sales run well ahead of last year, and last year's window was only 2,407 units.",
+  "value": true,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "judgement probability that units sold in 2011-11-25..2011-12-08 exceed the same window in 2010 (2,407)",
+  "tabpfn_calls": 0
+}

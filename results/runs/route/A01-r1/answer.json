@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will\" + \"this Christmas\": the data ends 2011-11-24, so today is 2011-11-25 and Christmas 2011 is after the last date in the file",
+  "reason": "Sales for the 2011 Christmas run-up are not in the data yet, so the top sellers have to be forecast, not looked up.",
+  "reading": "Rank products (StockCode) by units sold (sum of Quantity) in the window from 2011-11-25 to 2011-12-24 (30 days, the run-up to Christmas); return the top products. Units chosen over revenue because 'big sellers' usually means volume; revenue is the alternative reading."
+}

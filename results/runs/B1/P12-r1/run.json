@@ -1,0 +1,16 @@
+{
+ "question": "Among our 50 biggest customers by 2011 spend so far, which ones probably won't order in the next two weeks?",
+ "arm": "B1",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 62.4,
+ "turns": 13,
+ "claude_cost_usd": 0.3494356,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/B1/P12-r1"
+}

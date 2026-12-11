@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "'GOLDEN REINDEER SNOW GLOBE' does not match any Description or StockCode in the file (no 'SNOW GLOBE' rows at all); 'will' / 'next week' would otherwise mean prediction for 2011-11-25 to 2011-12-01",
+  "reason": "The question uses forecast wording, but the product it names never appears in the data, so there is no sales history to forecast from.",
+  "reading": "Units (sum of Quantity) of a product called GOLDEN REINDEER SNOW GLOBE in the 7 days from 2011-11-25 to 2011-12-01. No product by that name exists in the data. The closest question the data can answer is next week's units for an existing reindeer product, e.g. 23220 REINDEER HEART DECORATION GOLD or 85033G SET/6 GOLD REINDEER T-LIGHT CANDLES."
+}

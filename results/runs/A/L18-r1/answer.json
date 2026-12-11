@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"So far in 2011\" covers 2011-01-01 to 2011-11-24, all of which is in the data (last date 2011-11-24)",
+  "reason": "The period asked about is fully covered by the file, so the answer is a sum over existing rows.",
+  "reading": "Busiest day = the 2011 day with the most distinct orders (invoices); revenue = sum of Quantity * Price on that day. Ranking days by revenue, units or line count gives a different day, so those are reported as context.",
+  "answer": "Busiest day was 2011-11-17 (136 orders); revenue that day was 58,721.66.",
+  "value": 58721.66,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

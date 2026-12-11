@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will order' and window 25 Nov-8 Dec 2011 starts the day after the data's last date (24 Nov 2011)",
+  "reason": "The window lies entirely after the last date in the file, so the count is not in the data yet.",
+  "reading": "Number of distinct CustomerIDs (known customers only) placing at least one order from 25 Nov to 8 Dec 2011 inclusive (14 days, 12 trading days).",
+  "answer": "About 940 different customers (80% range roughly 860-1,020).",
+  "value": 940,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "distinct customers ordering in the window, with an 80% range (analyst judgement, no model fitted)",
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"Will next week\" — the data ends 2011-11-24, so next week (2011-11-25 to 2011-12-01) is after the last date in the file",
+  "reason": "The number of orders next week is not in the data yet; only last week's count (2011-11-18 to 2011-11-24) is known, so the comparison needs a forecast.",
+  "reading": "Whole business (entity null), measure = orders (distinct Invoice), predict_from 2011-11-25, horizon 7 days; yes/no: will next 7 days' order count exceed the count for the 7 days ending 2011-11-24 (target 'above' with last week's count as threshold)."
+}

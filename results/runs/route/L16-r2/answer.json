@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "December 2009 and December 2010 are both before the data's last date (2011-11-24); data covers 2009-12-01 to 2011-11-24, with trading days through Dec 23 in both years",
+  "reason": "Both months asked about are fully in the file, so the answer is a comparison of recorded revenue, not a forecast.",
+  "reading": "Compare total revenue (sum of Quantity * Price) for all invoices dated December 2010 against December 2009, all countries; yes if Dec 2010 > Dec 2009."
+}

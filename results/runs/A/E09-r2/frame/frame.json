@@ -1,0 +1,120 @@
+{
+ "spec": {
+  "data": "retail_to_2011-11-24.csv",
+  "time_col": "InvoiceDate",
+  "entity": null,
+  "measure": {
+   "agg": "sum",
+   "expr": "Quantity * Price"
+  },
+  "target": {
+   "type": "amount"
+  },
+  "predict_from": "2011-11-25",
+  "lead_days": 97,
+  "horizon_days": 31,
+  "scale": "recent",
+  "backtest": true,
+  "note": "framed by scripts/frame_lead.py (tools/frame.py has no lead-time option)"
+ },
+ "frame": {
+  "task": "regression",
+  "scale": "recent",
+  "predict_window": [
+   "2012-03-01",
+   "2012-03-31"
+  ],
+  "train_rows": 47,
+  "test_rows": 1,
+  "features": [
+   "sum_last_7d",
+   "sum_last_28d",
+   "sum_last_91d",
+   "sum_last_365d",
+   "sum_same_window_last_year",
+   "sum_window_before_last_year",
+   "sum_origin_28d_last_year",
+   "origin_day_of_year",
+   "target_month",
+   "sum_last_7d_vs_last_28d",
+   "sum_last_91d_vs_last_28d",
+   "sum_last_365d_vs_last_28d",
+   "sum_same_window_last_year_vs_last_28d",
+   "sum_window_before_last_year_vs_last_28d",
+   "sum_origin_28d_last_year_vs_last_28d"
+  ],
+  "origins": [
+   "2010-08-27",
+   "2010-09-03",
+   "2010-09-10",
+   "2010-09-17",
+   "2010-09-24",
+   "2010-10-01",
+   "2010-10-08",
+   "2010-10-15",
+   "2010-10-22",
+   "2010-10-29",
+   "2010-11-05",
+   "2010-11-12",
+   "2010-11-19",
+   "2010-11-26",
+   "2010-12-03",
+   "2010-12-10",
+   "2010-12-17",
+   "2010-12-24",
+   "2010-12-31",
+   "2011-01-07",
+   "2011-01-14",
+   "2011-01-21",
+   "2011-01-28",
+   "2011-02-04",
+   "2011-02-11",
+   "2011-02-18",
+   "2011-02-25",
+   "2011-03-04",
+   "2011-03-11",
+   "2011-03-18",
+   "2011-03-25",
+   "2011-04-01",
+   "2011-04-08",
+   "2011-04-15",
+   "2011-04-22",
+   "2011-04-29",
+   "2011-05-06",
+   "2011-05-13",
+   "2011-05-20",
+   "2011-05-27",
+   "2011-06-03",
+   "2011-06-10",
+   "2011-06-17",
+   "2011-06-24",
+   "2011-07-01",
+   "2011-07-08",
+   "2011-07-15"
+  ],
+  "backtest": {
+   "origins": [
+    "2011-05-27",
+    "2011-06-03",
+    "2011-06-10",
+    "2011-06-17",
+    "2011-06-24",
+    "2011-07-01",
+    "2011-07-08",
+    "2011-07-15"
+   ],
+   "train_rows": 21,
+   "test_rows": 8,
+   "target_windows": [
+    "2011-09-01",
+    "2011-09-08",
+    "2011-09-15",
+    "2011-09-22",
+    "2011-09-29",
+    "2011-10-06",
+    "2011-10-13",
+    "2011-10-20"
+   ]
+  }
+ }
+}

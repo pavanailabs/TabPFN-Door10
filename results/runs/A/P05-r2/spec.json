@@ -1,0 +1,4 @@
+{"data": "retail_to_2011-11-24.csv", "time_col": "InvoiceDate", "entity": "CustomerID",
+ "measure": {"agg": "nunique", "column": "Invoice"}, "horizon_days": 14, "predict_from": "2011-11-25",
+ "target": {"type": "any"}, "filter": "CustomerID == CustomerID",
+ "distinct_cols": ["StockCode"], "mean_cols": ["Price", "Quantity"], "static_cols": ["Country"], "backtest": true}

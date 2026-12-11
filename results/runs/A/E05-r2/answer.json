@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and 'next week' = 2011-11-25 to 2011-12-01, after the last date in the data (2011-11-24)",
+  "reason": "Next week's orders are not in the file yet, so they have to be forecast and compared with last week's actual count.",
+  "reading": "Distinct invoices (orders) in the 7 days 2011-11-25 to 2011-12-01, compared with the 684 orders in the 7 days 2011-11-18 to 2011-11-24.",
+  "answer": "Probably not. Forecast: about 643 orders next week (80% range 574 to 679), against 684 last week. Last week's count sits just above the top of the range, so the chance of beating it is roughly 10 to 15%.",
+  "value": false,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast number of distinct orders (invoices) in 2011-11-25 to 2011-12-01, with an 80% range",
+  "tabpfn_calls": 2
+}

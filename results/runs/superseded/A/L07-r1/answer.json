@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "'in 2011' - the data covers 2011-01-04 to 2011-11-24, so 2011 so far is in the file",
+  "reason": "An average lines-per-invoice for 2011 can be computed directly from the 2011 rows already in the data.",
+  "reading": "Mean number of rows (invoice lines) per distinct Invoice, over invoices dated 2011-01-01 to 2011-11-24 (2011 to date; the data ends on 24 Nov).",
+  "answer": "About 26.1 lines per invoice on average in 2011 (440,748 lines across 16,911 invoices; median 16).",
+  "value": 26.06,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

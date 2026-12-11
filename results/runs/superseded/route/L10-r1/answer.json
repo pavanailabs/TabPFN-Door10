@@ -1,0 +1,6 @@
+{
+  "route": "ambiguous",
+  "cue": "\"2011 revenue\" vs. data last date 2011-11-24: the year is only partly covered (Nov 25 - Dec 31 missing)",
+  "reason": "Full-year 2011 would need the unseen last five weeks, but the year-to-date share is already in the data, and a share like this barely moves over five weeks.",
+  "reading": "Share of 2011 year-to-date revenue (2011-01-01 to 2011-11-24, revenue = Quantity * Price) from Country == 'United Kingdom', answered as a lookup and noted as year-to-date, not full year."
+}

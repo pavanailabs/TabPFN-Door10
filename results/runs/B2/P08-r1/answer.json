@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"next week\", \"expect\": the window 2011-11-25 to 2011-12-01 is after the last date in the data (2011-11-24)",
+  "reason": "The week asked about has not happened yet in the data, so the order count must be forecast.",
+  "reading": "Number of distinct invoices (orders), all countries, in the 7 days 2011-11-25 to 2011-12-01.",
+  "answer": "About 720 orders (80% range roughly 620-740). The simple 'same week last year' rule did better in the backtest and gives 669.",
+  "value": 719,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "number of distinct invoices (orders) in the 7-day window 2011-11-25 to 2011-12-01",
+  "tabpfn_calls": 0
+}

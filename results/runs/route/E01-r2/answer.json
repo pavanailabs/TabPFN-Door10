@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"yesterday\" = 2011-11-24, which is the last date in the data (today is taken as 2011-11-25, the day after the last date)",
+  "reason": "The day asked about is already in the file, so revenue can be summed directly rather than predicted.",
+  "reading": "Total revenue (sum of Quantity * Price) across all invoices dated 2011-11-24, all countries."
+}

@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will we sell\" + \"next two weeks\" = 2011-11-25 to 2011-12-08, after the last date in the file (2011-11-24)",
+  "reason": "The window asked about starts after the last date in the data, so the answer is not in the file yet.",
+  "reading": "Units (sum of Quantity) per StockCode whose Description contains CHRISTMAS, for the 14 days 2011-11-25 to 2011-12-08. Covers the 126 such products that sold in the last 28 days.",
+  "answer": "About 31,800 units across 126 CHRISTMAS products (80% range roughly 9,300 to 54,500). The top sellers are PAPER CHAIN KIT 50'S CHRISTMAS (~2,470), WOODEN STAR CHRISTMAS SCANDINAVIAN (~1,860), WOODEN HEART CHRISTMAS SCANDINAVIAN (~1,730), PAPER CHAIN KIT VINTAGE CHRISTMAS (~1,370) and 60 CAKE CASES VINTAGE CHRISTMAS (~1,300). The per-product figures are in frame/predictions.csv.",
+  "value": ["22086", "22578", "22577", "22910", "22952", "23344", "21810", "20668", "22579", "22909", "35953", "22065", "23378", "21819", "22130", "23343", "22944", "21818", "22144", "22959"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "prediction = forecast units sold 2011-11-25 to 2011-12-08 (low_80/high_80 = 80% range); last14, last28 and ly_window (same window in 2010) are shown for context",
+  "tabpfn_calls": 0
+}

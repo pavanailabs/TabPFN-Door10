@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'next week' / 'expect'; data ends 2011-11-24, so next week (2011-11-25 to 2011-12-01) is not in the file",
+  "reason": "The week asked about is after the last date in the data, so the order count has to be forecast.",
+  "reading": "Number of distinct invoices (orders), all countries, from Fri 2011-11-25 to Thu 2011-12-01 (7 days).",
+  "answer": "About 665 orders (80% range roughly 610-720).",
+  "value": 665,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "distinct invoices (orders) expected in the 7 days 2011-11-25 to 2011-12-01, whole business",
+  "tabpfn_calls": 0
+}

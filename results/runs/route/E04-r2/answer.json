@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "'Will' sounds forward-looking, but September 2011 and October 2011 both end before the data's last date (2011-11-24), so both months are fully recorded",
+  "reason": "Both months are complete in the file, so we can count the orders in each and compare them; there is nothing to forecast.",
+  "reading": "Compare the number of distinct invoices (orders) dated 2011-10-01..2011-10-31 against 2011-09-01..2011-09-30, and answer yes if October's count is higher"
+}

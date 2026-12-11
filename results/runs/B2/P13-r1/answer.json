@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will\" and \"next two weeks\": 2011-11-25 to 2011-12-08 comes after the data's last date, 2011-11-24",
+  "reason": "The window comes after the last date in the file, so unit sales for it have to be forecast.",
+  "reading": "Units (sum of Quantity) of StockCode 22086 PAPER CHAIN KIT 50'S CHRISTMAS from 2011-11-25 to 2011-12-08, compared with the same weekday-aligned 14 days last year (2010-11-26 to 2010-12-09, 2,354 units).",
+  "answer": "Probably not, but it is close. The model gives about a 7% chance of beating last year's 2,354 units. That figure is probably too low: sales in the last 28 days ran 7% ahead of last year, and scaling last year's fall-off would give about 2,550 units.",
+  "value": false,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability that units sold in 2011-11-25..2011-12-08 exceed units sold in the same window last year",
+  "tabpfn_calls": 0
+}

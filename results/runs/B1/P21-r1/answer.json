@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' + 'next two weeks' = 2011-11-25..2011-12-08, after the last date 2011-11-24",
+  "reason": "The window comes after the last date in the file, so the outcome isn't in the data yet.",
+  "reading": "Total revenue (Quantity*Price, all countries) for 2011-11-25..2011-12-08 compared with 2010-11-25..2010-12-08 (631,549).",
+  "answer": "Probably yes (about 70%). My estimate is about 680k against 632k last year.",
+  "value": true,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "analyst's estimated probability (by eye, no model) that revenue in the window beats the same window in 2010",
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'December' with no year; data ends 2011-11-24 and holds full Decembers 2009 and 2010 (sales 1-23 Dec) but not December 2011",
+  "reason": "Present-tense 'sell best in December' reads as a seasonal pattern, which the past two Decembers in the file answer directly; a forecast for December 2011 is the other reading.",
+  "reading": "Top products by units sold (sum of Quantity) across December 2009 and December 2010 combined, with revenue as a second view.",
+  "answer": "By units, December's best sellers are WHITE HANGING HEART T-LIGHT HOLDER (85123A, 10,276 units), PACK OF 72 RETROSPOT CAKE CASES (21212, 9,110), WORLD WAR 2 GLIDERS (84077, 7,898), ASSORTED COLOUR BIRD ORNAMENT (84879, 7,005) and JUMBO BAG RED RETROSPOT (85099B, 5,922). By revenue: the T-light holder (£28.5k), REGENCY CAKESTAND 3 TIER (£27.7k), PAPER CHAIN KIT 50'S CHRISTMAS (£19.4k), then hot water bottles.",
+  "value": ["85123A", "21212", "84077", "84879", "85099B", "22086", "21980", "21967", "16014", "21981"],
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"gets the most orders\" (present tense, no future period or date named)",
+  "reason": "This asks about a pattern in orders already recorded, so counting distinct invoices by weekday of InvoiceDate across the file answers it.",
+  "reading": "Across all data (2009-12-01 to 2011-11-24), count distinct Invoice numbers per day of the week from InvoiceDate and report the weekday with the highest count."
+}

@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and the date 25 November 2011, one day after the data's last date (2011-11-24)",
+  "reason": "The day asked about is not in the file yet, so the units have to be forecast.",
+  "reading": "Total units (sum of Quantity) across all products and countries on Friday 25 November 2011.",
+  "answer": "About 27,000 units (likely range roughly 20,000 to 36,000).",
+  "value": 27000,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast units sold (sum of Quantity) on 2011-11-25, whole business",
+  "tabpfn_calls": 0
+}

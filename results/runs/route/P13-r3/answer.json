@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"Will\" ... \"next two weeks\": data ends 2011-11-24, so the window is 2011-11-25 to 2011-12-08, after the last date in the file",
+  "reason": "The units for the next two weeks are not in the data yet, so the comparison with last year's same window (2010-11-25 to 2010-12-08, which is in the data) needs a forecast.",
+  "reading": "Yes/no: will total units (sum of Quantity) of PAPER CHAIN KIT 50'S CHRISTMAS sold 2011-11-25 to 2011-12-08 (14 days) exceed units sold 2010-11-25 to 2010-12-08? Frame as target above_last_year for that one product."
+}

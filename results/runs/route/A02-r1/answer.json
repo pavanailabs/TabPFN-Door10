@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"How are ... doing\" (present tense, no period, no measure); \"heart products\" is not a column, only text in Description",
+  "reason": "The question names no period or measure and 'heart products' must be inferred from Description text, but present-tense 'are doing' points to recent performance already in the data (through 2011-11-24), not a future window.",
+  "reading": "Products whose Description contains 'HEART' (e.g. WHITE HANGING HEART T-LIGHT HOLDER); compare their recent sales (units and revenue = Quantity * Price) over the last 28 days to 2011-11-24 against the prior 28 days and the same period in 2010, as a lookup.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

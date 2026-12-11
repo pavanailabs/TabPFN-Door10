@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will ... spend over the next two weeks\" — the window 2011-11-25 to 2011-12-08 starts after the data's last date (2011-11-24)",
+  "reason": "The question asks about customer 14911's spending in a 14-day period that is not in the file yet, so it has to be forecast.",
+  "reading": "Forecast revenue (sum of Quantity * Price) for CustomerID 14911 over the 14 days from 2011-11-25 through 2011-12-08."
+}

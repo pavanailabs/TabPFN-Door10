@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"next week's expected units\" — the window 2011-11-25 to 2011-12-01 starts after the data's last date (2011-11-24)",
+  "reason": "Units for next week are not in the file yet; the window is after the last date, so they must be forecast.",
+  "reading": "For the 100 StockCodes with the most units (sum of Quantity) from 2011-10-28 to 2011-11-24, forecast units sold in the 7 days 2011-11-25 to 2011-12-01 (entity = StockCode, measure = units, target = amount, horizon_days = 7)."
+}

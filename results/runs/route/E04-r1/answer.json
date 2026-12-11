@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"October 2011\" and \"September 2011\" are both before the data's last date (2011-11-24); \"will\" / \"turn out\" is future-sounding wording only",
+  "reason": "Both months are complete in the file, so the order counts can be read directly from the data rather than forecast.",
+  "reading": "Compare the number of distinct invoices (orders) dated in October 2011 against September 2011 and say whether October is higher."
+}

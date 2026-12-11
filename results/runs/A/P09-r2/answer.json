@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will outsell' + 'same fortnight' = 2011-11-25..2011-12-08, after the data's last date 2011-11-24",
+  "reason": "The fortnight being asked about has not happened yet in the data, so each product's units must be forecast and compared with the same 14 days of 2010.",
+  "reading": "For each product active in the past year, the probability that units sold (sum of Quantity) over 2011-11-25..2011-12-08 exceed its units over the same 14 days a year earlier.",
+  "answer": "About 1,100 of 3,802 active products are more likely than not to beat last year's fortnight (about 1,320 expected in total). The most certain ones (99.7%+) are products launched in 2011 that had no sales a year ago, such as 22993 SET OF 4 PANTRY JELLY MOULDS, 23206 LUNCH BAG APPLE DESIGN and 23307 SET OF 60 PANTRY DESIGN CAKE CASES. Among established products (100+ units last year), 91 of 610 are likely to beat it. They are led by the Scandinavian wooden Christmas star, tree and heart (22578, 22579, 22577) at about 93-94%.",
+  "value": ["22993", "23206", "23307", "22720", "23245", "23209", "23199", "23202", "23200", "22698", "23204", "22722", "23295", "23208", "23240", "23203", "22998", "22138", "22996", "23207"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability that the product's units sold in 2011-11-25..2011-12-08 exceed its units in the same 14 days of 2010",
+  "tabpfn_calls": 2
+}

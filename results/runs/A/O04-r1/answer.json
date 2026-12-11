@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "'sitting in the warehouse right now' asks for current stock on hand; the file has only sales lines (Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country) and no inventory or stock-level column",
+  "reason": "Stock on hand is not recorded anywhere in the data, and it cannot be worked out from sales alone without opening stock and receipts.",
+  "reading": "Units of hanging heart holders (e.g. WHITE HANGING HEART T-LIGHT HOLDER, StockCode 85123A) in the warehouse as of 2011-11-25.",
+  "answer": "Can't be answered from this file: it records sales, not warehouse stock levels.",
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

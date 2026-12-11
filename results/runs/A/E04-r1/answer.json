@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "October 2011 and September 2011 both end before the data's last date (2011-11-24); 'will' is future-sounding but the periods are already in the file",
+  "reason": "Both months are fully covered by the data, so the order counts can be counted directly.",
+  "reading": "Compare the number of distinct invoices (orders) in October 2011 vs September 2011, all countries.",
+  "answer": "Yes. October 2011 had 2,005 orders vs 1,818 in September 2011 (+187, about +10.3%).",
+  "value": true,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

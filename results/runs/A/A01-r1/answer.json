@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' + 'this Christmas'; data ends 2011-11-24, so the Christmas run-up (2011-11-25 to 2011-12-24) is not in the file",
+  "reason": "The period asked about comes after the last date in the data, so the sales have to be forecast.",
+  "reading": "The top products by units sold (sum of Quantity) from 2011-11-25 to 2011-12-24, the 30-day run-up to Christmas, across all countries.",
+  "answer": "Forecast top sellers by units, 25 Nov to 24 Dec 2011: 1. Small Popcorn Holder (22197, ~5,100), 2. Rabbit Night Light (23084, ~5,100), 3. Paper Chain Kit 50's Christmas (22086, ~4,500), 4. WW2 Gliders (84077, ~4,200), 5. Jumbo Bag Red Retrospot (85099B, ~4,100), 6. White Hanging Heart T-Light Holder (85123A, ~3,500), 7. Assorted Colour Bird Ornament (84879, ~3,500), 8. Jumbo Bag Vintage Doily (23203, ~2,800), 9. Wooden Star Christmas Scandinavian (22578, ~2,700), 10. Mini Paint Set Vintage (22492, ~2,700).",
+  "value": ["22197", "23084", "22086", "84077", "85099B", "85123A", "84879", "23203", "22578", "22492"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast units sold (sum of Quantity) per StockCode from 2011-11-25 to 2011-12-24, with an 80% range (low_80, high_80)",
+  "tabpfn_calls": 2
+}

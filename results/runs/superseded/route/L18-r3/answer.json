@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'busiest day of 2011' with the data ending 2011-11-24: 2011-11-25 to 2011-12-31 (37 days) is not in the file yet; 'busiest' does not say whether it means orders or revenue",
+  "reason": "Part of 2011 is still to come, so the full-year busiest day can't be known yet, but the question uses past tense ('What was'), so the useful reading is the busiest day in 2011 so far, which is all in the data.",
+  "reading": "Among days from 2011-01-01 to 2011-11-24, take the busiest day, meaning the most orders (distinct Invoices), and report that day's revenue (sum of Quantity * Price). Caveat: the peak pre-Christmas days in late Nov/Dec 2011 are not in the data and could beat it."
+}

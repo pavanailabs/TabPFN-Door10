@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "\"will\" + \"December\" (December 2011 starts after the data's last date, 2011-11-24); \"look like\" names no measure",
+  "reason": "December 2011 is entirely after the last date in the file, so this is a forecast, but the question does not say which measure (revenue, units, orders) or which level (whole business, products, customers) it wants.",
+  "reading": "Forecast total revenue (sum of Quantity * Price) for the whole business for 2011-12-01 to 2011-12-31 (31 days), with orders and units as supporting figures; December 2009/2010 in the file give same-month-last-year context."
+}

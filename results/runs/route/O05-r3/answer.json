@@ -1,0 +1,7 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"marketing email\" / \"brought in\": the file has no campaign, email, channel or referral column (only Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country)",
+  "reason": "The question asks which marketing email caused the November orders, but the data has no marketing or attribution data, and it asks for a cause rather than a count or forecast.",
+  "reading": "Attribute November 2011 orders (data runs to 2011-11-24, so November is within the file) to a specific marketing email. Closest question the data can answer: how many orders/how much revenue came in during November 2011 so far, or how that compares by day, country or product with November 2010."
+}

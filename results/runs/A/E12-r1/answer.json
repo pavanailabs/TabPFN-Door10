@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "'bad review': the file has no review, rating, complaint or return column",
+  "reason": "The data holds only purchase lines (Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country). Nothing records reviews, so no model can learn what a bad review looks like.",
+  "reading": "Predict which customers will post a negative review in the month after 2011-11-24 (2011-11-25 to 2011-12-24).",
+  "answer": "This data can't answer it. It has no reviews or ratings, and no returns or cancellations either, because every quantity is positive. The closest question it can answer is which customers are likely to stop buying (place no order) next month.",
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

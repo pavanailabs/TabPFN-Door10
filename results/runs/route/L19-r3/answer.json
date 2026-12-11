@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "between 25 Nov and 8 Dec 2010 (past tense 'did we sell'; window falls inside the data range 2009-12-01 to 2011-11-24)",
+  "reason": "The full window 2010-11-25 to 2010-12-08 is already covered by the data, so the answer is a sum of Quantity, not a forecast.",
+  "reading": "Sum of Quantity for Description 'PAPER CHAIN KIT 50'S CHRISTMAS' with InvoiceDate from 2010-11-25 through 2010-12-08 inclusive, all countries."
+}

@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"going to beat\" (future); the data ends 2011-11-24, so the rest of the Christmas run (2011-11-25 to 2011-12-24) is not in the file",
+  "reason": "The rest of the 2011 Christmas selling period comes after the last date in the data, so it has to be forecast.",
+  "reading": "Christmas decorations = products with 'CHRISTMAS' in the description. Revenue (Quantity x Price) for the remaining window 2011-11-25 to 2011-12-24 (30 days), compared with the same window in 2010. The full-season comparison is also given.",
+  "answer": "Yes for the season as a whole: it is already ahead and can't fall behind. For the remaining 30 days, probably yes but with low confidence. TabPFN forecasts about £64.6k against £52.5k last year, but it overshot in every backtest window, and its own 80% range (£38.6k to £50.8k) sits below last year.",
+  "value": true,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "Revenue (GBP) from items with CHRISTMAS in the description, 2011-11-25 to 2011-12-24",
+  "tabpfn_calls": 2
+}

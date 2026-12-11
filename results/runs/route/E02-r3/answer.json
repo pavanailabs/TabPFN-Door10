@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will we sell\" and the date 25 November 2011, one day after the data's last date (2011-11-24 19:59)",
+  "reason": "The data ends on 24 November 2011, so sales on 25 November 2011 are not in the file and must be forecast.",
+  "reading": "Total units (sum of Quantity) across the whole business, all countries and products, for the single day 2011-11-25 (predict_from 2011-11-25, horizon_days 1, entity null, measure units, target amount)."
+}

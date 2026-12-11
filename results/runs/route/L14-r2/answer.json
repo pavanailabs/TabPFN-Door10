@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "18 to 24 December 2010: the whole window falls inside the data, which runs from 2009-12-01 to 2011-11-24",
+  "reason": "The week asked about is already in the file, so the answer is a sum of recorded Quantity, not a forecast.",
+  "reading": "Total units sold, meaning the sum of Quantity across all invoice lines dated 2010-12-18 through 2010-12-24 inclusive, all countries."
+}

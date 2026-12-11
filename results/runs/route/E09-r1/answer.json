@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will\" and \"March 2012\", which is after the data's last date of 2011-11-24",
+  "reason": "March 2012 starts about three months after the file ends, so its revenue is not in the data and has to be forecast.",
+  "reading": "Total revenue (sum of Quantity * Price) across all countries and customers for 2012-03-01 to 2012-03-31 (31 days). Whole business, no entity. The window starts 98 days after the last data day (2011-11-25 is 'today'), so the forecast skips a gap and is less certain than a next-period forecast."
+}

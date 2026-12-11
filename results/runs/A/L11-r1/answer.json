@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"so far in November 2011\": 1-24 Nov 2011 is already in the data (last date 2011-11-24)",
+  "reason": "The period asked about is already in the file, so the answer is a count of customers whose earliest invoice falls in it.",
+  "reading": "Distinct CustomerIDs whose earliest InvoiceDate in the whole file (data starts 2009-12-01) falls between 2011-11-01 and 2011-11-24. Rows with no CustomerID (22% of rows) are left out because they can't be tied to a customer.",
+  "answer": "163 customers placed their first order in November 2011 (1-24 Nov).",
+  "value": 163,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

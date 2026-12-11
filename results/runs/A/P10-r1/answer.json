@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will\" and \"next two weeks\"; data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is not in the file",
+  "reason": "The question asks about customer spending in a 14-day window after the last date in the data.",
+  "reading": "Top 10 CustomerIDs by predicted revenue (sum of Quantity * Price) from 2011-11-25 to 2011-12-08, all countries, counting only rows that have a CustomerID.",
+  "answer": "Predicted top 10 spenders for 25 Nov – 8 Dec 2011: 18102 (~£15.5k), 14646 (~£13.7k), 12415 (~£9.1k), 17450 (~£8.4k), 14911 (~£7.3k), 16029 (~£7.1k), 14096 (~£7.0k), 14156 (~£6.9k), 16684 (~£6.6k), 17511 (~£4.3k). In the backtest, 4 of the 10 customers it picked were in the actual top 10.",
+  "value": ["18102", "14646", "12415", "17450", "14911", "16029", "14096", "14156", "16684", "17511"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "predicted revenue (sum of Quantity * Price) per customer from 2011-11-25 to 2011-12-08, with an 80% range",
+  "tabpfn_calls": 2
+}

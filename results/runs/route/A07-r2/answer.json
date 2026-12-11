@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "\"do we shift in a fortnight\": habitual present tense with no dates, and the data ends 2011-11-24, so 'a fortnight' could mean a typical past fortnight (lookup) or the coming one (prediction)",
+  "reason": "The question gives no period, so it could ask for a historical fortnightly rate or for the next two weeks. Paper chain kits are strongly seasonal and the data stops just before the Christmas peak, so the coming fortnight is the more useful reading.",
+  "reading": "Total units (sum of Quantity) of all 'PAPER CHAIN KIT' products (StockCodes 22083, 22084, 22085, 22086, 22910, 22911) across all countries, sold in the next 14 days after the data ends: 2011-11-25 to 2011-12-08. Fallback lookup reading: the average units per 14-day window in the data, which would understate the pre-Christmas weeks."
+}

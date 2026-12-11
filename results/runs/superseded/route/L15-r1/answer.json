@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"spent ... in 2011\" (past tense) vs. data ending 2011-11-24, so 2011 is only covered through Nov 24 and Nov 25 - Dec 31 is not in the file",
+  "reason": "2011 is mostly in the data, but not all of it: the question could mean spending so far this year (lookup) or full-year 2011 including the ~5 weeks not yet recorded (prediction); the past-tense 'spent' and the fact that 11 of 12 months are already recorded make year-to-date the most useful reading.",
+  "reading": "Top 3 CustomerIDs by revenue (sum of Quantity * Price) on invoices dated 2011-01-01 through 2011-11-24, excluding rows with no CustomerID; note that the full-year ranking could still shift with Nov 25 - Dec 31 sales."
+}

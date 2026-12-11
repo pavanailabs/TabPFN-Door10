@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and 'next two weeks'; data ends 2011-11-24, so the window is 2011-11-25 to 2011-12-08",
+  "reason": "The two weeks asked about come after the last date in the file, so they have to be forecast.",
+  "reading": "Top 5 StockCodes by units sold (sum of Quantity) to customers in the Netherlands from 2011-11-25 to 2011-12-08",
+  "answer": "22029 Spaceboy Birthday Card (~86 units), 21212 Pack of 72 Retrospot Cake Cases (~79), 22630 Dolly Girl Lunch Box (~74), 20724 Red Retrospot Charlotte Bag (~64), 21731 Red Toadstool LED Night Light (~63). Low confidence: in the backtest none of the predicted top 5 made the actual top 5.",
+  "value": ["22029", "21212", "22630", "20724", "21731"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast units sold (sum of Quantity) per StockCode in the Netherlands, 2011-11-25 to 2011-12-08",
+  "tabpfn_calls": 0
+}

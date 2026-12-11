@@ -1,0 +1,45 @@
+{
+ "task": "regression",
+ "entity": "CustomerID",
+ "scale": "none",
+ "predict_window": [
+  "2011-11-25",
+  "2011-12-08"
+ ],
+ "target": {
+  "type": "amount"
+ },
+ "rows_predicted": 1,
+ "backtest": {
+  "origins": [
+   "2011-10-28"
+  ],
+  "rows": 1,
+  "mae": 1393.43,
+  "wape": 0.2529,
+  "per_origin": [
+   {
+    "origin": "2011-10-28",
+    "actual": 5509.6,
+    "predicted": 4116.2
+   }
+  ],
+  "range_coverage_in_backtest": 0.0,
+  "mae_if_same_as_last_year": 2403.9,
+  "mae_if_recent_pace": 3136.05,
+  "best_in_backtest": "tabpfn"
+ },
+ "predicted_total": 5514.9,
+ "top": [
+  {
+   "CustomerID": "14911",
+   "prediction": 5514.942,
+   "sum_same_window_last_year": 4617.74,
+   "sum_last_28d": 19257.84,
+   "recent_pace": 9628.92,
+   "low_80": 7381.788,
+   "high_80": 7381.788
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

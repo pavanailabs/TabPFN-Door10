@@ -1,0 +1,16 @@
+{
+ "question": "What will our revenue be in March 2012?",
+ "arm": "B1",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 41.4,
+ "turns": 10,
+ "claude_cost_usd": 0.2110388,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/B1/E09-r1"
+}

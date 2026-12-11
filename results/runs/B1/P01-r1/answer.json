@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will ship over the next fortnight' - window 2011-11-25 to 2011-12-08 is after the last date in the data (2011-11-24)",
+  "reason": "The 14 days asked about are not in the file yet, so units must be forecast.",
+  "reading": "Units (sum of Quantity) per StockCode shipped 2011-11-25 to 2011-12-08, all countries; top 10 by forecast units.",
+  "answer": "Top 10 forecast: Rabbit Night Light (~5,700), Small Popcorn Holder (~3,900), Paper Chain Kit 50's Christmas (~3,000), Jumbo Bag Red Retrospot (~2,700), White Hanging Heart T-Light Holder (~2,400), Wooden Star Christmas Scandinavian (~2,000), World War 2 Gliders (~2,000), Wooden Heart Christmas Scandinavian (~1,900), Disco Ball Christmas Decoration (~1,750), Jumbo Bag Vintage Doily (~1,700).",
+  "value": ["23084", "22197", "22086", "85099B", "85123A", "22578", "84077", "22577", "20668", "23203"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast units (sum of Quantity) shipped per StockCode, 2011-11-25 to 2011-12-08; judgement-based rule, not TabPFN",
+  "tabpfn_calls": 0
+}

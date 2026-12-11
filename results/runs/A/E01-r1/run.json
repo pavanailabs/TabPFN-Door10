@@ -1,0 +1,18 @@
+{
+ "question": "How much revenue did we take yesterday?",
+ "arm": "A",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 26.6,
+ "turns": 8,
+ "claude_cost_usd": 0.169134,
+ "tabpfn_tokens": 0,
+ "route": "lookup",
+ "answered_as": "lookup",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/A/E01-r1"
+}

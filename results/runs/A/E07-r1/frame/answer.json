@@ -1,0 +1,24 @@
+{
+ "task": "regression",
+ "entity": "StockCode",
+ "scale": "none",
+ "predict_window": [
+  "2011-11-25",
+  "2011-12-08"
+ ],
+ "target": {
+  "type": "amount"
+ },
+ "rows_predicted": 1,
+ "predicted_total": 51.4,
+ "top": [
+  {
+   "StockCode": "23428",
+   "prediction": 51.39,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 27.0,
+   "recent_pace": 13.5
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

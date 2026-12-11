@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will we sell\", \"next 14 days\"; the data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is not in the file",
+  "reason": "The 14 days asked about come after the last date in the data, so the total has to be forecast.",
+  "reading": "Total units (sum of Quantity) across all products, customers and countries from 2011-11-25 to 2011-12-08 inclusive.",
+  "answer": "About 297,000 units (80% range roughly 274,000 to 380,000). The model came in low on recent weeks, so the real figure is more likely above this than below. The simple 'recent pace' rule gives about 347,000.",
+  "value": 296636,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "total units sold (sum of Quantity) in the 14-day window 2011-11-25 to 2011-12-08",
+  "tabpfn_calls": 0
+}

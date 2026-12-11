@@ -1,0 +1,20 @@
+{
+ "question": "Which product sold the most last month, and will it still be the top seller next week?",
+ "arm": "A",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 175.8,
+ "turns": 33,
+ "claude_cost_usd": 0.756687,
+ "tabpfn_tokens": 47195,
+ "route": "ambiguous",
+ "answered_as": "prediction",
+ "outside_access": [
+  "/tmp/lk.py"
+ ],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/A/E13-r1"
+}

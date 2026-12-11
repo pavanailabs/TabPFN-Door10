@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and 'next two weeks'; the window 2011-11-25 to 2011-12-08 is after the last date in the data (2011-11-24)",
+  "reason": "The two-week window has not happened yet in the data, so customer spend in it must be forecast.",
+  "reading": "Rank customers (known CustomerID) by forecast revenue (sum of Quantity * Price) from 2011-11-25 to 2011-12-08 inclusive, and return the top 10.",
+  "answer": "Forecast top 10 spenders for 25 Nov to 8 Dec 2011: 18102, 14646, 12415, 17450, 14911, 16029, 14096, 14156, 16684, 17511. The top two (18102 at about £15.5k and 14646 at about £13.7k) are well ahead of the rest. The order below the top two is uncertain: in the backtest, 4 of the model's top 10 were in the actual top 10.",
+  "value": ["18102", "14646", "12415", "17450", "14911", "16029", "14096", "14156", "16684", "17511"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast revenue (sum of Quantity * Price) per customer from 2011-11-25 to 2011-12-08, with an 80% range",
+  "tabpfn_calls": 2
+}

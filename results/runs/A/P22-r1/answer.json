@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' + 'next two weeks'; data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is not in the file",
+  "reason": "The question asks about spending in a 14-day window after the last date in the data.",
+  "reading": "Revenue (sum of Quantity * Price) from CustomerID 14911 over 2011-11-25 to 2011-12-08 inclusive.",
+  "answer": "No reliable TabPFN forecast: the server output appears to come from a different training set (it reported 22 columns; our table has 16). TabPFN returned about 7,329, but it is not verified. Simple rules from the data: same window last year 4,618; recent pace 9,629.",
+  "value": null,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "revenue from the customer in the 14-day window (TabPFN output, not verified, see answer.md)",
+  "tabpfn_calls": 2
+}

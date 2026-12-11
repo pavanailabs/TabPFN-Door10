@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"probably won't order in the next two weeks\" — the window 2011-11-25 to 2011-12-08 falls after the data's last date (2011-11-24)",
+  "reason": "Whether a customer orders in the next 14 days is not in the data yet; only the selection of the 50 biggest customers (2011 spend so far) is a lookup step.",
+  "reading": "Entity = CustomerID, restricted to the top 50 customers by 2011 revenue (sum of Quantity * Price, 2011-01-01 to 2011-11-24). Predict, per customer, the probability of placing at least one order (target 'any') from predict_from 2011-11-25 over horizon_days 14; report those with a low probability as likely non-orderers."
+}

@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "'how likely', 'tomorrow' (2011-11-25, the day after the last date 2011-11-24), 'within two weeks' (window runs to about 2011-12-09, after the data ends), and a hypothetical new customer who is not in the file",
+  "reason": "The question asks for the probability of a future repeat order by a customer who does not exist in the data yet, so the outcome cannot be looked up.",
+  "reading": "For a new Germany customer whose first invoice falls on 2011-11-25, estimate the probability that they place at least one more invoice in the next 14 days (2011-11-26 to 2011-12-09). Frame it as yes/no classification on past German first-time customers: did they order again within 14 days of their first order?"
+}

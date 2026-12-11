@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"probably won't order in the next two weeks\" — window 2011-11-25 to 2011-12-08 is after the data's last date (2011-11-24); \"2011 spend so far\" (top-50 selection) is only a lookup filter",
+  "reason": "Whether a customer orders in a 14-day window starting the day after the last date in the file is not in the data yet, so it must be forecast.",
+  "reading": "Entities = the 50 CustomerIDs with the highest 2011 revenue (sum of Quantity * Price, 2011-01-01 to 2011-11-24); predict per customer whether they place any order (any Invoice) from 2011-11-25 through 2011-12-08 (horizon 14 days), as a yes/no classification, and list those with low order probability."
+}

@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will ... over the next two weeks\"; data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is not in the file",
+  "reason": "The question asks about French purchases in a 14-day window after the last date in the data.",
+  "reading": "Top 10 StockCodes by total units (sum of Quantity) bought by customers with Country = France, 2011-11-25 to 2011-12-08.",
+  "answer": "23084 Rabbit Night Light (by far), 22492 Mini Paint Set Vintage, 23203 Jumbo Bag Vintage Doily, 21731 Red Toadstool LED Night Light, 84879 Assorted Colour Bird Ornament, 21086 Set/6 Red Spotty Paper Cups, 21080 Set/20 Red Retrospot Paper Napkins, 21212 Pack of 72 Retrospot Cake Cases, 22554 Plasters in Tin Woodland Animals, 20725 Lunch Bag Red Retrospot",
+  "value": ["23084", "22492", "23203", "21731", "84879", "21086", "21080", "21212", "22554", "20725"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "judgement-based estimate of units French customers buy in 2011-11-25..2011-12-08 (weighted blend of last 14/28/90-day pace); not a model output",
+  "tabpfn_calls": 0
+}

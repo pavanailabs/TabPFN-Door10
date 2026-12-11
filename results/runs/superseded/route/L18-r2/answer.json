@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"was\" (past tense) and \"2011\", but the data ends 2011-11-24, so 2011 is only partly covered (Nov 25 - Dec 31 missing, usually the peak season); \"busiest\" is not defined (orders, units or revenue)",
+  "reason": "The question asks about the past and most of 2011 is in the file, but the year is not finished, so the true busiest day of 2011 could still be in the missing 37 days, and 'busiest' could mean several things.",
+  "reading": "Lookup over 2011 to date (2011-01-01 to 2011-11-24): busiest day = the calendar day with the most distinct invoices (orders); report that day's revenue = sum(Quantity * Price). State that the 2011 busiest day may still change after Nov 24 and also note the top day by revenue if it differs.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

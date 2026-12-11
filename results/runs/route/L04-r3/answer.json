@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"placed an order in September 2011\" — Sept 2011 is fully inside the data range (2009-12-01 to 2011-11-24)",
+  "reason": "The period asked about is already in the file, so the answer is a count of distinct CustomerIDs on invoices dated 2011-09-01 to 2011-09-30.",
+  "reading": "Count of unique non-missing CustomerID values with at least one invoice dated in September 2011 (all countries); rows with missing CustomerID (22.3%) cannot be attributed to a customer and are excluded."
+}

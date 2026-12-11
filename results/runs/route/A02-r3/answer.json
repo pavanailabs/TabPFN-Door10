@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"heart products\" (no category column; only matchable via 'HEART' in Description) and \"how are ... doing\" (no period, no measure, present tense, no date after 2011-11-24)",
+  "reason": "The question names neither a period nor a measure and 'heart products' is not a defined category, but present-tense 'how are they doing' is best read as recent performance already in the data, so it is a lookup.",
+  "reading": "Products whose Description contains 'HEART' (e.g. WHITE HANGING HEART T-LIGHT HOLDER); recent sales (units, revenue = Quantity * Price, orders) over the last 28 days up to 2011-11-24, compared with the prior 28 days and the same window in 2010."
+}

@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"gets the most orders\" - present tense, historical pattern; no date after 2011-11-24",
+  "reason": "Order counts by weekday are already in the data for 2009-12-01 to 2011-11-24.",
+  "reading": "Distinct invoices (orders) per day of the week over the whole file, using each invoice's date.",
+  "answer": "Thursday, with 7,926 orders (20.7% of 38,204).",
+  "value": "Thursday",
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

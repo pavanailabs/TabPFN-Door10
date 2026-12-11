@@ -1,0 +1,18 @@
+{
+ "question": "What were our top 5 products by units sold in November 2010?",
+ "arm": "A",
+ "route_only": true,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 13.7,
+ "turns": 5,
+ "claude_cost_usd": 0.1148984,
+ "tabpfn_tokens": null,
+ "route": "lookup",
+ "answered_as": null,
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/route/L02-r1"
+}

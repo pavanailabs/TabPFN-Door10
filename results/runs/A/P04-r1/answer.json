@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"expected sales\" for \"the week starting tomorrow\" = 2011-11-25 to 2011-12-01, after the data's last date 2011-11-24",
+  "reason": "The week asked about starts after the last date in the file, so those sales are not in the data yet.",
+  "reading": "Total units (sum of Quantity) of RABBIT NIGHT LIGHT (StockCode 23084), all countries, for the 7 days 2011-11-25 to 2011-12-01 inclusive.",
+  "answer": "About 2,160 units (TabPFN forecast 2,163). The model's 80% range came out degenerate, so there is no usable range. The last 4 weeks sold 2,150 to 5,600 units a week.",
+  "value": 2163,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "units of the product sold in the 7-day window 2011-11-25 to 2011-12-01",
+  "tabpfn_calls": 2
+}

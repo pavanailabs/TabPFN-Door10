@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "past tense 'What was', and the window 25 Nov to 8 Dec 2010 is entirely inside the data's range (2009-12-01 to 2011-11-24)",
+  "reason": "The units sold in that 2010 window are already recorded in the file, so this is a historical ranking, not a forecast.",
+  "reading": "Sum Quantity by StockCode for invoices dated 2010-11-25 through 2010-12-08 inclusive, all countries, and return the product with the most units."
+}

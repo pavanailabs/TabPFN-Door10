@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"Is Germany growing?\" — present tense, no period and no measure named; no date after the data's last date (2011-11-24)",
+  "reason": "'Growing' does not say which measure (revenue, units, orders, customers) or which period, and could mean either recent history (in the data) or the trend going forward (a forecast), but the present tense and absence of future cues make the historical comparison the most useful reading.",
+  "reading": "Compare Germany's revenue (sum of Quantity * Price, Country == 'Germany') for 2011-01-01 to 2011-11-24 against the same period in 2010 (2010-01-01 to 2010-11-24), with order count and distinct customers as supporting measures; growing = higher year-over-year. Also check the most recent 28 days vs the same 28 days last year.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

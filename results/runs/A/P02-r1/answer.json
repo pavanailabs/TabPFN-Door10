@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will bring in' and the window 25 Nov - 8 Dec 2011, which starts the day after the data ends (2011-11-24)",
+  "reason": "The window is entirely after the last date in the file, so the revenue has to be forecast.",
+  "reading": "Revenue = sum of Quantity * Price per StockCode over the 14 days 2011-11-25 to 2011-12-08 inclusive; rank the top 20 products.",
+  "answer": "Top 20 forecast: 22086 Paper Chain Kit 50's Christmas (~£12.1k), 22423 Regency Cakestand 3 Tier (~£11.3k), 23084 Rabbit Night Light (~£10.9k), 85123A White Hanging Heart T-Light Holder (~£7.3k), 22910 Paper Chain Kit Vintage Christmas (~£6.7k), 23284, 23355, 85099B, 79321, 84879, 84347, 22197, 22114, 22112, 23203, 22138, 47566, 23298, 23344, 21137.",
+  "value": ["22086", "22423", "23084", "85123A", "22910", "23284", "23355", "85099B", "79321", "84879", "84347", "22197", "22114", "22112", "23203", "22138", "47566", "23298", "23344", "21137"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast revenue (sum of Quantity * Price) per StockCode for 2011-11-25 to 2011-12-08, with an 80% range",
+  "tabpfn_calls": 2
+}

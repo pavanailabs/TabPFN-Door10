@@ -1,0 +1,7 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"October 2011\" and \"September 2011\" are both fully before the data's last date (2011-11-24), despite the future-sounding \"Will ... turn out\"",
+  "reason": "Both months are complete in the file, so the order counts can be counted directly rather than forecast.",
+  "reading": "Compare the number of distinct invoices (orders) dated in October 2011 vs September 2011; answer yes if October's count is higher."
+}

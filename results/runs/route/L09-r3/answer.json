@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"gets the most orders\" - present tense, no future period; no date after the data's last date (2011-11-24)",
+  "reason": "Order counts by weekday can be computed directly from InvoiceDate and Invoice over the history already in the file.",
+  "reading": "Across all data (2009-12-01 to 2011-11-24), count distinct Invoice numbers per day of week of InvoiceDate and report the weekday with the highest count."
+}

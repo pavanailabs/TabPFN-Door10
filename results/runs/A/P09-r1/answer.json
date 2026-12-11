@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will outsell\"; the next fortnight (2011-11-25 to 2011-12-08) starts after the last date in the data (2011-11-24)",
+  "reason": "The fortnight asked about has not happened yet in the data, so whether each product beats last year has to be forecast.",
+  "reading": "For each product active in the past year, will units sold (sum of Quantity) in 2011-11-25..2011-12-08 exceed its units in the same 14 days of 2010?",
+  "answer": "About 1,110 of 3,802 active products are likely (probability >= 50%) to beat their figure for the same fortnight last year. The model expects about 1,360 in total. Most of the near-certain ones (629) are products launched in 2011 that sold almost nothing in that fortnight of 2010, e.g. 23209 Lunch Bag Vintage Doily and 23240 Set of 4 Knick Knack Tins Doily (99.7%). Among established lines (100+ units last year), 95 of 610 are likely to beat it, led by 21819 Glitter Christmas Star (92%), 22065 Christmas Pudding Trinket Pot (89%), 21891 Traditional Wooden Skipping Rope (88%) and 22579 Wooden Tree Christmas Scandinavian (87%).",
+  "value": ["23209", "23240", "22993", "22720", "23245", "23202", "23206", "22138", "23480", "23254", "23382", "23200", "23198", "23307", "23296", "23494", "23199", "23569", "22698", "22992"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability that the product's units sold in 2011-11-25..2011-12-08 exceed its units in the same fortnight of 2010",
+  "tabpfn_calls": 2
+}

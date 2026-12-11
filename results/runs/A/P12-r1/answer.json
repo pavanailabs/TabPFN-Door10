@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'next two weeks' after the data's last date 2011-11-24 (window 2011-11-25 to 2011-12-08)",
+  "reason": "Whether a customer orders between 2011-11-25 and 2011-12-08 is after the end of the data, so it has to be forecast. Picking the top 50 by 2011 spend is a lookup.",
+  "reading": "Top 50 CustomerIDs by 2011 revenue (Quantity*Price, 2011-01-01 to 2011-11-24). For each, the probability of placing at least one order (invoice) from 2011-11-25 to 2011-12-08. 'Probably won't order' means a probability below 50%.",
+  "answer": "5 of the top 50 probably won't order: 12346, 15098, 15749, 12753 (each 11% or less) and 17404 (32%). Three more are close to even: 14088 (42%), 12731 (47%) and 14607 (49%). The other 42 are more likely than not to order.",
+  "value": [12346, 15098, 15749, 12753, 17404, 14088, 12731, 14607],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability the customer places at least one order between 2011-11-25 and 2011-12-08",
+  "tabpfn_calls": 2
+}

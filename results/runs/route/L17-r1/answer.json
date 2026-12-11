@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"so far this month\" / \"have we sold\": past tense, period 2011-11-01 to 2011-11-24 is already in the data (last date 2011-11-24)",
+  "reason": "Today is taken as 2011-11-25, so November 2011 to date is fully covered by the file and the answer is a count of what already happened.",
+  "reading": "Number of distinct StockCodes with at least one sale between 2011-11-01 and 2011-11-24 inclusive."
+}

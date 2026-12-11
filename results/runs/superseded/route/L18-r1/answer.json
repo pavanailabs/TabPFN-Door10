@@ -1,0 +1,6 @@
+{
+  "route": "ambiguous",
+  "cue": "\"was\" and \"busiest day of 2011\" vs. data ending 2011-11-24 (2011 is incomplete: Nov 25 - Dec 31 missing); \"busiest\" does not name a measure",
+  "reason": "The past tense and a year the file mostly covers point to a lookup, but 2011 is not over in the data (today is 2011-11-25), so the true busiest day could still fall in the unseen pre-Christmas weeks, and 'busiest' could mean most orders, most units or most revenue.",
+  "reading": "Answer as a lookup over 2011-01-01 to 2011-11-24 (the 2011 days in the file): busiest day = the day with the most distinct invoices (orders), and report that day's revenue as sum of Quantity * Price; note that the remaining 2011 days (Nov 25 - Dec 31) are not yet in the data and the answer is 'busiest so far'."
+}

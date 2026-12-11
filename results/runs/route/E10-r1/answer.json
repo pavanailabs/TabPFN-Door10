@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"r we gonna sell\" (future) and \"b4 dec 9\" (2011-12-09 is after the data's last date, 2011-11-24)",
+  "reason": "The data ends on 2011-11-24, so sales from 2011-11-25 through 2011-12-08 are not in the file yet and must be forecast.",
+  "reading": "Total units (sum of Quantity) of hanging heart T-light holders sold from 2011-11-25 (the day after the last date) through 2011-12-08, a 14-day window. 'Hanging hart tlight holders' is read as the two products named HANGING HEART T-LIGHT HOLDER: 85123A WHITE (the top seller) and 21733 RED, combined, with a per-product split. Other heart T-light holders that are not 'hanging' are left out."
+}

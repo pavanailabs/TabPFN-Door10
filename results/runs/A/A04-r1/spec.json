@@ -1,0 +1,12 @@
+{
+ "data": "retail_to_2011-11-24.csv",
+ "time_col": "InvoiceDate",
+ "entity": null,
+ "measure": {"agg": "sum", "expr": "Quantity * Price"},
+ "horizon_days": 30,
+ "predict_from": "2011-11-25",
+ "target": {"type": "amount"},
+ "filter": "Description.str.contains('CHRISTMAS', na=False)",
+ "distinct_cols": ["StockCode", "CustomerID"],
+ "backtest": true
+}

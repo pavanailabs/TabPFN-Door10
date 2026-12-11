@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and 'next two weeks'; data ends 2011-11-24, window 2011-11-25 to 2011-12-08 is not in the file",
+  "reason": "The two-week window starts after the last date in the data, so the spend has to be forecast.",
+  "reading": "Revenue (sum of Quantity * Price) from customer 14911 between 2011-11-25 and 2011-12-08 inclusive (14 days).",
+  "answer": "About £5,500 (rough range £4,100 to £6,900).",
+  "value": 5514.94,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "predicted revenue (Quantity * Price) from the customer in 2011-11-25 to 2011-12-08",
+  "tabpfn_calls": 0
+}

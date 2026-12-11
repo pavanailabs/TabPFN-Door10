@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and 'March 2012', which comes after the data's last date of 2011-11-24",
+  "reason": "March 2012 is after the end of the data, so its revenue has to be forecast.",
+  "reading": "Total revenue (sum of Quantity * Price) for the whole business across all countries, 1-31 March 2012.",
+  "answer": "About £725,000 (likely range £620k to £830k)",
+  "value": 725000,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "total revenue (Quantity * Price) for 1-31 March 2012, with an 80% range",
+  "tabpfn_calls": 0
+}

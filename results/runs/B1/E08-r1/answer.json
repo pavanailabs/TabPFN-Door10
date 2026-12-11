@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'first order tomorrow' (2011-11-25, after the last date 2011-11-24) and 'how likely ... within two weeks'",
+  "reason": "A hypothetical new customer's future reorder is not in the data, so it must be estimated from how past German first-time customers behaved.",
+  "reading": "Probability that a new German customer whose first order is on 2011-11-25 places another order on a later day within 14 days (by 2011-12-09). Estimated from the historical 14-day repeat rate of German first-time customers (no model fitted; TabPFN unavailable).",
+  "answer": "About 8-9% (roughly 1 in 12). Plausible range 4-16%. Of 94 past German first-time customers with a full two weeks of history, 8 ordered again within 14 days.",
+  "value": 0.085,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability the new German customer places a second order within 14 days of their first order",
+  "tabpfn_calls": 0
+}

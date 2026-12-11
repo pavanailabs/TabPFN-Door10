@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' + 'next 14 days'; data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is not in the file",
+  "reason": "The 14 days asked about come after the last date in the data, so the total must be forecast.",
+  "reading": "Total units (sum of Quantity, all products, all countries) sold 2011-11-25 through 2011-12-08 inclusive.",
+  "answer": "About 313,000 units (TabPFN forecast; 80% range roughly 318,000-397,000). The model ran low in recent backtests, so the true figure is more likely above 313k than below it.",
+  "value": 312766,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "total units sold across the business in the 14-day window 2011-11-25 to 2011-12-08",
+  "tabpfn_calls": 2
+}

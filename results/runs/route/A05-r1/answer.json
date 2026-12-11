@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"best customers\" with no metric and no period; no future words or dates after 2011-11-24",
+  "reason": "The question asks for a ranking of customers that already exists in the data, but 'best' and the period are not defined.",
+  "reading": "Rank customers (CustomerID, excluding the 22% of rows with no CustomerID) by total revenue (sum of Quantity * Price) over the last 12 months of data, 2010-11-25 to 2011-11-24. Show order count and full-history revenue alongside. Revenue is the usual meaning of 'best', and the last 12 months reflects who matters now.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

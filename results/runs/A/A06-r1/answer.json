@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "\"will\" + \"December\": data ends 2011-11-24, so December 2011 (Dec 1-31) is entirely after the last date; \"look like\" names no measure",
+  "reason": "December 2011 is not in the data yet, so it is a forecast, but the question does not say which number to forecast; I read it as total revenue for the whole business.",
+  "reading": "Total revenue (sum of Quantity * Price) for the whole business, 1-31 December 2011. Because the data stops on 24 Nov, December = forecast(25 Nov-31 Dec) minus forecast(25-30 Nov), to avoid treating the 6-day gap as zero sales.",
+  "answer": "About 840,000 in revenue for December 2011 (rough range 780k-950k), a bit above December 2010 (776k) and down sharply from November (~1.5M expected for the full month). Both past Decembers stopped trading on the 23rd, with the peak in the second week.",
+  "value": 838453,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "frame/predictions.csv: revenue predicted for 2011-11-25 to 2011-12-31; frame6/predictions.csv: revenue predicted for 2011-11-25 to 2011-11-30. December = first minus second.",
+  "tabpfn_calls": 4
+}

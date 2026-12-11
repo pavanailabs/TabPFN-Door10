@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will ship over the next fortnight'; data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is not in the file",
+  "reason": "The question asks about units in a 14-day window that starts after the last date in the data.",
+  "reading": "Units (sum of Quantity) per StockCode shipped 2011-11-25 to 2011-12-08, ranked high to low, top 10.",
+  "answer": "Top 10 by forecast units: 22910 Paper Chain Kit Vintage Christmas (~2,090), 85123A White Hanging Heart T-Light Holder (~2,050), 22086 Paper Chain Kit 50's Christmas (~2,010), 84077 WW2 Gliders (~1,960), 84347 Rotating Silver Angels T-Light Holder (~1,920), 22197 Small Popcorn Holder (~1,900), 85099B Jumbo Bag Red Retrospot (~1,750), 84879 Assorted Colour Bird Ornament (~1,700), 23355 Hot Water Bottle Keep Calm (~1,570), 21137 Black Record Cover Frame (~1,540).",
+  "value": ["22910", "85123A", "22086", "84077", "84347", "22197", "85099B", "84879", "23355", "21137"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast units (sum of Quantity) per StockCode shipped 2011-11-25 to 2011-12-08, with an 80% range",
+  "tabpfn_calls": 0
+}

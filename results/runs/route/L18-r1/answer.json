@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"So far in 2011\" covers 2011-01-01 to 2011-11-24, all inside the data (last date 2011-11-24); \"busiest day\" does not say whether busiest means most orders or most revenue",
+  "reason": "The period is fully in the data, so it is a lookup, but 'busiest' is ambiguous: it could mean the day with the most orders (distinct invoices) or the day with the highest revenue.",
+  "reading": "Busiest day = the 2011 calendar day (2011-01-01 through 2011-11-24) with the most distinct invoices (orders); report that day's revenue as sum of Quantity * Price. Also note the highest-revenue day if it differs."
+}

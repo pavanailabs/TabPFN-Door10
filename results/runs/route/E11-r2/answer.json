@@ -1,0 +1,7 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"bought ... in 2010\" and \"have not ordered at all in 2011\": present perfect, i.e. so far; 2010 is fully in the data and 2011 is covered through 2011-11-24 (the last date)",
+  "reason": "Both periods are already in the file, so the answer is a count of customers with 2010 orders and no 2011 orders up to the last date, not a forecast of the rest of 2011.",
+  "reading": "Count distinct non-null CustomerIDs with at least one invoice dated in 2010 and no invoice dated 2011-01-01 to 2011-11-24 (2011 so far)."
+}

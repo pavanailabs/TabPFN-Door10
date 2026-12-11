@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"What will be\" + \"next two weeks\": the window 2011-11-25 to 2011-12-08 starts after the data's last date (2011-11-24)",
+  "reason": "The question asks about sales in a period after the last date in the file, so the answer is not in the data yet and must be forecast.",
+  "reading": "Rank products (StockCode) by forecast units sold (sum of Quantity) to customers in Country = Netherlands over the 14 days 2011-11-25 to 2011-12-08, and return the top 5."
+}

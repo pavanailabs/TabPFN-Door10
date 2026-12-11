@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"November 2010\" — the data runs 2009-12-01 to 2011-11-24, so November 2010 is fully covered; \"were\" is past tense",
+  "reason": "The whole period asked about is already in the file, so the answer is a sum of Quantity per product, not a forecast.",
+  "reading": "Rank products (StockCode, with Description) by total units sold (sum of Quantity) for invoices dated 2010-11-01 through 2010-11-30, all countries, and return the top 5."
+}

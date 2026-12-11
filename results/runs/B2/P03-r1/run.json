@@ -1,0 +1,16 @@
+{
+ "question": "How many units of WHITE HANGING HEART T-LIGHT HOLDER will we sell in the next two weeks?",
+ "arm": "B2",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 83.3,
+ "turns": 13,
+ "claude_cost_usd": 0.2792956,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/B2/P03-r1"
+}

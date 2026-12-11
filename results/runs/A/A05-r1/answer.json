@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'best customers' with no metric and no period; no future date or 'will/next'",
+  "reason": "'Best' isn't defined and no period is given, but every reasonable reading (revenue, orders, recency) can be measured from the past data already in the file.",
+  "reading": "Best = highest total revenue (Quantity * Price) across the whole file (2009-12-01 to 2011-11-24), counting only rows with a CustomerID. The last 12 months are shown as a check.",
+  "answer": "The top 5 by revenue are 18102 (UK, £569k), 14646 (Netherlands, £515k), 14156 (EIRE, £302k), 14911 (EIRE, £262k, 358 orders) and 17450 (UK, £234k). The top 10 bring in 16% of revenue from customers we can identify. All 10 have ordered in November 2011.",
+  "value": [18102, 14646, 14156, 14911, 17450, 13694, 17511, 12415, 16684, 15061],
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

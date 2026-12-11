@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "past tense 'did ... place' about 2011; the data covers 2011-01-01 to 2011-11-24",
+  "reason": "The question asks what already happened in 2011, and the file covers 2011 up to 24 Nov.",
+  "reading": "Distinct invoices for CustomerID 12347 dated in 2011, using the data through 2011-11-24.",
+  "answer": "5 invoices in 2011 (through 24 Nov 2011): 26 Jan, 7 Apr, 9 Jun, 2 Aug, 31 Oct.",
+  "value": 5,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

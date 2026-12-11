@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will outsell\" with no date given; data ends 2011-11-24, so the next fortnight (2011-11-25 to 2011-12-08) is not in the file",
+  "reason": "The question asks about future sales in a two-week window after the last date in the data, compared against the same fortnight a year earlier, which is in the data.",
+  "reading": "For each product (StockCode), will units sold (sum of Quantity) in the 14 days from 2011-11-25 to 2011-12-08 be higher than its units in the same fortnight of 2010 (2010-11-25 to 2010-12-08)? This is a yes/no per product (target above_last_year), and the answer is the products ranked by probability of a yes."
+}

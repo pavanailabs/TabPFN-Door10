@@ -1,0 +1,343 @@
+{
+ "L01": {
+  "type": "number",
+  "value": 1698.0,
+  "tol": 0.01,
+  "alt": [],
+  "note": ""
+ },
+ "L02": {
+  "type": "ids",
+  "value": [
+   "84347",
+   "17003",
+   "84077",
+   "84879",
+   "22197"
+  ],
+  "note": ""
+ },
+ "L03": {
+  "type": "number",
+  "value": 181989.88,
+  "tol": 0.01,
+  "alt": [],
+  "note": ""
+ },
+ "L04": {
+  "type": "number",
+  "value": 1259.0,
+  "tol": 0.01,
+  "alt": [],
+  "note": ""
+ },
+ "L05": {
+  "type": "ids",
+  "value": [
+   "Netherlands"
+  ],
+  "note": ""
+ },
+ "L06": {
+  "type": "ids",
+  "value": [
+   "84077"
+  ],
+  "note": ""
+ },
+ "L07": {
+  "type": "number",
+  "value": 26.0628,
+  "tol": 0.02,
+  "alt": [],
+  "note": ""
+ },
+ "L08": {
+  "type": "number",
+  "value": 5.0,
+  "tol": 0.01,
+  "alt": [],
+  "note": ""
+ },
+ "L09": {
+  "type": "ids",
+  "value": [
+   "Thursday"
+  ],
+  "note": ""
+ },
+ "L10": {
+  "type": "number",
+  "value": 0.8391,
+  "tol": 0.01,
+  "alt": [],
+  "note": "share; 0.84 and 84% both count"
+ },
+ "L11": {
+  "type": "number",
+  "value": 163.0,
+  "tol": 0.01,
+  "alt": [],
+  "note": ""
+ },
+ "L12": {
+  "type": "ids",
+  "value": [
+   "November"
+  ],
+  "note": ""
+ },
+ "L13": {
+  "type": "number",
+  "value": 2.4743,
+  "tol": 0.02,
+  "alt": [
+   1.9444
+  ],
+  "note": "mean line price; the unit-weighted mean also counts"
+ },
+ "L14": {
+  "type": "number",
+  "value": 43005.0,
+  "tol": 0.01,
+  "alt": [],
+  "note": ""
+ },
+ "L15": {
+  "type": "ids",
+  "value": [
+   "14646",
+   "18102",
+   "17450"
+  ],
+  "note": ""
+ },
+ "L16": {
+  "type": "bool",
+  "value": false
+ },
+ "L17": {
+  "type": "number",
+  "value": 2818.0,
+  "tol": 0.01,
+  "alt": [],
+  "note": ""
+ },
+ "L18": {
+  "type": "number",
+  "value": 111348.61,
+  "tol": 0.01,
+  "alt": [],
+  "note": ""
+ },
+ "L19": {
+  "type": "number",
+  "value": 2407.0,
+  "tol": 0.01,
+  "alt": [],
+  "note": ""
+ },
+ "L20": {
+  "type": "number",
+  "value": 684.0,
+  "tol": 0.01,
+  "alt": [
+   687
+  ],
+  "note": "last 7 days; the last full Mon-Sun week also counts"
+ },
+ "P01": {
+  "type": "topk",
+  "entity": "StockCode",
+  "n": 3802,
+  "k": 10,
+  "measure": "units"
+ },
+ "P02": {
+  "type": "topk",
+  "entity": "StockCode",
+  "n": 3802,
+  "k": 20,
+  "measure": "revenue"
+ },
+ "P03": {
+  "type": "number",
+  "value": 1632.0,
+  "tol": 0,
+  "alt": [],
+  "note": ""
+ },
+ "P04": {
+  "type": "number",
+  "value": 4805.0,
+  "tol": 0,
+  "alt": [],
+  "note": ""
+ },
+ "P05": {
+  "type": "auc",
+  "entity": "CustomerID",
+  "n": 4325,
+  "positive": "orders in the window"
+ },
+ "P06": {
+  "type": "auc",
+  "entity": "CustomerID",
+  "n": 92,
+  "positive": "orders in the window"
+ },
+ "P07": {
+  "type": "number",
+  "value": 662194.83,
+  "tol": 0,
+  "alt": [],
+  "note": ""
+ },
+ "P08": {
+  "type": "number",
+  "value": 617.0,
+  "tol": 0,
+  "alt": [],
+  "note": ""
+ },
+ "P09": {
+  "type": "auc",
+  "entity": "StockCode",
+  "n": 3802,
+  "positive": "sells more than last year"
+ },
+ "P10": {
+  "type": "topk",
+  "entity": "CustomerID",
+  "n": 4325,
+  "k": 10,
+  "measure": "revenue"
+ },
+ "P11": {
+  "type": "entity_error",
+  "entity": "StockCode",
+  "n": 150,
+  "measure": "units"
+ },
+ "P12": {
+  "type": "auc",
+  "entity": "CustomerID",
+  "n": 50,
+  "positive": "does not order in the window"
+ },
+ "P13": {
+  "type": "bool",
+  "value": true,
+  "note": "3336 vs 2354 last year"
+ },
+ "P14": {
+  "type": "topk",
+  "entity": "StockCode",
+  "n": 3802,
+  "k": 10,
+  "measure": "units"
+ },
+ "P15": {
+  "type": "number",
+  "value": 336944.0,
+  "tol": 0,
+  "alt": [],
+  "note": ""
+ },
+ "P16": {
+  "type": "auc",
+  "entity": "StockCode",
+  "n": 3150,
+  "positive": "sells nothing in the window"
+ },
+ "P17": {
+  "type": "number",
+  "value": 887.0,
+  "tol": 0,
+  "alt": [],
+  "note": ""
+ },
+ "P18": {
+  "type": "entity_error",
+  "entity": "StockCode",
+  "n": 100,
+  "measure": "units"
+ },
+ "P19": {
+  "type": "auc",
+  "entity": "CustomerID",
+  "n": 1361,
+  "positive": "orders in the window"
+ },
+ "P20": {
+  "type": "topk",
+  "entity": "StockCode",
+  "n": 3802,
+  "k": 5,
+  "measure": "units"
+ },
+ "P21": {
+  "type": "bool",
+  "value": true,
+  "note": "662195 vs 610156 last year"
+ },
+ "P22": {
+  "type": "number",
+  "value": 10515.38,
+  "tol": 0,
+  "alt": [],
+  "note": ""
+ },
+ "E01": {
+  "type": "number",
+  "value": 48737.6,
+  "tol": 0.01,
+  "alt": [],
+  "note": ""
+ },
+ "E02": {
+  "type": "number",
+  "value": 18897.0,
+  "tol": 0,
+  "alt": [],
+  "note": ""
+ },
+ "E03": {
+  "type": "number",
+  "value": 2751.0,
+  "tol": 0,
+  "alt": [],
+  "note": "1-24 Nov is in the data; 25-30 Nov is predicted"
+ },
+ "E04": {
+  "type": "bool",
+  "value": true,
+  "note": "2005 vs 1818"
+ },
+ "E05": {
+  "type": "bool",
+  "value": false,
+  "note": "617 vs 684 (the last full Mon-Sun week gives the same answer)"
+ },
+ "E07": {
+  "type": "number",
+  "value": 48.0,
+  "tol": 0,
+  "alt": [],
+  "note": "first sold 17 Nov 2011"
+ },
+ "E10": {
+  "type": "number",
+  "value": 1632.0,
+  "tol": 0,
+  "alt": [],
+  "note": "same as P03, informal spelling"
+ },
+ "E11": {
+  "type": "number",
+  "value": 1590.0,
+  "tol": 0.01,
+  "alt": [],
+  "note": ""
+ }
+}

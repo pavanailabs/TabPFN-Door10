@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"expected sales\" for \"the week starting tomorrow\": tomorrow is 2011-11-25, the day after the last date in the data (2011-11-24), so the 7-day window 2011-11-25 to 2011-12-01 is not in the file",
+  "reason": "The question asks for units sold in a future 7-day window that begins after the data ends, so the answer is not in the data and must be forecast.",
+  "reading": "Forecast total units (sum of Quantity) of the product described as RABBIT NIGHT LIGHT across all countries for 2011-11-25 through 2011-12-01 (predict_from 2011-11-25, horizon_days 7, target amount)."
+}

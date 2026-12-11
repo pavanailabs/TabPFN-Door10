@@ -1,0 +1,18 @@
+{
+ "data": "retail_to_2011-11-24.csv",
+ "time_col": "InvoiceDate",
+ "entity": null,
+ "measure": {
+  "agg": "sum",
+  "expr": "Quantity * Price"
+ },
+ "target": {
+  "type": "amount"
+ },
+ "predict_from": "2011-11-25",
+ "lead_days": 97,
+ "horizon_days": 31,
+ "scale": "recent",
+ "backtest": true,
+ "note": "framed by scripts/frame_lead.py (tools/frame.py has no lead-time option)"
+}

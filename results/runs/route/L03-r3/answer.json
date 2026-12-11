@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"during 2011 so far\" - the period 2011-01-01 to 2011-11-24 is fully covered by the data (last date 2011-11-24); 'so far' means up to today (2011-11-25), nothing after the last date",
+  "reason": "The question asks for revenue already recorded in the file, so it can be summed directly rather than forecast.",
+  "reading": "Sum of Quantity * Price for rows with Country == 'Germany' and InvoiceDate from 2011-01-01 through 2011-11-24 (the last date in the data)."
+}
