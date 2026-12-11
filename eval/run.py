@@ -97,6 +97,10 @@ def main():
             tag = "route" if a.route_only else a.arm
             out = ROOT / "results" / "runs" / tag / f"{q['id']}-r{r}"
             rec, ans = ask(DATA, q["question"], arm=a.arm, route_only=a.route_only, out=out)
+            if rec["exit_code"] != 0:
+                print(f"stopping: {q['id']} r{r} failed (exit {rec['exit_code']}); not recorded, "
+                      f"see {out}/transcript.jsonl")
+                break
             acceptable = q["acceptable_routes"].split("|")
             row = {
                 "id": q["id"], "kind": q["gold_route"], "arm": a.arm, "repeat": r,
