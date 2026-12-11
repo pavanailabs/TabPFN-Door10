@@ -110,16 +110,19 @@ will sell more than last year", "which will sell nothing", "which of last
 month's customers will come back". On those four, Tinsel's AUC is above all
 three other methods, with every paired-bootstrap 95% interval above zero
 (+0.007 to +0.10). On small groups (50 and 92 customers) the intervals are
-wide. It also did best on a product launched a month earlier (7% error; LLM
-only 17%, recent pace 72%).
+wide. It also did best on a product launched a month earlier (7% error in
+run 1, 19% in run 2; LLM only 17%, recent pace 72%).
 
 What did not work:
 
-- **Whole-shop totals.** Revenue, orders and units for the whole shop next
-  week or fortnight come from about 90 weekly rows, and TabPFN does not
-  extrapolate a December peak well. Recent pace was better on all four such
-  questions (e.g. revenue: 0.6% error against Tinsel's 7.7%), and the LLM on
-  its own was within about 1% on two of them. Tinsel's answer does say when a
+- **Whole-shop revenue, orders and units.** These come from about 90 weekly
+  rows, and TabPFN does not extrapolate a December peak well. Recent pace
+  beat Tinsel on all three: revenue for the fortnight (0.6% error against
+  7.7%), orders next week (1.2% against 4.5%) and units for the fortnight
+  (3.0% against 7.2%); the LLM on its own was within about 1% on revenue and
+  units. Tinsel was better on the other whole-shop questions: customers in
+  the fortnight (5.0% against 10.2%), orders for November (0.7% against
+  1.4%) and units on one day (30% against 31%). Tinsel's answer says when a
   simple rule beat TabPFN in its own backtest.
 - **"Will product X beat last year?"** Wrong in both runs (TabPFN gave 36%).
 - One forecast was withheld in run 1: the agent saw the server report 22
@@ -128,9 +131,10 @@ What did not work:
   6, Description 30). The skill now says so; run 2 gave the forecast.
 
 **Run to run.** Tinsel answered the 29 prediction questions a second time.
-17 of 29 scores are identical; every AUC is (same spec, and TabPFN runs with a
-fixed seed), so differences come from the agent framing a question
-differently. Run 2 against LLM only, LLM + sklearn, recent pace, same as last
+17 of 29 scores are identical, including four of the six AUCs, to four
+decimals (the agent wrote the same spec and TabPFN runs with a fixed seed);
+the other two moved by 0.002 and 0.001. Larger differences come from the
+agent framing a question differently. Run 2 against LLM only, LLM + sklearn, recent pace, same as last
 year: 13/4/10, 18/3/6, 13/5/9, 23/3/1. The baselines were run once, so their
 own run-to-run spread is not measured.
 
@@ -138,6 +142,11 @@ own run-to-run spread is not measured.
 tokens (a forecast plus a backtest), $0.70 of Claude usage as reported by
 Claude Code; LLM only 49 s, $0.26; LLM + sklearn 80 s, $0.34. Lookups make no
 TabPFN calls. All runs, development included, used 3.05M TabPFN tokens.
+
+All tuning of the tools and the skill used a development cut at 10 Nov 2011,
+scored on 11-24 Nov. One exception: the first end-to-end check of a product
+question was scored on the evaluation fortnight, and it led to one change
+(the 80% ranges moved to log-scale backtest errors).
 
 Changed after seeing results, all recorded in the git history:
 seven lookups were reworded from "in 2011" to "so far in 2011" because the
