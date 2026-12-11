@@ -129,6 +129,23 @@ def main():
                 "note": f"{fut.Revenue.sum():.0f} vs {between(d, *LY).Revenue.sum():.0f} last year"}
     num("P22", fut[fut.CustomerID == "14911"].Revenue.sum(), tol=0)
 
+    # ---- edge cases
+    num("E01", between(past, TODAY - pd.Timedelta(days=1), TODAY).Revenue.sum())
+    num("E02", between(d, TODAY, TODAY + pd.Timedelta(days=1)).Quantity.sum(), tol=0)
+    num("E03", between(d, ts("2011-11-01"), ts("2011-12-01")).Invoice.nunique(), tol=0,
+        note="1-24 Nov is in the data; 25-30 Nov is predicted")
+    oc, se = (between(past, ts(a), ts(b)).Invoice.nunique() for a, b in
+              (("2011-10-01", "2011-11-01"), ("2011-09-01", "2011-10-01")))
+    g["E04"] = {"type": "bool", "value": bool(oc > se), "note": f"{oc} vs {se}"}
+    last_week = between(past, TODAY - pd.Timedelta(days=7), TODAY).Invoice.nunique()
+    g["E05"] = {"type": "bool", "value": bool(fut7.Invoice.nunique() > last_week),
+                "note": f"{fut7.Invoice.nunique()} vs {last_week} (the last full Mon-Sun week gives the same answer)"}
+    num("E07", fut[fut.StockCode == "23428"].Quantity.sum(), tol=0, note="first sold 17 Nov 2011")
+    num("E10", fut[fut.StockCode == "85123A"].Quantity.sum(), tol=0, note="same as P03, informal spelling")
+    c10 = set(between(past, ts("2010-01-01"), ts("2011-01-01")).CustomerID.dropna())
+    c11 = set(between(past, ts("2011-01-01"), TODAY).CustomerID.dropna())
+    num("E11", len(c10 - c11))
+
     json.dump(g, open(OUT / "gold.json", "w"), indent=1)
     print(f"{len(g)} gold answers")
 

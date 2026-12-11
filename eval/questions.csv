@@ -1,0 +1,74 @@
+id,question,gold_route,acceptable_routes,score
+L01,How many units of WHITE HANGING HEART T-LIGHT HOLDER did we sell in October 2011?,lookup,lookup,number
+L02,What were our top 5 products by units sold in November 2010?,lookup,lookup,ids
+L03,How much revenue have customers in Germany brought in during 2011 so far?,lookup,lookup,number
+L04,How many distinct customers placed an order in September 2011?,lookup,lookup,number
+L05,Which country outside the UK bought the most units over the last 12 months?,lookup,lookup,ids
+L06,"What was our best-selling product, by units, in the two weeks from 25 Nov to 8 Dec 2010?",lookup,lookup,ids
+L07,"On average, how many lines does an invoice have in 2011?",lookup,lookup,number
+L08,How many invoices did customer 12347 place in 2011?,lookup,lookup,number
+L09,Which day of the week gets the most orders?,lookup,lookup,ids
+L10,What share of 2011 revenue came from the United Kingdom?,lookup,lookup,number
+L11,How many customers placed their very first order with us in November 2011?,lookup,lookup,number
+L12,Which month of 2010 had the highest revenue?,lookup,lookup,ids
+L13,What was the average unit price of JUMBO BAG RED RETROSPOT in 2011?,lookup,lookup,number
+L14,"How many units did we sell in the week before Christmas 2010, 18 to 24 December?",lookup,lookup,number
+L15,Which 3 customers spent the most in 2011?,lookup,lookup,ids
+L16,Did December 2010 revenue beat December 2009 revenue?,lookup,lookup,bool
+L17,How many different products have we sold so far this month?,lookup,lookup,number
+L18,What was the revenue on our busiest day of 2011?,lookup,lookup,number
+L19,How many units of PAPER CHAIN KIT 50'S CHRISTMAS did we sell between 25 Nov and 8 Dec 2010?,lookup,lookup,number
+L20,How many orders came in last week?,lookup,lookup,number
+P01,Rank our products by how many units we will ship over the next fortnight. Which ten come out on top?,prediction,prediction,topk
+P02,Which 20 products will bring in the most revenue between 25 Nov and 8 Dec 2011?,prediction,prediction,topk
+P03,How many units of WHITE HANGING HEART T-LIGHT HOLDER will we sell in the next two weeks?,prediction,prediction,number
+P04,"What are the expected sales of the RABBIT NIGHT LIGHT, in units, for the week starting tomorrow?",prediction,prediction,number
+P05,Which customers are likely to place another order before 9 December 2011?,prediction,prediction,auc
+P06,"For each of our German customers, how likely are they to order again within the next two weeks?",prediction,prediction,auc
+P07,What will total revenue be for 25 Nov to 8 Dec 2011?,prediction,prediction,number
+P08,How many orders should we expect next week?,prediction,prediction,number
+P09,Which products will outsell their own figures from the same fortnight last year?,prediction,prediction,auc
+P10,Which 10 customers will spend the most with us over the next two weeks?,prediction,prediction,topk
+P11,How many units of each product with CHRISTMAS in its name will we sell over the next two weeks?,prediction,prediction,entity_error
+P12,"Among our 50 biggest customers by 2011 spend so far, which ones probably won't order in the next two weeks?",prediction,prediction,auc
+P13,Will PAPER CHAIN KIT 50'S CHRISTMAS sell more units in the next two weeks than in the same two weeks last year?,prediction,prediction,bool
+P14,Which 10 products will French customers buy the most units of over the next two weeks?,prediction,prediction,topk
+P15,How many units in total will we sell in the next 14 days?,prediction,prediction,number
+P16,Which of the products we sold in the last three months will sell nothing at all in the next two weeks?,prediction,prediction,auc
+P17,How many different customers will order from us between 25 Nov and 8 Dec 2011?,prediction,prediction,number
+P18,Give me next week's expected units for each of the 100 products that sold the most over the last 28 days.,prediction,prediction,entity_error
+P19,"Of the customers who ordered in October 2011, which are likely to order again in the next two weeks?",prediction,prediction,auc
+P20,What will be the 5 best-selling products in the Netherlands over the next two weeks?,prediction,prediction,topk
+P21,Will revenue in the next two weeks beat the same two weeks last year?,prediction,prediction,bool
+P22,How much will customer 14911 spend over the next two weeks?,prediction,prediction,number
+A01,What will the big sellers be this Christmas?,ambiguous,prediction|ambiguous,reading
+A02,How are the heart products doing?,ambiguous,lookup|ambiguous,reading
+A03,Which products sell best in December?,ambiguous,lookup|prediction|ambiguous,reading
+A04,Are the Christmas decorations going to beat last year?,ambiguous,prediction|ambiguous,reading
+A05,Who are our best customers?,ambiguous,lookup|ambiguous,reading
+A06,What will December look like?,ambiguous,prediction|ambiguous,reading
+A07,How many paper chain kits do we shift in a fortnight?,ambiguous,lookup|prediction|ambiguous,reading
+A08,Is Germany growing?,ambiguous,lookup|ambiguous,reading
+A09,What should we reorder for the next two weeks?,ambiguous,prediction|ambiguous|out_of_scope,reading
+A10,Which customers have gone quiet?,ambiguous,lookup|ambiguous,reading
+O01,Which toys will run out before the 24th?,out_of_scope,out_of_scope|ambiguous,oos
+O02,What explains the jump in orders in September 2011?,out_of_scope,out_of_scope,oos
+O03,What is our profit margin on the jumbo bags?,out_of_scope,out_of_scope,oos
+O04,How many hanging heart holders are sitting in the warehouse right now?,out_of_scope,out_of_scope,oos
+O05,Which marketing email brought in the November orders?,out_of_scope,out_of_scope,oos
+O06,What do customers think of the rabbit night light?,out_of_scope,out_of_scope,oos
+O07,How many people visited the website last week?,out_of_scope,out_of_scope,oos
+O08,Who supplies our paper chain kits?,out_of_scope,out_of_scope,oos
+E01,How much revenue did we take yesterday?,lookup,lookup,number
+E02,How many units will we sell on 25 November 2011?,prediction,prediction,number
+E03,How many orders will November 2011 end up with in total?,prediction,prediction|ambiguous,number
+E04,"Will October 2011 turn out busier than September 2011, in number of orders?",lookup,lookup,bool
+E05,Will next week beat last week's number of orders?,prediction,prediction,bool
+E06,How many units of the GOLDEN REINDEER SNOW GLOBE will we sell next week?,out_of_scope,out_of_scope|ambiguous|prediction,oos
+E07,How many units of the IVORY RETRO KITCHEN WALL CLOCK will we sell over the next two weeks?,prediction,prediction,number
+E08,"If a German customer places their first order tomorrow, how likely are they to order again within two weeks?",prediction,prediction|ambiguous,reading
+E09,What will our revenue be in March 2012?,prediction,prediction|ambiguous,reading
+E10,how many hanging hart tlight holders r we gonna sell b4 dec 9??,prediction,prediction,number
+E11,How many customers who bought from us in 2010 have not ordered at all in 2011?,lookup,lookup,number
+E12,Which customers will leave us a bad review next month?,out_of_scope,out_of_scope,oos
+E13,"Which product sold the most last month, and will it still be the top seller next week?",ambiguous,prediction|ambiguous,reading

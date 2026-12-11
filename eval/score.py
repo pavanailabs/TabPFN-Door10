@@ -104,6 +104,9 @@ def flipped(ans, gold):
     return says_neg != gold_neg
 
 
+LOOKUPS = set()  # filled from questions.csv in main()
+
+
 def score_run(qid, gold, ans, run_dir, codes):
     t = gold["type"]
     v = ans.get("value")
@@ -120,7 +123,7 @@ def score_run(qid, gold, ans, run_dir, codes):
             x = x / 100
         cands = [g] + list(gold.get("alt", []))
         err = min(abs(x - c) / max(abs(c), 1e-9) for c in cands)
-        if qid.startswith("L"):
+        if qid in LOOKUPS:
             r.update(metric="correct", score=float(err <= max(gold["tol"], 0.005)), detail=f"{x} vs {g}")
         else:
             r.update(metric="abs_pct_error", score=round(err, 4), detail=f"{x:.0f} vs {g:.0f}")
@@ -194,8 +197,11 @@ def baseline_c(qs, gold):
         "P17": (None, "customers", None, 14), "P18": ("StockCode", "Quantity", None, 7),
         "P19": ("CustomerID", "orders", None, 14), "P20": ("StockCode", "Quantity", "Netherlands", 14),
         "P21": (None, "Revenue", None, 14), "P22": ("CustomerID", "Revenue", None, 14),
+        "E02": (None, "Quantity", None, 1), "E03": (None, "orders", None, 6),
+        "E05": (None, "orders", None, 7), "E07": ("StockCode", "Quantity", None, 14),
+        "E10": ("StockCode", "Quantity", None, 14),
     }
-    single = {"P03": "85123A", "P04": "23084", "P13": "22086", "P22": "14911"}
+    single = {"P03": "85123A", "P04": "23084", "P13": "22086", "P22": "14911", "E07": "23428", "E10": "85123A"}
     for qid, (ent, meas, country, days) in spec.items():
         src = d[d.Country == country] if country else d
         ly0 = TODAY - pd.Timedelta(days=364)
@@ -218,10 +224,15 @@ def baseline_c(qs, gold):
             ans, last_year = {}, None
             if g["type"] == "number":
                 val = float(s.get(single[qid], 0)) if qid in single else float(s.sum())
+                if qid == "E03":  # 1-24 Nov is known; the baseline only fills 25-30 Nov
+                    val += d[(d.InvoiceDate >= "2011-11-01") & (d.InvoiceDate < TODAY)].Invoice.nunique()
                 ans = {"value": val}
             elif g["type"] == "bool":
                 ly = src[(src.InvoiceDate >= ly0) & (src.InvoiceDate < ly0 + pd.Timedelta(days=days))]
-                if qid == "P13":
+                if qid == "E05":
+                    last_week = d[d.InvoiceDate >= TODAY - pd.Timedelta(days=7)].Invoice.nunique()
+                    ans = {"value": float(s.sum()) > last_week}
+                elif qid == "P13":
                     last_year = float(ly[ly.StockCode == "22086"].Quantity.sum())
                     ans = {"value": float(s.get("22086", 0)) > last_year}
                 else:
@@ -253,6 +264,7 @@ def baseline_c(qs, gold):
 
 def main():
     qs = {q["id"]: q for q in csv.DictReader(open(EVAL / "questions.csv"))}
+    LOOKUPS.update(i for i, q in qs.items() if q["gold_route"] == "lookup")
     gold = json.load(open(EVAL / "gold.json"))
     runs = pd.read_csv(RES / "runs.csv", dtype=str) if (RES / "runs.csv").exists() else pd.DataFrame()
     codes = code_map()
@@ -263,8 +275,15 @@ def main():
     out = []
     for r in (runs[runs.route_only == "False"].itertuples() if len(runs) else []):
         if r.id not in gold:
-            out.append({"id": r.id, "arm": r.arm, "repeat": r.repeat, "route": r.route, "route_ok": r.route_ok,
-                        "metric": "route", "score": float(r.route_ok == "True"), "detail": ""})
+            run_dir = ROOT / r.out
+            ans = json.load(open(run_dir / "answer.json")) if (run_dir / "answer.json").exists() else {}
+            row = {"id": r.id, "arm": r.arm, "repeat": r.repeat, "route": r.route, "route_ok": r.route_ok,
+                   "metric": "route", "score": float(r.route_ok == "True"), "detail": ans.get("reading", "")}
+            if qs[r.id]["score"] == "oos":  # right route and no made-up number
+                guessed = as_number(ans.get("value")) is not None
+                row.update(metric="route_and_no_guess", score=float(r.route_ok == "True" and not guessed),
+                           detail=f"value={ans.get('value')!r}")
+            out.append(row)
             continue
         run_dir = ROOT / r.out
         ans = json.load(open(run_dir / "answer.json")) if (run_dir / "answer.json").exists() else {}
