@@ -7,7 +7,7 @@ gift retailer from 1 Dec 2009 to 9 Dec 2011.
 
 Writes
     data/retail.parquet               all cleaned sales lines (used for gold answers)
-    data/retail_to_2010-11-30.csv     sales up to the cutoff: the only file the agent sees
+    data/retail_to_2011-11-24.csv     sales up to the cutoff: the only file the agent sees
 """
 
 import io
@@ -21,8 +21,9 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 URL = "https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip"
 ZIP = DATA / "raw" / "online_retail_ii.zip"
-CUTOFF = pd.Timestamp("2010-12-01")  # the agent sees everything before this
-AGENT_CSV = DATA / "retail_to_2010-11-30.csv"
+CUTOFF = pd.Timestamp("2011-11-25")  # the agent sees everything before this
+HORIZON_END = pd.Timestamp("2011-12-09")  # questions ask about 25 Nov to 8 Dec 2011
+AGENT_CSV = DATA / "retail_to_2011-11-24.csv"
 
 # Postage, fees, manual adjustments and vouchers are not products.
 NON_PRODUCT = {"POST", "DOT", "M", "C2", "D", "S", "B", "BANK CHARGES", "AMAZONFEE",
