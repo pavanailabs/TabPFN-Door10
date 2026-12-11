@@ -27,7 +27,11 @@ TODAY = pd.Timestamp("2011-11-25")
 
 
 def norm(x):
-    return re.sub(r"[^a-z0-9]", "", str(x).lower())
+    s = str(x).strip()
+    if re.fullmatch(r"\d{4}-\d{2}", s):            # 2010-11 -> november
+        s = pd.Timestamp(s + "-01").strftime("%B")
+    s = re.sub(r"^([A-Za-z]+) \d{4}$", r"\1", s)   # November 2010 -> november
+    return re.sub(r"[^a-z0-9]", "", s.lower())
 
 
 def code_map():
@@ -97,7 +101,7 @@ def load_preds(run_dir, key):
 
 def flipped(ans, gold):
     """True when the run's probabilities point the other way from the gold label."""
-    meaning = str(ans.get("predictions_meaning") or "").lower()
+    meaning = str(ans.get("predictions_meaning") or "").lower().split("(")[0]
     neg_words = ("not ", "no order", "won't", "nothing", "zero", "churn", "lapse", "inactive", "no sale")
     says_neg = any(w in meaning for w in neg_words)
     gold_neg = gold.get("positive", "").startswith(("does not", "sells nothing"))
@@ -113,10 +117,13 @@ def score_run(qid, gold, ans, run_dir, codes):
     r = {"metric": None, "score": None, "detail": ""}
     if t == "number":
         x = as_number(v)
-        if x is None and run_dir:
+        if x is None and qid in LOOKUPS:
             x = as_number(ans.get("answer"))
-        if x is None:
-            r.update(metric="abs_pct_error", detail="no number")
+        if x is None:                          # no value given counts as a miss
+            if qid in LOOKUPS:
+                r.update(metric="correct", score=0.0, detail="no number")
+            else:
+                r.update(metric="abs_pct_error", score=1.0, detail="no value given")
             return r
         g = gold["value"]
         if g < 1.5 and x > 1.5:                # a share given as a percentage
