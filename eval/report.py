@@ -241,7 +241,7 @@ def figure(per_q):
     cols = [NAMES[a] for a in ARMS[:4]]
     colors = ["#1f5fa8", "#9aa5b1", "#c7cdd4", "#e0a040"]
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.2))
-    for ax, m, title in [(axes[0], "AUC", "Yes/no per customer or product (AUC, higher is better)"),
+    for ax, m, title in [(axes[0], "auc", "Yes/no per customer or product (AUC, higher is better)"),
                          (axes[1], "abs % error", "Single numbers (abs % error, lower is better)")]:
         d = per_q[per_q.Metric == m].set_index("Q")[cols].replace("", np.nan).astype(float)
         if m == "abs % error":
@@ -253,10 +253,16 @@ def figure(per_q):
         ax.set_xticks(x, d.index)
         ax.set_title(title, fontsize=10)
         ax.spines[["top", "right"]].set_visible(False)
-        if m == "AUC":
+        if m == "auc":
             ax.set_ylim(0.4, 1.0)
-    axes[0].legend(fontsize=8, frameon=False, loc="lower left")
-    fig.tight_layout()
+        else:
+            for k, q in enumerate(d.index):
+                if d.loc[q, cols[0]] >= 1.0:
+                    ax.annotate("no value\ngiven", (k - 1.5 * w, 1.0), ha="center", va="bottom", fontsize=7)
+            ax.set_ylim(0, 1.15)
+    h, lab = axes[0].get_legend_handles_labels()
+    fig.legend(h, lab, ncol=4, fontsize=9, frameon=False, loc="upper center")
+    fig.tight_layout(rect=(0, 0, 1, 0.93))
     fig.savefig(FIG / "predictions.png", dpi=150)
 
 
