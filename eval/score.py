@@ -255,6 +255,8 @@ def baseline_c(qs, gold):
                     lyw = src[(src.InvoiceDate >= ly0) & (src.InvoiceDate < ly0 + pd.Timedelta(days=14))]
                     lys = lyw.groupby("StockCode").Quantity.sum().reindex(truth.index).fillna(0)
                     x = x - lys if name == "recent_pace" else x * 0
+                (RES / "baseline_c").mkdir(exist_ok=True)
+                x.rename("prediction").to_csv(RES / "baseline_c" / f"{qid}_{name}.csv")
                 if g["type"] == "topk":
                     k = g["k"]
                     r = {"metric": f"precision_at_{k}",
