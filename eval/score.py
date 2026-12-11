@@ -168,6 +168,9 @@ def score_run(qid, gold, ans, run_dir, codes):
         r.update(metric=f"precision_at_{k}", score=round(len(set(map(str, top)) & top_true) / k, 3),
                  detail=f"{len(top)} ids given")
         return r
+    if p is None and isinstance(v, dict):    # per-entity forecasts given in the answer itself
+        p = pd.Series({str(k): as_number(x) for k, x in v.items()}, dtype=float)
+        r["detail"] = "from the answer; "
     if p is None:
         r.update(metric="auc" if t == "auc" else "wape", detail="no predictions file")
         return r
@@ -181,7 +184,7 @@ def score_run(qid, gold, ans, run_dir, codes):
     else:
         x = x.fillna(0)
         r.update(metric="wape", score=round(float(np.abs(truth - x).sum() / max(truth.sum(), 1e-9)), 4),
-                 detail=f"coverage {cover:.2f}")
+                 detail=r["detail"] + f"coverage {cover:.2f}")
     return r
 
 

@@ -138,11 +138,18 @@ def ask(data, question, arm="A", route_only=False, out=None, model=MODEL, keep=F
     for name in ("answer.json", "answer.md", "spec.json"):
         if (work / name).exists():
             shutil.copy(work / name, out / name)
-    if (work / "frame").exists():
+    src = work / "frame"
+    try:  # the agent may have framed the question again in another folder
+        named = json.loads((work / "answer.json").read_text()).get("predictions_file") or ""
+        if named and (work / named).exists() and (work / named).parent != work:
+            src = (work / named).parent
+    except (OSError, ValueError, AttributeError):
+        pass
+    if src.exists():
         (out / "frame").mkdir(exist_ok=True)
         for name in ("frame.json", "predictions.csv", "answer.json", "preds.json", "bt_preds.json"):
-            if (work / "frame" / name).exists():
-                shutil.copy(work / "frame" / name, out / "frame" / name)
+            if (src / name).exists():
+                shutil.copy(src / name, out / "frame" / name)
 
     result = {}
     init = {}
