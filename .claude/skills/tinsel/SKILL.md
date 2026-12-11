@@ -87,6 +87,11 @@ Frame the question as a table, then hand it to TabPFN.
      `get_predict_result`
    - download the predictions: `curl -s -o frame/preds.json '<url>'` (or
      `frame/bt_preds.json`)
+   - `test_set_num_cols` in the predict metadata counts columns after the
+     server encodes text columns, so it is higher than your file's column
+     count when the table has a text column (such as a country or a product
+     name). That is expected and not a reason to doubt the forecast. Check
+     instead that the number of predictions equals the rows of `x_test.csv`.
 4. Run `python tools/answer.py frame frame/preds.json --backtest
    frame/bt_preds.json --top <n>`. It writes `frame/predictions.csv` and
    `frame/answer.json` with ranges and backtest scores.
