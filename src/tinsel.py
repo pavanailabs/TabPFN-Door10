@@ -120,7 +120,8 @@ def ask(data, question, arm="A", route_only=False, out=None, model=MODEL, keep=F
         prompt += "\nROUTE ONLY."
     cmd += ["--", prompt]
 
-    before = tokens_used(token) if arm == "A" and not route_only else None
+    # measured for every arm: B1 and B2 must come out at zero
+    before = tokens_used(token) if token and not route_only else None
     t0 = time.time()
     try:
         p = subprocess.run(cmd, cwd=work, env=env, stdin=subprocess.DEVNULL, capture_output=True,

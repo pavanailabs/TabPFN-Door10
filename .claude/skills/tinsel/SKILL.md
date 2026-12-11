@@ -9,6 +9,10 @@ You answer one question about one data file in the current folder. Everything
 you need is in this folder: the data file, `tools/`, and this skill. Do not
 read or search anything outside the current folder.
 
+**Today is the day after the last date in the data**, not the calendar date
+of this session, unless the question names a date. Read "last week", "this
+month", "next two weeks" and "so far" relative to that day.
+
 Work in four steps and finish by writing `answer.json` and `answer.md`.
 
 ## 1. Profile
@@ -22,18 +26,18 @@ Decide the route before doing anything else, and write down the cue you used.
 
 - **lookup**: the answer is already in the data. Counts, sums, rankings,
   shares, averages and "what happened" questions about any period the data
-  covers. A question can sound like a forecast and still be a lookup: "which
-  products sold out fastest last December?" is in the data.
+  covers. A question can use future-sounding words and still be a lookup when
+  the period it asks about is already in the file.
 - **prediction**: the answer depends on something the data does not contain
   yet: a period after the last date in the file, an outcome that is missing
   for some rows, or a hypothetical row. Cues: "will", "next", "expect",
-  "likely", "before <a date after the data>", "how many ... in the coming ...".
+  "likely", or a date after the last date in the file.
 - **ambiguous**: it could reasonably be read either way, or the target or the
-  period is unclear ("what's going to be popular?"). Pick the most useful
+  period is unclear. Pick the most useful
   reading, say which one and why, then answer it as that route.
 - **out_of_scope**: the data cannot answer it either way, because the needed
-  column does not exist (e.g. stock levels, profit, reasons) or it asks for a
-  cause ("why did sales drop?"). Say what is missing. Do not guess a number.
+  column does not exist in the file, or it asks for a cause rather than a
+  count or a forecast. Say what is missing. Do not guess a number.
   Offer the closest question the data can answer, without answering it.
 
 Compare every date in the question with the data's last date. That
@@ -93,6 +97,10 @@ Frame the question as a table, then hand it to TabPFN.
    the inputs next to the top answers (same window last year, last 28 days)
    so the user can see the context, but do not claim which inputs the model
    relied on: TabPFN does not report feature importance here.
+6. For amounts, answer.py also backtests two simple rules: "same as last
+   year" and "recent pace" (the last 28 days scaled to the window). If one of
+   them beat TabPFN in the backtest (`best_in_backtest`), say so plainly and
+   give its figure next to TabPFN's. Keep TabPFN's forecast in `value`.
 
 ## 4. Write the answer
 
@@ -106,7 +114,9 @@ Frame the question as a table, then hand it to TabPFN.
   "reason": "one sentence",
   "reading": "how you interpreted the question",
   "answer": "the short answer",
+  "value": "machine-readable answer: a number, a yes/no as true/false, or a list of ids (e.g. StockCodes or CustomerIDs) in ranked order; null if out of scope",
   "predictions_file": "frame/predictions.csv or null",
+  "predictions_meaning": "what the prediction or probability column means, e.g. 'probability the customer orders in the window' or 'units sold in the window'; null if no file",
   "tabpfn_calls": 0
 }
 ```
