@@ -24,7 +24,7 @@ from tinsel import ask, env_file, tokens_used  # noqa: E402
 
 DATA = ROOT / "data" / "retail_to_2011-11-24.csv"
 RUNS = ROOT / "results" / "runs.csv"
-CAP = 3_000_000           # TabPFN tokens for door 10
+CAP = 3_500_000           # TabPFN tokens for door 10 (raised from 3M on 2026-12-11)
 ACCOUNT_BEFORE = 33_653_769  # account usage when door 10 started (2026-12-11); no other door spends meanwhile
 PER_PREDICTION = 60_000   # per question answered as a prediction (forecast + backtest); dev runs: 24k-94k
 FIELDS = ["id", "kind", "arm", "repeat", "route_only", "route", "answered_as", "gold_route", "acceptable",
