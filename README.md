@@ -69,7 +69,97 @@ make setup data
 
 ## Evaluation
 
-TODO after the runs.
+73 questions (`eval/questions.csv`): 20 lookups, 22 predictions, 10 ambiguous,
+8 out of scope, and 13 edge cases (a typo-ridden question, a product that does
+not exist, a product launched last month, a hypothetical customer, a two-part
+question, "yesterday", "next week vs last week"). Tinsel sees data to 24 Nov
+2011; `eval/gold.py` computes every answer from the full data, so predictions
+are scored on what actually happened from 25 Nov 2011. The full tables are in
+[`results/report.md`](results/report.md).
+
+**Routing.** Asked three times each, 217 of 219 runs took the right route. The
+two misses are one question, "So far in 2011, what was the revenue on our
+busiest day?", which Tinsel twice called ambiguous ("busiest" by orders or by
+revenue?). In the full run every question got an acceptable route, 22 of 23
+lookups were right, and none of the 10 out-of-scope questions got a made-up
+number.
+
+**Predictions.** The 29 prediction questions were also given to the same agent
+without TabPFN: **LLM only** (no models, pandas allowed) and **LLM + sklearn**
+(same tools and training tables, its own model instead of TabPFN), and to two
+rules, **same as last year** and **recent pace** (last 28 days scaled to the
+window). Each question counts once:
+
+| Tinsel (TabPFN) against | Better | Tied | Worse |
+|---|---|---|---|
+| LLM only | 16 | 4 | 7 |
+| LLM + sklearn | 17 | 3 | 7 |
+| Recent pace | 14 | 5 | 8 |
+| Same as last year | 22 | 3 | 2 |
+
+| Question type (count) | Tinsel | LLM only | LLM + sklearn | Recent pace | Same as last year |
+|---|---|---|---|---|---|
+| Single numbers: median abs % error (11) | **0.077** | 0.167 | 0.221 | 0.102 | 0.169 |
+| Yes/no per customer or product: median AUC (6) | **0.796** | 0.779 | 0.779 | 0.740 | 0.613 |
+
+![Predictions by question](results/figures/predictions.png)
+
+Where TabPFN clearly helps is per-entity questions with many rows: "which
+customers will order in the next two weeks" (4,325 customers), "which products
+will sell more than last year", "which will sell nothing", "which of last
+month's customers will come back". On those four, Tinsel's AUC is above all
+three other methods, with every paired-bootstrap 95% interval above zero
+(+0.007 to +0.10). On small groups (50 and 92 customers) the intervals are
+wide. It also did best on a product launched a month earlier (7% error; LLM
+only 17%, recent pace 72%).
+
+What did not work:
+
+- **Whole-shop totals.** Revenue, orders and units for the whole shop next
+  week or fortnight come from about 90 weekly rows, and TabPFN does not
+  extrapolate a December peak well. Recent pace was better on all four such
+  questions (e.g. revenue: 0.6% error against Tinsel's 7.7%), and the LLM on
+  its own was within about 1% on two of them. Tinsel's answer does say when a
+  simple rule beat TabPFN in its own backtest.
+- **"Will product X beat last year?"** Wrong in both runs (TabPFN gave 36%).
+- One forecast was withheld in run 1: the agent saw the server report 22
+  columns for a 16-column table and would not trust the result. The server
+  counts text columns after encoding them (checked on every run: Country adds
+  6, Description 30). The skill now says so; run 2 gave the forecast.
+
+**Run to run.** Tinsel answered the 29 prediction questions a second time.
+17 of 29 scores are identical; every AUC is (same spec, and TabPFN runs with a
+fixed seed), so differences come from the agent framing a question
+differently. Run 2 against LLM only, LLM + sklearn, recent pace, same as last
+year: 13/4/10, 18/3/6, 13/5/9, 23/3/1. The baselines were run once, so their
+own run-to-run spread is not measured.
+
+**Cost per prediction question** (median): Tinsel 178 s, about 44k TabPFN
+tokens (a forecast plus a backtest), $0.70 of Claude usage as reported by
+Claude Code; LLM only 49 s, $0.26; LLM + sklearn 80 s, $0.34. Lookups make no
+TabPFN calls. All runs, development included, used 3.05M TabPFN tokens.
+
+Changed after seeing results, all recorded in the git history:
+seven lookups were reworded from "in 2011" to "so far in 2011" because the
+data ends in November and Tinsel rightly called them ambiguous (the original
+runs are in `results/runs-superseded.csv`); four scorer fixes that change how
+an answer is read, not what it says (a forecast with no value counts as a
+miss; a probability's direction is read from the text before any note in
+brackets; "2010-11" matches "November"; per-product forecasts given inside the
+answer are scored when the agent wrote them to another folder); and the skill
+note on the server's column count, between runs 1 and 2. One dataset, one
+fortnight: these are counts, not a general claim.
+
+Reproduce the tables without any API key from the saved runs:
+
+```
+make setup data gold score report
+```
+
+`make route eval eval2 baselines` reruns the agent (needs Claude Code and
+`TABPFN_TOKEN`; about 3M TabPFN tokens for everything). Saved runs are in
+`results/runs/`, transcripts gzipped, with signed upload URLs and home paths
+removed by `eval/scrub.py`.
 
 ## Hardware
 

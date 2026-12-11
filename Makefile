@@ -1,6 +1,6 @@
 PY ?= .venv/bin/python
 
-.PHONY: setup data gold route eval baselines score
+.PHONY: setup data gold route eval eval2 baselines score report
 
 setup:
 	uv venv -p 3.12 .venv
@@ -18,9 +18,15 @@ route:
 eval:
 	"$(PY)" eval/run.py --arm A
 
+eval2:
+	"$(PY)" eval/run.py --arm A --kind prediction --first-repeat 2
+
 baselines:
 	"$(PY)" eval/run.py --arm B1 --kind prediction
 	"$(PY)" eval/run.py --arm B2 --kind prediction
 
 score:
 	"$(PY)" eval/score.py
+
+report:
+	"$(PY)" eval/report.py
