@@ -6,10 +6,12 @@ Same rules as eval/score.py, whose score_run it uses, with three changes for
 this table: a station may be named by its id (mapped to its most common name),
 a station list may be given by name or id, and "no rides" counts as a negative
 meaning when the run's probabilities point the other way from the question.
-Fixed after the first scoring (2026-12-14): when the answer names a predictions
-file other than frame/predictions.csv, its stated meaning describes that other
-file, so the direction of frame/predictions.csv comes from frame.json instead
-(D16, arm A, had scored 0.065 instead of 0.935).
+Fixed after scoring (2026-12-14), twice for the same question: when
+tools/answer.py wrote frame/predictions.csv, its probability is that of the
+framed target, so the direction comes from that and not from the agent's
+wording. D16 arm A run 1 described another file it had written (scored 0.065,
+now 0.935); run 2 described frame/predictions.csv rightly but also mentioned
+"none" after a semicolon (scored 0.066, now 0.934). No other score changes.
 Baseline C ("same as last year": the same weekdays 52 weeks earlier, and
 "recent pace": the last 28 days scaled to the window) is computed from the
 agent's file. Writes results/divvy_scores.csv.
@@ -57,10 +59,9 @@ def load_preds(run_dir, key):
 
 def flipped(ans, gold):
     gold_neg = gold.get("positive", "").startswith("does not")
-    named = Path(str(ans.get("predictions_file") or "")).name
-    if named and named != "predictions.csv" and RUN_DIR and (RUN_DIR / "frame" / "frame.json").exists():
-        # the stated meaning is about another file; frame/predictions.csv is tools/answer.py's
-        # probability of the framed target, which is always the positive event
+    if RUN_DIR and (RUN_DIR / "frame" / "answer.json").exists():
+        # frame/predictions.csv was written by tools/answer.py: its probability is that of the
+        # framed target (any / above / above_last_year), always the positive event
         return gold_neg
     meaning = str(ans.get("predictions_meaning") or "").lower().split("(")[0]
     return any(w in meaning for w in NEG) != gold_neg
