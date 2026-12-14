@@ -1,8 +1,8 @@
 """Clean saved runs before they are published: signed upload and download URLs
 (whole or split into parts), home-folder paths, and Claude account messages.
 
-Compresses transcripts, rewrites files under results/runs in place, then fails
-if anything is left.
+Compresses transcripts, rewrites files under results/runs and the logs and
+run tables in results/ in place, then fails if anything is left.
 """
 import gzip
 import os
@@ -42,6 +42,7 @@ def main():
         f.with_suffix(".jsonl.gz").write_bytes(gzip.compress(f.read_bytes(), compresslevel=9, mtime=0))
         f.unlink()
     files = [f for f in RUNS.rglob("*") if f.is_file() and f.suffix in TEXT]
+    files += [f for f in RUNS.parent.glob("*") if f.suffix in (".log", ".csv")]
     changed = 0
     for f in files:
         s = read(f)
