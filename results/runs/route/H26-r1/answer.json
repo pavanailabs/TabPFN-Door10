@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "\"How long does delivery ... take\" -- needs ship/delivery dates; the file only has InvoiceDate",
+  "reason": "The data records when invoices were raised (InvoiceDate) but has no shipping, dispatch or delivery date column, so delivery time to Australia cannot be measured or predicted.",
+  "reading": "Typical elapsed time between an order and its arrival for customers with Country = Australia. Missing: any shipment or delivery timestamp. Closest answerable question (not answered here): how often Australian customers order, e.g. the typical number of days between consecutive Australian invoices."
+}

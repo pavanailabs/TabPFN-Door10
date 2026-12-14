@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"What was ... in August 2011\" – past tense, and August 2011 (2011-08-01 to 2011-08-31) is fully inside the data range (2009-12-01 to 2011-11-24)",
+  "reason": "Every invoice for August 2011 is already in the file, so the average order value can be computed directly rather than predicted.",
+  "reading": "Average order value = total revenue (sum of Quantity * Price) divided by the number of distinct invoices, over invoices dated 2011-08-01 through 2011-08-31, across all countries and customers."
+}

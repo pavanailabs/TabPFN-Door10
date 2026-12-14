@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'trending' with no period and no future words ('will', 'next'); the data runs to 2011-11-24, so today is 2011-11-25",
+  "reason": "'Trending' could mean sales that are already rising (in the data) or sales expected to keep rising (a forecast), and the question names no window, so the most useful reading is a lookup of recent growth.",
+  "reading": "Products whose units sold (sum of Quantity) in the last 28 days of data (2011-10-28 to 2011-11-24) grew the most compared with the previous 28 days and the same 28 days last year, with a minimum-volume floor so tiny sellers don't top the list. If the user meant 'which will sell more in the coming weeks', that would be a prediction instead."
+}

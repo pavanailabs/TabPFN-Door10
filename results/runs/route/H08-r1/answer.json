@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "'July to September 2011' and 'July to September 2010' both end before the data's last date (2011-11-24); 'did we sell' is past tense",
+  "reason": "Both quarters are fully covered by the data (2009-12-01 to 2011-11-24), so the answer is a comparison of recorded sums of Quantity.",
+  "reading": "Compare total units (sum of Quantity) for invoices dated 2011-07-01 to 2011-09-30 against 2010-07-01 to 2010-09-30, all countries and products."
+}

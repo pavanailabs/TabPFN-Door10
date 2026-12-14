@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"this week\" with data ending Thu 2011-11-24, so today is Fri 2011-11-25; the week Mon 2011-11-21 to Sun 2011-11-27 is only partly in the data (Mon-Thu present, Fri-Sun not yet)",
+  "reason": "'This week' spans both days in the file and days after it, but the present-tense 'what are sales like' asks how things stand now, which the data already shows for Mon-Thu.",
+  "reading": "Week-to-date sales for Mon 2011-11-21 to Thu 2011-11-24 (revenue = sum of Quantity * Price, plus units and orders), compared with the same weekdays of earlier weeks for context. The other reading, a forecast of the full week including Fri-Sun, would be a prediction."
+}

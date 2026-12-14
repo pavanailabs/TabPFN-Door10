@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "\"our competitors charge\": the file has only our own invoice prices. \"next month\" (Dec 2011) is after the last date, 2011-11-24.",
+  "reason": "The data holds only this shop's own sales and prices and no competitor prices, so neither a lookup nor a forecast can say what competitors will charge.",
+  "reading": "What competitors will charge for JUMBO BAG products in the month starting 2011-11-25. Missing: a column with competitor or market prices. Closest question the data can answer (not answered here): what our own average price for jumbo bags will be next month, or how many we will sell."
+}

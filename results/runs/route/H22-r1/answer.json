@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"matter most\" (no metric, no period, no future date; data runs 2009-12-01 to 2011-11-24)",
+  "reason": "\"Matter most\" does not name a measure or period, but nothing points past the last date in the data, so the most useful reading is a ranking of countries by revenue already in the file.",
+  "reading": "Rank countries by total revenue (sum of Quantity * Price) over the full data range 2009-12-01 to 2011-11-24, with revenue share and order and customer counts alongside. Alternatives would be the last 12 months, or a forecast of next-period revenue by country.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

@@ -1,6 +1,6 @@
 PY ?= .venv/bin/python
 
-.PHONY: setup data gold route eval eval2 baselines jev score report
+.PHONY: setup data gold route eval eval2 baselines jev holdout score report
 
 setup:
 	uv venv -p 3.12 .venv
@@ -27,6 +27,11 @@ baselines:
 
 jev:
 	"$(PY)" eval/jev_route.py --repeats 3
+
+holdout:
+	"$(PY)" eval/jev_route.py --questions eval/questions_holdout.csv --out results/holdout_jev.csv --repeats 3
+	"$(PY)" eval/run.py --route-only --questions eval/questions_holdout.csv --runs results/holdout_runs.csv
+	"$(PY)" eval/holdout.py
 
 score:
 	"$(PY)" eval/score.py

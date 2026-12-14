@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"how are we doing\" names no measure or period; \"compared with last year\" points to past data (data runs 2009-12-01 to 2011-11-24, today = 2011-11-25)",
+  "reason": "The question leaves the measure (revenue, units, orders) and the period (year to date, this month, recent weeks) open, but every reasonable reading compares periods already in the file, so it is a lookup rather than a forecast.",
+  "reading": "Year-to-date revenue (sum of Quantity * Price), plus orders (distinct Invoice) and units, for 2011-01-01 to 2011-11-24 compared with the same dates in 2010 (2010-01-01 to 2010-11-24), with the change in %. Month-to-date (Nov 1-24) vs Nov 1-24 2010 could be added as a secondary view.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

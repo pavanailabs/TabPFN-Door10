@@ -271,8 +271,11 @@ def jev_section(ro):
             f"Jev never chose ambiguous. Its wrong routes:", "", *lines, "",
             f"When Jev was right its probability averaged {m[m.ok_jev].p.mean():.2f}; when wrong, "
             f"{m[~m.ok_jev].p.mean():.2f}. Jev first, with low-confidence questions handed to Tinsel "
-            "(thresholds picked after seeing these results, so this needs fresh questions to confirm):", "",
-            md(pd.DataFrame(th)), ""]
+            "(thresholds picked after seeing these results):", "",
+            md(pd.DataFrame(th)), "",
+            "The 0.7 rule did not hold on 30 fresh questions committed before either router ran: "
+            "29 of 30 right against Tinsel's 30 of 30, with 5 of Jev's 8 wrong routes over three runs at 0.7 or above. "
+            "See `results/holdout.md`.", ""]
 
 
 def figure(per_q):

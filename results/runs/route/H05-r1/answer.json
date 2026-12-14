@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"in 2010\" and \"spent\" (past tense): 2010 lies wholly within the data range 2009-12-01 to 2011-11-24",
+  "reason": "All of calendar year 2010 is already in the file, so the answer is a ranking of recorded spend, not a forecast.",
+  "reading": "Among rows with Country == 'Netherlands' and InvoiceDate in calendar 2010 (2010-01-01 to 2010-12-31), sum Quantity * Price per CustomerID (excluding rows with missing CustomerID) and return the CustomerID with the highest total."
+}

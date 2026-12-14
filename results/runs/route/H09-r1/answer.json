@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"should we expect\"; window 2011-11-25 to 2011-12-08 starts the day after the data's last date (2011-11-24)",
+  "reason": "The requested 14-day window lies entirely after the last date in the file, so the revenue is not in the data yet and must be forecast.",
+  "reading": "Total revenue (sum of Quantity * Price) from rows with Country == 'France' over the 14 days 2011-11-25 through 2011-12-08 inclusive; one number for the whole French segment (entity null, filter Country=France, predict_from 2011-11-25, horizon_days 14, target amount).",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "\"member of staff handled\" — the file has no staff/employee/handler column (columns: Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country)",
+  "reason": "The data records invoices, products, customers and countries but never who processed an order, so orders cannot be attributed to staff either as a lookup or a prediction.",
+  "reading": "Count distinct orders (Invoice) per staff member for calendar 2011 (data covers 2011-01-01 to 2011-11-24) and name the top one; not answerable because no staff identifier exists. Closest answerable question: which customer (CustomerID) or country placed the most orders in 2011."
+}

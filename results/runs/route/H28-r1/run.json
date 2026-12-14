@@ -1,0 +1,18 @@
+{
+ "question": "What will our competitors charge for jumbo bags next month?",
+ "arm": "A",
+ "route_only": true,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 21.9,
+ "turns": 6,
+ "claude_cost_usd": 0.13873080000000002,
+ "tabpfn_tokens": null,
+ "route": "out_of_scope",
+ "answered_as": null,
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/route/H28-r1"
+}

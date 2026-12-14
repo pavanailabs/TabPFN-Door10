@@ -1,0 +1,7 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"from 1 to 7 November 2011\" and \"did we sell\": the whole window is before the data's last date (2011-11-24)",
+  "reason": "The period asked about (1-7 Nov 2011) is fully covered by the data, which runs from 2009-12-01 to 2011-11-24, so the answer is a sum already in the file.",
+  "reading": "Sum of Quantity for Description 'REGENCY CAKESTAND 3 TIER' on invoices dated 2011-11-01 through 2011-11-07 inclusive, all countries."
+}

@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"Based on 2011 so far\" / \"do most orders come in\" (present tense, past period): 2011-01-01 to 2011-11-24 is fully inside the data (last date 2011-11-24), and InvoiceDate has time of day",
+  "reason": "The question asks how past 2011 orders are spread across the hours of the day, and the file already holds every one of those orders with a timestamp, so nothing has to be forecast.",
+  "reading": "Count distinct Invoice numbers with InvoiceDate from 2011-01-01 to 2011-11-24, group them by the hour of InvoiceDate, and report the hour with the most orders."
+}

@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"in September 2011\" is a past month that the data covers (it runs from 2009-12-01 to 2011-11-24), and \"how many different countries\" is a distinct count",
+  "reason": "September 2011 is fully inside the data and the Country column exists, so the answer is a distinct count of Country for invoices dated in that month.",
+  "reading": "Count the distinct Country values on rows with InvoiceDate from 2011-09-01 to 2011-09-30. Country is taken as the destination country."
+}

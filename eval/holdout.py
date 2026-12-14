@@ -27,6 +27,7 @@ def main():
     j["p"] = j.apply(lambda r: r["p_" + r.route], axis=1)
     m = j[j.repeat == "1"].merge(t[t.repeat == "1"][["id", "route", "ok", "seconds", "claude_cost_usd"]],
                                 on="id", suffixes=("_jev", "_tinsel"))
+    assert len(m) == len(q), f"only {len(m)} of {len(q)} questions have both routes"
     hand = m.p < THRESHOLD
     m["rule_route"] = m.route_jev.where(~hand, m.route_tinsel)
     m["rule_ok"] = m.ok_jev.where(~hand, m.ok_tinsel)
@@ -44,6 +45,12 @@ def main():
            f"Tinsel needed for {int(hand.sum())} |", "",
            f"Jev over three repeats: {int(j.ok.sum())} of {len(j)} right; same route in all three for "
            f"{int((j.groupby('id').route.nunique() == 1).sum())} of {j.id.nunique()} questions.", ""]
+    jw = j[~j.ok]
+    out += [f"Jev's wrong routes ({len(jw)} of {len(j)} over three repeats; probability of the route it chose):", ""]
+    out += [f"- {r.id} r{r.repeat}: {r.route} ({r.p:.2f}){'  <- at or above the threshold' if r.p >= THRESHOLD else ''}"
+            for r in jw.itertuples()]
+    out += ["", f"Wrong routes Jev gave with probability at or above {THRESHOLD}: {int((jw.p >= THRESHOLD).sum())} "
+            f"of {len(jw)}. The rule cannot catch these.", ""]
     rows = m.assign(question=m.id.map(q.question), acceptable=m.id.map(q.acceptable_routes))
     rows = rows[~(rows.ok_jev & rows.ok_tinsel)]
     if len(rows):

@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "none",
+  "cue": "'How likely', 'today' (= 2011-11-25, day after last date 2011-11-24), 'within 14 days' (2011-11-25 to 2011-12-08, after the data ends), and a hypothetical new Belgian customer not in the data",
+  "reason": "The question asks for the probability of a future event (a second order in a 14-day window after the data ends) for a hypothetical customer whose row does not exist yet.",
+  "reading": "Probability that a new customer from Belgium whose first order is on 2011-11-25 places a second order (a distinct Invoice) within the next 14 days, 2011-11-25 to 2011-12-08; framed as yes/no classification over customers' first orders, filtered or featured by Country = Belgium.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

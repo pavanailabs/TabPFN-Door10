@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"October 2011\" falls inside the data (2009-12-01 to 2011-11-24); \"sold for the first time ever\" can be computed from each StockCode's earliest InvoiceDate",
+  "reason": "October 2011 is fully covered by the file, so the count of stock codes whose first sale date is in October 2011 is already in the data.",
+  "reading": "Count distinct StockCodes whose earliest InvoiceDate in the whole file (back to 2009-12-01) falls between 2011-10-01 and 2011-10-31. 'Ever' means since the data starts, as no earlier history exists."
+}

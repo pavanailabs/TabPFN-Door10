@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"Will ... order again before the end of November 2011\" - the data ends 2011-11-24, so the window 2011-11-25 to 2011-11-30 is after the last date in the file",
+  "reason": "The question asks whether a future event happens in a 6-day window (2011-11-25 to 2011-11-30) that the data does not cover yet.",
+  "reading": "Yes/no classification: will CustomerID 12748 place at least one order (any Invoice) between 2011-11-25 and 2011-11-30 inclusive (horizon 6 days, predict_from 2011-11-25, target 'any', measure orders)."
+}

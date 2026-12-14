@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "\"paid their invoices late\": the file has no payment date, due date or payment status column (columns: Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country). October 2011 is inside the data range (ends 2011-11-24), so this is not a prediction.",
+  "reason": "The data records invoice dates and line items but nothing about when or whether invoices were paid, so lateness cannot be measured or forecast.",
+  "reading": "List the CustomerIDs whose October 2011 invoices were paid after their due date. Missing: payment date and due date or payment terms. The closest question the data can answer is which customers placed invoices in October 2011, and how many and how much (not answered here)."
+}

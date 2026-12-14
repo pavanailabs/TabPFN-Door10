@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'most likely to order in the next two weeks'; the data ends 2011-11-24, so the window 2011-11-25 to 2011-12-08 is after the last date in the file",
+  "reason": "The question asks about orders in a 14-day window that starts after the last date in the data, so the answer is not in the file yet and has to be forecast.",
+  "reading": "For each customer with Country = Spain, estimate the probability that they place at least one order (distinct Invoice) between 2011-11-25 and 2011-12-08 (14 days), then rank customers from most to least likely. In frame.py terms: entity CustomerID, measure orders, target 'any', horizon_days 14, predict_from 2011-11-25, filter Country = Spain.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

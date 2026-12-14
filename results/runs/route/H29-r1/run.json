@@ -1,0 +1,18 @@
+{
+ "question": "How many units of each product are on order from our suppliers?",
+ "arm": "A",
+ "route_only": true,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 15.7,
+ "turns": 5,
+ "claude_cost_usd": 0.12107539999999999,
+ "tabpfn_tokens": null,
+ "route": "out_of_scope",
+ "answered_as": "none",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/route/H29-r1"
+}

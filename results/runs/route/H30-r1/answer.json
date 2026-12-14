@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "'return' + 'will ... next week' (2011-11-25 to 2011-12-01, after the last date 2011-11-24); but the file has no returns: Quantity min is 1 and Invoice is all numeric (no 'C' cancellation invoices)",
+  "reason": "Although 'next week' points to a forecast, the file holds only sales (all quantities positive, no cancellation invoices), so there is no return history to count or forecast from.",
+  "reading": "Which products (StockCodes) customers will return in the week 2011-11-25 to 2011-12-01. Not answerable: there is no returns column or returned rows. The closest question the data can answer is which products customers will buy (units sold) next week.",
+  "answer": "Out of scope: the data contains no returns (no negative quantities or cancellation invoices), so it cannot say which products will be returned.",
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

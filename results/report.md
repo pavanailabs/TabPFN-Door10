@@ -142,7 +142,7 @@ Jev never chose ambiguous. Its wrong routes:
 - A10 (3 of 3): "Which customers have gone quiet?" went to prediction (mean probability 0.39)
 - O01 (3 of 3): "Which toys will run out before the 24th?" went to prediction (mean probability 0.61)
 
-When Jev was right its probability averaged 0.92; when wrong, 0.45. Jev first, with low-confidence questions handed to Tinsel (thresholds picked after seeing these results, so this needs fresh questions to confirm):
+When Jev was right its probability averaged 0.92; when wrong, 0.45. Jev first, with low-confidence questions handed to Tinsel (thresholds picked after seeing these results):
 
 |   Jev keeps the route when its probability is at least |   Kept by Jev |   Handed to Tinsel | Right route   |
 |-------------------------------------------------------:|--------------:|-------------------:|:--------------|
@@ -151,3 +151,5 @@ When Jev was right its probability averaged 0.92; when wrong, 0.45. Jev first, w
 |                                                    0.7 |           193 |                 26 | 219 of 219    |
 |                                                    0.8 |           186 |                 33 | 219 of 219    |
 |                                                    0.9 |           169 |                 50 | 219 of 219    |
+
+The 0.7 rule did not hold on 30 fresh questions committed before either router ran: 29 of 30 right against Tinsel's 30 of 30, with 5 of Jev's 8 wrong routes over three runs at 0.7 or above. See `results/holdout.md`.

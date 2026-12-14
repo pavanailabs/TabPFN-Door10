@@ -92,11 +92,23 @@ with the four routes described in the skill's words. Jev was right in 210 of
 217 of 219 at about 16 s per question. Jev never answered "ambiguous", and it
 sent three questions to prediction every time: "Is Germany growing?", "Which
 customers have gone quiet?" and "Which toys will run out before the 24th?",
-which has no stock data behind it. Its probabilities tell you when to trust it:
-0.92 on average when right, 0.45 when wrong. Letting Jev route when it is at
-least 70% sure and handing the rest to Tinsel got all 219 runs right, with
-Tinsel needed for 26 of them; that threshold was picked after seeing these
-results, so it needs fresh questions to confirm.
+which has no stock data behind it. Its probabilities looked like a way to tell
+when to trust it: 0.92 on average when right, 0.45 when wrong. On these questions, letting Jev
+route when it is at least 70% sure and handing the rest to Tinsel got all 219
+runs right. Since that threshold was picked after seeing the results, I wrote
+30 fresh questions (`eval/questions_holdout.csv`), committed them with the
+rule before running either router, and ran Jev three times and Tinsel once
+(`eval/holdout.py`, `results/holdout.md`). Tinsel routed all 30 right; Jev
+27 of 30 in its first run and 82 of 90 over three. The rule did not hold: it
+got 29 of 30 (85 of 90 over Jev's three runs), because 5 of Jev's 8 wrong
+routes came with a probability of 0.7 or more. Those confident errors were
+all one kind, the kind the door's stock question is: a future-tense question
+about something the file does not record, sent to prediction ("Which products
+will customers return next week?", 0.81 to 0.85; "What will our competitors
+charge for jumbo bags next month?", 0.68 to 0.74). Jev follows the dates in
+the question; deciding whether the file holds the
+thing being asked about needs the column check Tinsel does. Tinsel keeps
+routing every question itself.
 
 **Predictions.** The 29 prediction questions were also given to the same agent
 without TabPFN: **LLM only** (no models, pandas allowed) and **LLM + sklearn**
@@ -179,7 +191,8 @@ Reproduce the tables without any API key from the saved runs:
 make setup data gold score report
 ```
 
-`make jev` reruns the Jev comparison (needs `TYPESAFE_API_KEY` in `.env`).
+`make jev` reruns the Jev comparison and `make holdout` the fresh questions (both need
+`TYPESAFE_API_KEY` in `.env`).
 `make route eval eval2 baselines` reruns the agent (needs Claude Code and
 `TABPFN_TOKEN`; about 3M TabPFN tokens for everything). Saved runs are in
 `results/runs/`, transcripts gzipped, with signed upload URLs and home paths

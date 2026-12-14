@@ -1,0 +1,6 @@
+{
+  "route": "ambiguous",
+  "cue": "\"will\" + \"Christmas rush\" (a period after the data's last date, 2011-11-24, with no defined window or measure)",
+  "reason": "The Christmas period is entirely after the last date in the file, so it is a forecast, but the question names neither the window ('rush') nor the measure ('how big'), so it can be read several ways.",
+  "reading": "Treated as a prediction: total revenue (sum of Quantity * Price) for the whole business from 2011-11-25 (the day after the last date) through 2011-12-24, a 30-day window (entity null, target amount, regression), with the same window in 2010 as the comparison point. Revenue was chosen as the most common meaning of 'how big'; units or order counts are alternative readings."
+}

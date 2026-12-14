@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"last month\" (past tense \"did spend\"); the data runs to 2011-11-24, so today is 2011-11-25 and last month is October 2011 (2011-10-01 to 2011-10-31), which the file fully covers",
+  "reason": "The question asks about a past period that is fully covered by the data, and Japan is a value in the Country column, so the answer is a sum already in the file.",
+  "reading": "Total revenue (sum of Quantity * Price) on rows where Country == 'Japan' and InvoiceDate falls in October 2011 (the last full calendar month before 2011-11-25)."
+}

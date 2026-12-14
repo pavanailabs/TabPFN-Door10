@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "'Will' + the week starting 28 November 2011 (28 Nov - 4 Dec 2011) falls after the data's last date, 2011-11-24",
+  "reason": "The 2011 week is not in the file yet (data ends 2011-11-24), so its order count must be forecast; only the 2010 comparison week (29 Nov - 5 Dec 2010, the same ISO week) is already in the data.",
+  "reading": "Yes/no: will the number of distinct invoices (orders) in 28 Nov - 4 Dec 2011 exceed the number of distinct invoices in the same week of 2010 (Monday 29 Nov - Sunday 5 Dec 2010), whole business, all countries."
+}

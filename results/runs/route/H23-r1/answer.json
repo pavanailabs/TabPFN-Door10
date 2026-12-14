@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"usually sell in a month\": a habitual, historical average over months the data already covers (2009-12-01 to 2011-11-24); no future date or 'will/next' cue",
+  "reason": "A typical monthly volume is an average (or median) of past monthly sales, which can be computed directly from the transactions in the file.",
+  "reading": "Cake stands = all products whose Description contains 'CAKESTAND' or 'CAKE STAND' (e.g. REGENCY CAKESTAND 3 TIER and variants); measure = units (sum of Quantity) per calendar month, averaged (with median as a check) over the full months Dec 2009 to Oct 2011, excluding the partial month Nov 2011."
+}

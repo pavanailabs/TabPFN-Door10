@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"these days\" (present tense, about recent behaviour); no future words and no date after the data's last date of 2011-11-24",
+  "reason": "The question asks whether order frequency has already dropped, and the invoices up to 2011-11-24 contain that, so it can be measured, not forecast.",
+  "reading": "Compare how often identified customers (non-missing CustomerID) place orders (distinct Invoices per active customer) recently versus earlier: the last 90 days to 2011-11-24 against the same 90 days a year before (seasonal like-for-like), with a monthly orders-per-customer trend as support. The partial month of November 2011 is compared on matching days."
+}

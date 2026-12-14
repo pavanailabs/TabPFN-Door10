@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will bring in\"; window 2011-12-01 to 2011-12-07 is after the data's last date 2011-11-24",
+  "reason": "The data ends on 24 November 2011, so revenue for 1-7 December 2011 is not in the file yet and has to be forecast.",
+  "reading": "Rank products (StockCode) by forecast revenue (sum of Quantity * Price) over the 7 days 1-7 December 2011 and return the top five. Note there is a gap: the window starts 7 days after the day following the last date (25 November 2011)."
+}

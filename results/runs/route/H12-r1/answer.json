@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will we sell\" + \"over the next ten days\" -> 2011-11-25 to 2011-12-04, entirely after the data's last date 2011-11-24",
+  "reason": "The ten-day window starts the day after the last date in the file, so the units sold in it are not in the data and must be forecast.",
+  "reading": "Total units (sum of Quantity) of the product JUMBO BAG RED RETROSPOT, all countries, sold from 2011-11-25 through 2011-12-04 (10 days)."
+}

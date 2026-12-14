@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"cost us the most to ship\": the file has no shipping cost, weight, size or carrier column",
+  "reason": "The data records only sales lines (Invoice, StockCode, Description, Quantity, InvoiceDate, Price, CustomerID, Country). It has no shipping cost, weight or dimensions per product, so neither a lookup nor a prediction can say what any product costs to ship.",
+  "reading": "Rank products by the shipping cost the business pays for them. The only shipping-related rows are 'Next Day Carriage' (StockCode 23444). That is a carriage charge billed to the customer per invoice, not a cost the business pays per product, so it cannot be used. Closest questions the data can answer: which products sell the most units or ship to the most countries/orders, or which products are most often on invoices that include a Next Day Carriage charge.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

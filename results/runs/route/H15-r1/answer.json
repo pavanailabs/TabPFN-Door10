@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"should we expect\" and the window 1-7 December 2011, which falls after the data's last date (2011-11-24)",
+  "reason": "The whole window asked about lies after the last date in the file, so the number of ordering customers is not in the data yet and must be forecast.",
+  "reading": "Forecast the count of distinct CustomerIDs (non-missing) placing at least one order from 2011-12-01 to 2011-12-07 inclusive (7 days), a single business-level number. Note the window starts 7 days after the data ends (25-30 Nov is also unobserved), so predict_from would be 2011-12-01 with a 6-day gap after the data, or frame from 2011-11-25 and take the 1-7 Dec slice."
+}

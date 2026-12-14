@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"on order from our suppliers\"",
+  "reason": "The file holds only customer sales invoices (Invoice, StockCode, Quantity, InvoiceDate, Price, CustomerID, Country); it has no purchase orders, suppliers, or inbound/on-order stock, so units on order from suppliers cannot be looked up or predicted.",
+  "reading": "Units of each product currently on open purchase orders with suppliers (inbound inventory), as of 2011-11-25. Missing data: a supplier/purchase-order table with on-order quantities per StockCode. Closest answerable question: how many units of each product customers ordered (sum of Quantity by StockCode) over a given period, e.g. the last 28 days up to 2011-11-24.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}
