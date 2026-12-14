@@ -17,6 +17,9 @@ $ ./tinsel ask data/retail_to_2011-11-24.csv "Which 10 products will sell the mo
    backtest scores, and the spec used
 ```
 
+The same skill, unchanged, also answers questions about 10.9M Chicago
+bike-share trips (see [A second table](#a-second-table-chicago-bike-share)).
+
 ## How it decides
 
 Tinsel is a Claude Code skill (`.claude/skills/tinsel/SKILL.md`) plus three
@@ -167,7 +170,8 @@ own run-to-run spread is not measured.
 **Cost per prediction question** (median): Tinsel 178 s, about 44k TabPFN
 tokens (a forecast plus a backtest), $0.70 of Claude usage as reported by
 Claude Code; LLM only 49 s, $0.26; LLM + sklearn 80 s, $0.34. Lookups make no
-TabPFN calls. All runs, development included, used 3.05M TabPFN tokens.
+TabPFN calls. All runs on this table, development included, used 3.05M TabPFN tokens
+(3.89M with the second table).
 
 All tuning of the tools and the skill used a development cut at 10 Nov 2011,
 scored on 11-24 Nov. One exception: the first end-to-end check of a product
@@ -198,6 +202,96 @@ make setup data gold score report
 `results/runs/`, transcripts gzipped, with signed upload URLs and home paths
 removed by `eval/scrub.py`.
 
+## A second table: Chicago bike share
+
+To check that nothing in Tinsel was fitted to one shop's sales, I ran it,
+unchanged, on a different event log: bike-share trips in Chicago from Divvy,
+January 2023 to November 2024 (11.4M trips). `src/data_divvy.py` downloads
+the operator's monthly files and writes the agent's file
+`data/divvy_to_2024-10-20.csv` (10.9M trips, 1.1 GB); "today" is Monday 21
+Oct 2024. The 27 questions (`eval/questions_divvy.csv`: 7 lookups, 13
+predictions, 3 ambiguous, 4 out of scope), their gold answers and the scoring
+were committed before any agent run. A pilot on an earlier cut (data to 22
+Sep) needed no change to the skill or the tools. Full tables:
+[`results/report_divvy.md`](results/report_divvy.md).
+
+**Routing and answers.** All 81 routing runs were right, and every question
+got the same route in all three repeats. In the full run all 7 lookups were
+exact (rides from a station in a month, the members' share, the median ride
+length, last week's busiest station), and none of the 4 out-of-scope
+questions (bikes docked right now, rain on 15 October, fare revenue, which
+riders will cancel their membership) got a made-up number. Jev got 72 of 81:
+it called the median ride length out of scope every time (0.85 to 0.90; the
+file has start and end times) and sent "How many bikes are docked right
+now?" and "Which riders will cancel their membership next month?" to
+prediction (0.71 to 0.78 on the second). The 0.7 rule, fixed before this
+table existed, got 75 of 81.
+
+**Predictions.** The same arms as before, each question counted once. Tinsel
+answered the 13 prediction questions twice; the baselines once.
+
+| Tinsel (TabPFN) against | Run 1: better / tied / worse | Run 2 |
+|---|---|---|
+| LLM only | 8 / 2 / 3 | 9 / 2 / 2 |
+| LLM + sklearn | 6 / 3 / 4 | 6 / 3 / 4 |
+| Recent pace | 10 / 3 / 0 | 10 / 3 / 0 |
+| Same as last year | 12 / 0 / 1 | 12 / 0 / 1 |
+
+Per-station AUC over the 1,755 stations used in the past year:
+
+| Question | Tinsel, run 1 / 2 | LLM only | LLM + sklearn | Recent pace | Same as last year |
+|---|---|---|---|---|---|
+| More rides than the same fortnight last year | **0.888** / 0.880 | 0.684 | 0.869 | 0.866 | 0.500 |
+| No rides at all next week | **0.935** / 0.934 | 0.752 | 0.933 | 0.928 | 0.817 |
+| More casual riders than members next week | **0.887** / 0.879 | 0.870 | 0.874 | 0.800 | 0.643 |
+| At least 100 rides next week | 0.9998 / 0.9998 | 0.9996 | 0.9998 | 0.9997 | 0.987 |
+
+Against LLM + sklearn, the closest baseline, Tinsel's leads on the first and
+third questions have paired-bootstrap 95% intervals above zero in both runs
+(+0.005 to +0.019); on the other two they are level. Against the LLM alone
+and the two rules the gaps are larger (+0.20 against the LLM alone on the
+first).
+
+Whole-system totals were not a weak spot against the rules this time:
+ridership falls through late October, recent pace overshoots, and Tinsel beat
+it on every number. The other agents did better on several of them: rides
+from 21 Oct to 3 Nov (Tinsel 10.7% error in run 1 and 10.0% in run 2; LLM
+only 3.5%; LLM + sklearn 1.7%), the October total (Tinsel 4.3% and 2.8%; LLM only
+3.0%; LLM + sklearn 2.8%), rides next week (4.7%; LLM only 1.1%), next week's rides from
+Streeter Dr & Grand Ave (8.5% and 6.2%; LLM + sklearn 0.1%), and the
+fortnight's rides from Kingsbury St & Kinzie St (7.9% in both runs; LLM +
+sklearn 6.9%). LLM + sklearn
+got "more rides next week than last week?" wrong; Tinsel and the LLM alone
+got it right. One week, one table: these are counts, not a general claim.
+
+Cost of the 13 prediction questions: Tinsel 432k and 361k TabPFN tokens,
+median 199 s and 191 s, $9.28 and $8.81 of Claude usage; LLM only 75 s,
+$3.63; LLM + sklearn 99 s, $4.19.
+
+Changed after seeing results, all in the git history: two scorer fixes for
+the same question, Tinsel's "no rides at all next week". Both runs wrote
+`frame/predictions.csv` with `tools/answer.py`, which gives the probability
+of at least one ride. Run 1 described a different file of its own, and run 2
+described this one rightly but mentioned "none" after a semicolon; the scorer
+read both as the probability of no rides and scored 0.065 and 0.066. The
+direction now comes from the frame spec when `tools/answer.py` wrote the
+file (0.935 and 0.934); no other score changed. The report's bootstrap also
+filled stations missing from a run's predictions after flipping them instead
+of before, unlike the scorer; that changed no reported number on the first
+table. The rule baselines were scored while the scorer was being written,
+before any agent run. One run's audit flag ("repo path") is the agent caching
+its own copy of the CSV as `/tmp/tinsel_divvy.parquet`; no run read another
+run's files. `tools/profile.py` only parses text columns with "date" in the
+name, so it listed `started_at` as text; Tinsel parsed it itself, and the
+tool was left as it was.
+
+```
+make divvy-data divvy-gold divvy-score divvy-report   # about 410 MB of downloads, no API key
+```
+
+`make divvy-eval` reruns the agent and both baselines (about 800k TabPFN
+tokens) and `make divvy-jev` the Jev comparison.
+
 ## Hardware
 
 Prior Labs API (TabPFN MCP server) for TabPFN; Claude Code (Opus 5.5) for the
@@ -207,3 +301,11 @@ agent; client machine: MacBook Pro, Apple M5 Pro, 64 GB.
 
 Apache-2.0. The data is CC BY 4.0 (Chen, D. (2012). Online Retail II. UCI
 Machine Learning Repository).
+
+Bike-share data: Divvy trip data, owned by the City of Chicago and published
+by Lyft Bikes and Scooters, LLC under the
+[Divvy Data License Agreement](https://divvybikes.com/data-license-agreement).
+It is downloaded by `src/data_divvy.py` and not included in this repo, which
+holds per-station counts, the agents' answers and their transcripts (with the
+few rows they printed while exploring). This project is not affiliated with
+or endorsed by Lyft, Divvy or the City of Chicago.
