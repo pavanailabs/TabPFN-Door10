@@ -55,8 +55,11 @@ def entity_scores(qid, g, arm, repeat, runs):
         if x is None:
             return truth, None
         ans = json.load(open(d / "answer.json")) if (d / "answer.json").exists() else {}
+        x = x.reindex(truth.index)
+        x = x.fillna(x.min() if g["type"] == "auc" and x.notna().any() else 0)   # as eval/score.py: fill, then flip
         if g["type"] == "auc" and S.flipped(ans, g):
             x = 1 - x
+        return truth, x
     x = x.reindex(truth.index)
     x = x.fillna(x.min() if g["type"] == "auc" and x.notna().any() else 0)
     return truth, x
