@@ -231,9 +231,48 @@ def main():
             "Claude cost is what Claude Code reports for the run; runs used a subscription login.", "",
             md(pd.DataFrame(rows)), ""]
 
+    out += jev_section(ro)
     (RES / "report.md").write_text("\n".join(out))
     figure(per_q)
     print("\n".join(out))
+
+
+def jev_section(ro):
+    """Tinsel's routing against TypeSafe's Jev decision model on the same questions."""
+    f = RES / "jev_route.csv"
+    if not f.exists():
+        return []
+    j = pd.read_csv(f, dtype={"repeat": str})
+    j["ok"] = j.route_ok.astype(str) == "True"
+    j["p"] = j.apply(lambda r: r["p_" + r.route], axis=1)
+    t = ro[["id", "repeat", "route", "ok", "seconds", "claude_cost_usd"]]
+    m = j.merge(t, on=["id", "repeat"], suffixes=("_jev", "_tinsel"))
+    rows = [{"Router": "Tinsel (Claude Code skill)", "Right route": f"{int(m.ok_tinsel.sum())} of {len(m)}",
+             "Median seconds": round(pd.to_numeric(m.seconds_tinsel).median(), 1),
+             "Cost for all runs": f"${pd.to_numeric(m.claude_cost_usd).sum():.2f} (Claude, notional)"},
+            {"Router": "Jev 1.14 alone", "Right route": f"{int(m.ok_jev.sum())} of {len(m)}",
+             "Median seconds": round(m.seconds_jev.median(), 2),
+             "Cost for all runs": f"${j.input_tokens.sum() * 0.042 / 1e6:.3f} ({int(j.input_tokens.sum()):,} input tokens)"}]
+    th = []
+    for c in (0.5, 0.6, 0.7, 0.8, 0.9):
+        hand = m.p < c
+        ok = m.ok_jev.where(~hand, m.ok_tinsel)
+        th.append({"Jev keeps the route when its probability is at least": c, "Kept by Jev": int((~hand).sum()),
+                   "Handed to Tinsel": int(hand.sum()), "Right route": f"{int(ok.sum())} of {len(m)}"})
+    wrong = j[~j.ok].groupby("id").agg(n=("route", "size"), route=("route", "first"), p=("p", "mean"))
+    qs = {q["id"]: q["question"] for q in csv.DictReader(open(S.EVAL / "questions.csv"))}
+    lines = [f"- {i} ({w.n} of 3): \"{qs[i]}\" went to {w.route} (mean probability {w.p:.2f})"
+             for i, w in wrong.iterrows()]
+    return ["## A second router: Jev", "",
+            "TypeSafe's Jev decision model (`eval/jev_route.py`) routed the same 73 questions three times, "
+            "given what Tinsel's routing step sees: the question, the file profile and today's date, with the "
+            "four routes described in the skill's words. It returns one route and a probability for each.", "",
+            md(pd.DataFrame(rows)), "",
+            f"Jev never chose ambiguous. Its wrong routes:", "", *lines, "",
+            f"When Jev was right its probability averaged {m[m.ok_jev].p.mean():.2f}; when wrong, "
+            f"{m[~m.ok_jev].p.mean():.2f}. Jev first, with low-confidence questions handed to Tinsel "
+            "(thresholds picked after seeing these results, so this needs fresh questions to confirm):", "",
+            md(pd.DataFrame(th)), ""]
 
 
 def figure(per_q):

@@ -84,6 +84,20 @@ revenue?). In the full run every question got an acceptable route, 22 of 23
 lookups were right, and none of the 10 out-of-scope questions got a made-up
 number.
 
+**A second router: Jev.** TypeSafe's [Jev](https://docs.typesafe.ai/) decision
+model routed the same questions three times (`eval/jev_route.py`), given what
+Tinsel's routing step sees: the question, the file profile and today's date,
+with the four routes described in the skill's words. Jev was right in 210 of
+219 runs, in 0.45 s per question and $0.012 for all of them, against Tinsel's
+217 of 219 at about 16 s per question. Jev never answered "ambiguous", and it
+sent three questions to prediction every time: "Is Germany growing?", "Which
+customers have gone quiet?" and "Which toys will run out before the 24th?",
+which has no stock data behind it. Its probabilities tell you when to trust it:
+0.92 on average when right, 0.45 when wrong. Letting Jev route when it is at
+least 70% sure and handing the rest to Tinsel got all 219 runs right, with
+Tinsel needed for 26 of them; that threshold was picked after seeing these
+results, so it needs fresh questions to confirm.
+
 **Predictions.** The 29 prediction questions were also given to the same agent
 without TabPFN: **LLM only** (no models, pandas allowed) and **LLM + sklearn**
 (same tools and training tables, its own model instead of TabPFN), and to two
@@ -165,6 +179,7 @@ Reproduce the tables without any API key from the saved runs:
 make setup data gold score report
 ```
 
+`make jev` reruns the Jev comparison (needs `TYPESAFE_API_KEY` in `.env`).
 `make route eval eval2 baselines` reruns the agent (needs Claude Code and
 `TABPFN_TOKEN`; about 3M TabPFN tokens for everything). Saved runs are in
 `results/runs/`, transcripts gzipped, with signed upload URLs and home paths

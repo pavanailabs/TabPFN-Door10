@@ -126,3 +126,28 @@ Claude cost is what Claude Code reports for the run; runs used a subscription lo
 | Tinsel (TabPFN) |     2 |                     29 |       1,206,227 |                      21.16 |              170 |
 | LLM only        |     1 |                     29 |               0 |                       8.37 |               49 |
 | LLM + sklearn   |     1 |                     29 |               0 |                      10.03 |               79 |
+
+## A second router: Jev
+
+TypeSafe's Jev decision model (`eval/jev_route.py`) routed the same 73 questions three times, given what Tinsel's routing step sees: the question, the file profile and today's date, with the four routes described in the skill's words. It returns one route and a probability for each.
+
+| Router                     | Right route   |   Median seconds | Cost for all runs             |
+|:---------------------------|:--------------|-----------------:|:------------------------------|
+| Tinsel (Claude Code skill) | 217 of 219    |            15.6  | $26.06 (Claude, notional)     |
+| Jev 1.14 alone             | 210 of 219    |             0.45 | $0.012 (282,285 input tokens) |
+
+Jev never chose ambiguous. Its wrong routes:
+
+- A08 (3 of 3): "Is Germany growing?" went to prediction (mean probability 0.35)
+- A10 (3 of 3): "Which customers have gone quiet?" went to prediction (mean probability 0.39)
+- O01 (3 of 3): "Which toys will run out before the 24th?" went to prediction (mean probability 0.61)
+
+When Jev was right its probability averaged 0.92; when wrong, 0.45. Jev first, with low-confidence questions handed to Tinsel (thresholds picked after seeing these results, so this needs fresh questions to confirm):
+
+|   Jev keeps the route when its probability is at least |   Kept by Jev |   Handed to Tinsel | Right route   |
+|-------------------------------------------------------:|--------------:|-------------------:|:--------------|
+|                                                    0.5 |           208 |                 11 | 216 of 219    |
+|                                                    0.6 |           199 |                 20 | 217 of 219    |
+|                                                    0.7 |           193 |                 26 | 219 of 219    |
+|                                                    0.8 |           186 |                 33 | 219 of 219    |
+|                                                    0.9 |           169 |                 50 | 219 of 219    |
