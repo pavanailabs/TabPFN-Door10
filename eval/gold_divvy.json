@@ -1,0 +1,142 @@
+{
+ "D01": {
+  "type": "number",
+  "value": 8566.0,
+  "tol": 0.01,
+  "alt": [],
+  "note": ""
+ },
+ "D02": {
+  "type": "number",
+  "value": 0.6192,
+  "tol": 0.01,
+  "alt": [],
+  "note": ""
+ },
+ "D03": {
+  "type": "ids",
+  "value": [
+   "Streeter Dr & Grand Ave"
+  ],
+  "note": ""
+ },
+ "D04": {
+  "type": "number",
+  "value": 402725.0,
+  "tol": 0.01,
+  "alt": [
+   402807.0
+  ],
+  "note": "electric_bike only; electric bikes plus scooters also counts"
+ },
+ "D05": {
+  "type": "number",
+  "value": 11.0667,
+  "tol": 0.02,
+  "alt": [],
+  "note": ""
+ },
+ "D06": {
+  "type": "ids",
+  "value": [
+   "Streeter Dr & Grand Ave",
+   "DuSable Lake Shore Dr & Monroe St",
+   "Michigan Ave & Oak St",
+   "DuSable Lake Shore Dr & North Blvd",
+   "Clark St & Elm St"
+  ],
+  "note": ""
+ },
+ "D26": {
+  "type": "number",
+  "value": 332.0,
+  "tol": 0.01,
+  "alt": [],
+  "note": "yesterday = Sun 20 Oct 2024"
+ },
+ "D07": {
+  "type": "number",
+  "value": 126335.0,
+  "tol": 0,
+  "alt": [],
+  "note": ""
+ },
+ "D08": {
+  "type": "number",
+  "value": 239657.0,
+  "tol": 0,
+  "alt": [],
+  "note": ""
+ },
+ "D09": {
+  "type": "number",
+  "value": 165612.0,
+  "tol": 0,
+  "alt": [],
+  "note": ""
+ },
+ "D10": {
+  "type": "number",
+  "value": 1160.0,
+  "tol": 0,
+  "alt": [],
+  "note": ""
+ },
+ "D11": {
+  "type": "number",
+  "value": 1872.0,
+  "tol": 0,
+  "alt": [],
+  "note": ""
+ },
+ "D18": {
+  "type": "bool",
+  "value": true,
+  "note": "126335 vs 120768"
+ },
+ "D27": {
+  "type": "number",
+  "value": 616292.0,
+  "tol": 0,
+  "alt": [],
+  "note": "1-20 Oct is in the data (418380); 21-31 Oct is predicted"
+ },
+ "D12": {
+  "type": "topk",
+  "entity": "start_station_name",
+  "n": 1755,
+  "k": 10,
+  "measure": "ride starts"
+ },
+ "D13": {
+  "type": "topk",
+  "entity": "start_station_name",
+  "n": 1755,
+  "k": 10,
+  "measure": "casual ride starts"
+ },
+ "D14": {
+  "type": "auc",
+  "entity": "start_station_name",
+  "n": 1755,
+  "positive": "at least 100 ride starts"
+ },
+ "D15": {
+  "type": "auc",
+  "entity": "start_station_name",
+  "n": 1755,
+  "positive": "more ride starts than last year"
+ },
+ "D16": {
+  "type": "auc",
+  "entity": "start_station_name",
+  "n": 1755,
+  "positive": "does not get any ride starts"
+ },
+ "D17": {
+  "type": "auc",
+  "entity": "start_station_name",
+  "n": 1755,
+  "positive": "more casual than member ride starts"
+ }
+}

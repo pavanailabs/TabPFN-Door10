@@ -83,7 +83,7 @@ def audit(transcript, workdir):
             for m in re.findall(r"(/(?:Users|home|private|tmp|var)/[^\s\"'\\]*)", s):
                 if not m.startswith(str(workdir)) and not m.startswith(os.path.realpath(workdir)):
                     bad.append(m)
-            if "retail.parquet" in s or str(ROOT) in s:
+            if re.search(r"(retail|divvy)\.parquet", s) or str(ROOT) in s:
                 bad.append("repo path")
     return sorted(set(bad))
 

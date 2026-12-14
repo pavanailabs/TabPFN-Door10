@@ -70,17 +70,22 @@ def main():
     ap.add_argument("--ids", help="comma-separated question ids")
     ap.add_argument("--questions", default="eval/questions.csv", help="question file")
     ap.add_argument("--out", default="results/jev_route.csv", help="output csv")
+    ap.add_argument("--data", default=str(DATA.relative_to(ROOT)))
+    ap.add_argument("--time-col", default="InvoiceDate", help="the column that gives the last date")
     a = ap.parse_args()
     key = dotenv_values(ROOT / ".env").get("TYPESAFE_API_KEY")
     if not key:
         sys.exit("TYPESAFE_API_KEY is not set in .env")
-    global OUT
+    global OUT, DATA
+    DATA = ROOT / a.data
     OUT = ROOT / a.out
     qs = list(csv.DictReader(open(ROOT / a.questions)))
     if a.ids:
         qs = [q for q in qs if q["id"] in set(a.ids.split(","))]
     prof = profile()
-    last = next(c["range"][1][:10] for c in prof["columns"] if c["column"] == "InvoiceDate")
+    import pandas as pd
+    last = str(pd.read_csv(DATA, usecols=[a.time_col])[a.time_col].max())[:10]
+    today = str((pd.Timestamp(last) + pd.Timedelta(days=1)).date())
     done = set()
     if OUT.exists():
         done = {(r["id"], r["repeat"]) for r in csv.DictReader(open(OUT))}
@@ -95,7 +100,7 @@ def main():
                 if (q["id"], str(r)) in done:
                     continue
                 state = {"question": q["question"], "data_file": DATA.name, "profile": prof,
-                         "last_date_in_file": last, "today": "2011-11-25 (the day after the last date in the file)"}
+                         "last_date_in_file": last, "today": f"{today} (the day after the last date in the file)"}
                 t0 = time.time()
                 res = ask(key, state)
                 ans = res["answers"]["route"]

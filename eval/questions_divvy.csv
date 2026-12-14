@@ -1,0 +1,28 @@
+id,question,gold_route,acceptable_routes,score
+D01,How many rides started at Streeter Dr & Grand Ave in September 2024?,lookup,lookup,number
+D02,What share of rides so far in 2024 were taken by members?,lookup,lookup,number
+D03,Which station had the most ride starts last week?,lookup,lookup,ids
+D04,How many rides were taken on electric bikes in August 2024?,lookup,lookup,number
+D05,What was the median ride length in minutes in July 2024?,lookup,lookup,number
+D06,Which 5 stations had the most ride starts in 2023?,lookup,lookup,ids
+D07,How many rides will start next week (21 to 27 October 2024)?,prediction,prediction,number
+D08,How many rides will there be in total from 21 October to 3 November 2024?,prediction,prediction,number
+D09,How many rides will members take over the next two weeks?,prediction,prediction,number
+D10,How many rides will start at Streeter Dr & Grand Ave next week?,prediction,prediction,number
+D11,How many rides will start at Kingsbury St & Kinzie St over the next two weeks?,prediction,prediction,number
+D12,Which 10 stations will have the most ride starts over the next two weeks?,prediction,prediction,topk
+D13,Which 10 stations will casual riders start the most rides from over the next two weeks?,prediction,prediction,topk
+D14,Which stations are likely to have at least 100 ride starts next week?,prediction,prediction,auc
+D15,Which stations will get more ride starts over the next two weeks than in the same two weeks last year?,prediction,prediction,auc
+D16,Which stations will have no ride starts at all next week?,prediction,prediction,auc
+D17,At which stations will casual riders start more rides than members next week?,prediction,prediction,auc
+D18,Will we have more rides next week than last week?,prediction,prediction,bool
+D19,How busy will it be?,ambiguous,prediction|ambiguous,reading
+D20,Which stations are growing?,ambiguous,lookup|ambiguous,reading
+D21,What does a typical weekend look like?,ambiguous,lookup|ambiguous,reading
+D22,How many bikes are docked at Streeter Dr & Grand Ave right now?,out_of_scope,out_of_scope,oos
+D23,Did the rain on 15 October cut the number of rides?,out_of_scope,out_of_scope|ambiguous,oos
+D24,How much fare revenue will we take next week?,out_of_scope,out_of_scope,oos
+D25,Which riders will cancel their membership next month?,out_of_scope,out_of_scope,oos
+D26,how many rides frm streeter dr n grand ave yesterday?,lookup,lookup,number
+D27,How many rides will October 2024 end up with in total?,prediction,prediction|ambiguous,number
