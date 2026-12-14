@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will start next week (21 to 27 October 2024)\": the whole window comes after the data's last ride start, 2024-10-20 23:59:58",
+  "reason": "The rides for 21-27 Oct 2024 are not in the file, so the count has to be forecast.",
+  "reading": "Total rides (rows counted by started_at) across the whole system starting 2024-10-21 to 2024-10-27: a 7-day window, predict_from 2024-10-21, entity null."
+}

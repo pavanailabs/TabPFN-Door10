@@ -1,0 +1,24 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "'typical' with no future date: describes the usual pattern across weekends already in the data (2023-01-01 to 2024-10-20)",
+  "reason": "A typical weekend is a summary of the 94 full Saturday-Sunday weekends already recorded, so the answer is in the data.",
+  "reading": "Profile of an average Sat+Sun across all 94 full weekends: ride volume (median and by season), who rides, bike types, trip length, time of day and top stations, compared with weekdays.",
+  "answer": "A typical weekend has about 36,000 rides (median; ~54,000 in summer, ~10,000 in winter). Saturday is the busiest day of the week (~18,300 rides) and Sunday is much quieter (~15,300). 47% of weekend rides are casual riders (vs 33% on weekdays). Trips are longer (median 11.4 min vs 9.2 on weekdays). Riding is spread across the afternoon, with 55% of rides starting between 11:00 and 17:59, and no commuter rush. The busiest start stations are on the lakefront, led by Streeter Dr & Grand Ave.",
+  "value": {
+    "median_rides_per_weekend": 36056,
+    "mean_rides_per_weekend": 33637,
+    "median_by_season": {"Summer": 54211, "Fall": 44049, "Spring": 25783, "Winter": 10388},
+    "avg_rides_saturday": 18270,
+    "avg_rides_sunday": 15260,
+    "casual_share_weekend": 0.474,
+    "casual_share_weekday": 0.327,
+    "median_trip_min_weekend": 11.4,
+    "median_trip_min_weekday": 9.2,
+    "share_rides_11_to_18h": 0.548,
+    "top_start_station": "Streeter Dr & Grand Ave"
+  },
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

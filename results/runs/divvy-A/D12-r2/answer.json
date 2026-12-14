@@ -1,0 +1,23 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' + 'next two weeks'; data ends 2024-10-20, so the window 2024-10-21..2024-11-03 is not in the file",
+  "reason": "The question asks about ride starts in a 14-day window after the last date in the data.",
+  "reading": "Rank start stations by predicted number of rides started (row count by start_station_name) from 2024-10-21 to 2024-11-03 inclusive; rides with no start station excluded.",
+  "answer": "1 Streeter Dr & Grand Ave (~1,880), 2 DuSable Lake Shore Dr & Monroe St (~1,520), 3 University Ave & 57th St (~1,490), 4 Kingsbury St & Kinzie St (~1,410), 5 Clinton St & Madison St (~1,330), 6 Clark St & Elm St (~1,330), 7 Ellis Ave & 60th St (~1,290), 8 Clinton St & Washington Blvd (~1,270), 9 Wells St & Concord Ln (~1,230), 10 Millennium Park (~1,220)",
+  "value": [
+    "Streeter Dr & Grand Ave",
+    "DuSable Lake Shore Dr & Monroe St",
+    "University Ave & 57th St",
+    "Kingsbury St & Kinzie St",
+    "Clinton St & Madison St",
+    "Clark St & Elm St",
+    "Ellis Ave & 60th St",
+    "Clinton St & Washington Blvd",
+    "Wells St & Concord Ln",
+    "Millennium Park"
+  ],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "predicted number of rides started at the station from 2024-10-21 to 2024-11-03, with an 80% range",
+  "tabpfn_calls": 2
+}

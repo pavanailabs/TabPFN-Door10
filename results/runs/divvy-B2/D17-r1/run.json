@@ -1,0 +1,16 @@
+{
+ "question": "At which stations will casual riders start more rides than members next week?",
+ "arm": "B2",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 114.6,
+ "turns": 17,
+ "claude_cost_usd": 0.4139726,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/divvy-B2/D17-r1"
+}

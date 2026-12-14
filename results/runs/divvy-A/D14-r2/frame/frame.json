@@ -1,0 +1,83 @@
+{
+ "spec": {
+  "data": "divvy_to_2024-10-20.csv",
+  "time_col": "started_at",
+  "entity": "start_station_name",
+  "measure": {
+   "agg": "count"
+  },
+  "horizon_days": 7,
+  "predict_from": "2024-10-21",
+  "target": {
+   "type": "above",
+   "threshold": 99.5
+  },
+  "active_within_days": 91,
+  "backtest": true
+ },
+ "frame": {
+  "ok": true,
+  "task": "classification",
+  "target": {
+   "type": "above",
+   "threshold": 99.5
+  },
+  "entity": "start_station_name",
+  "scale": "none",
+  "predict_window": [
+   "2024-10-21",
+   "2024-10-27"
+  ],
+  "train_rows": 29730,
+  "test_rows": 1614,
+  "features": [
+   "sum_last_7d",
+   "sum_last_28d",
+   "sum_last_91d",
+   "sum_last_365d",
+   "sum_same_window_last_year",
+   "sum_window_before_last_year",
+   "active_days_last_91d",
+   "days_since_first",
+   "days_since_last",
+   "origin_day_of_year",
+   "origin_month"
+  ],
+  "origins": [
+   "2023-02-13",
+   "2023-03-13",
+   "2023-04-10",
+   "2023-05-08",
+   "2023-06-05",
+   "2023-07-03",
+   "2023-07-31",
+   "2023-08-28",
+   "2023-09-25",
+   "2023-10-23",
+   "2023-11-20",
+   "2023-12-18",
+   "2024-01-15",
+   "2024-02-12",
+   "2024-03-11",
+   "2024-04-08",
+   "2024-05-06",
+   "2024-06-03",
+   "2024-07-01",
+   "2024-07-29",
+   "2024-08-26",
+   "2024-09-23"
+  ],
+  "label_mean": 0.2098,
+  "backtest": {
+   "origins": [
+    "2024-09-23"
+   ],
+   "train_rows": 28133,
+   "test_rows": 1597
+  },
+  "estimated_tokens": 12000,
+  "estimated_tokens_backtest": 12000,
+  "notes": [],
+  "out": "frame"
+ }
+}

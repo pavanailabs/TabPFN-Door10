@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"in 2023\" (2023-01-01 to 2023-12-31), which falls entirely within the data's range of 2023-01-01 to 2024-10-20; \"had\" (past tense)",
+  "reason": "All of 2023 is already in the file, so the answer is a count of rides per start_station_name for 2023 starts, ranked, top 5.",
+  "reading": "Count rides whose started_at falls in calendar year 2023, grouped by start_station_name (rides with a missing start station excluded), and return the 5 stations with the highest counts."
+}

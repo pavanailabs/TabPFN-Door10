@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"so far in 2024\" = 2024-01-01 to 2024-10-20; data runs through 2024-10-20",
+  "reason": "The whole period asked about is already in the file, so the share can be counted directly.",
+  "reading": "Share of rides with member_casual == 'member' among all rides whose started_at falls between 2024-01-01 and 2024-10-20 inclusive.",
+  "answer": "61.9% of 2024 rides so far were taken by members (3,188,102 of 5,149,044).",
+  "value": 0.6192,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

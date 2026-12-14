@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "none",
+  "cue": "\"will have\" + \"next two weeks\": the window 2024-10-21 to 2024-11-03 starts after the data's last date (2024-10-20)",
+  "reason": "The asked-about period comes after the last ride in the file, so the ride starts per station in it are not in the data yet and have to be forecast.",
+  "reading": "Rank start stations (start_station_name) by forecast ride count (rows per station by started_at) over the 14 days from 2024-10-21 through 2024-11-03, and return the top 10.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

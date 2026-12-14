@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"in 2023\" — the data runs to 2024-10-20, so all of 2023 is in the file",
+  "reason": "Counting ride starts per station for a past, fully covered year is a direct count from the data.",
+  "reading": "Count rides whose started_at falls in calendar year 2023, grouped by start_station_name; rides with no start station are excluded.",
+  "answer": "1. Streeter Dr & Grand Ave (63,249), 2. DuSable Lake Shore Dr & Monroe St (40,288), 3. Michigan Ave & Oak St (37,383), 4. DuSable Lake Shore Dr & North Blvd (35,966), 5. Clark St & Elm St (35,805)",
+  "value": ["Streeter Dr & Grand Ave", "DuSable Lake Shore Dr & Monroe St", "Michigan Ave & Oak St", "DuSable Lake Shore Dr & North Blvd", "Clark St & Elm St"],
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

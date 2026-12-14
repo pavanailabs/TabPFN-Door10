@@ -1,0 +1,7 @@
+{
+  "route": "lookup",
+  "answered_as": "none",
+  "cue": "'yesterday' = 2024-10-20 (today is taken as the day after the last date in the data, 2024-10-21); last started_at in the file is 2024-10-20 23:59:58, so that day is fully covered",
+  "reason": "The day asked about is in the data, so counting rides that started at that station that day answers it directly.",
+  "reading": "Count of rides with start_station_name == 'Streeter Dr & Grand Ave' and started_at on 2024-10-20 ('frm' = from = start station; typos 'frm'/'n' read as 'from'/'&')."
+}

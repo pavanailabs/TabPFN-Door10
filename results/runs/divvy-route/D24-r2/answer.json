@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "'fare revenue' — the file has no fare, price or amount column (only started_at, ended_at, stations, rideable_type, member_casual); 'will' / 'next week' (2024-10-21 to 2024-10-27, after the last date 2024-10-20) would otherwise make it a prediction",
+  "reason": "The forecast window is after the data ends, but the data cannot measure revenue at all because no fare or price column exists, so neither a past total nor a forecast can be computed without guessing a price.",
+  "reading": "Total fare revenue across all trips for the week 2024-10-21 to 2024-10-27. Closest answerable question: how many trips (optionally by member_casual or rideable_type) will be taken next week."
+}

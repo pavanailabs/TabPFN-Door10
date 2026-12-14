@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"Will\" + \"next week\": data ends 2024-10-20, so next week (2024-10-21 to 2024-10-27) is after the last date in the file",
+  "reason": "Next week's ride count is not in the data yet, so it must be forecast and compared with last week's count, which is a lookup (2024-10-14 to 2024-10-20).",
+  "reading": "Today is 2024-10-21. Forecast total rides (row count, all riders and bike types) for the 7 days 2024-10-21..2024-10-27 and say yes/no whether it exceeds total rides in the last 7 days 2024-10-14..2024-10-20 (target 'above' over a 7-day horizon, entity null)."
+}

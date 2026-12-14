@@ -1,0 +1,148 @@
+{
+ "task": "classification",
+ "entity": "start_station_name",
+ "scale": "none",
+ "predict_window": [
+  "2024-10-21",
+  "2024-10-27"
+ ],
+ "target": {
+  "type": "any"
+ },
+ "rows_predicted": 1755,
+ "backtest": {
+  "origins": [
+   "2024-10-14"
+  ],
+  "rows": 1758,
+  "auc": 0.9606,
+  "accuracy_at_0.5": 0.894,
+  "brier": 0.0793,
+  "predicted_positives": 1094.0,
+  "actual_positives": 1034
+ },
+ "expected_positives": 1062.9,
+ "top": [
+  {
+   "start_station_name": "Franklin St & Illinois St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 308.0,
+   "sum_last_28d": 1466.0
+  },
+  {
+   "start_station_name": "Franklin St & Lake St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 313.0,
+   "sum_last_28d": 1515.0
+  },
+  {
+   "start_station_name": "Desplaines St & Kinzie St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 479.0,
+   "sum_last_28d": 2379.0
+  },
+  {
+   "start_station_name": "Orleans St & Merchandise Mart Plaza",
+   "probability": 1.0,
+   "sum_same_window_last_year": 408.0,
+   "sum_last_28d": 2279.0
+  },
+  {
+   "start_station_name": "Shore Dr & 55th St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 236.0,
+   "sum_last_28d": 1286.0
+  },
+  {
+   "start_station_name": "Wolcott Ave & Polk St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 206.0,
+   "sum_last_28d": 1055.0
+  },
+  {
+   "start_station_name": "Ritchie Ct & Banks St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 176.0,
+   "sum_last_28d": 1256.0
+  },
+  {
+   "start_station_name": "Elston Ave & Cortland St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 205.0,
+   "sum_last_28d": 1107.0
+  },
+  {
+   "start_station_name": "Wells St & Walton St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 245.0,
+   "sum_last_28d": 1392.0
+  },
+  {
+   "start_station_name": "Federal St & Polk St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 308.0,
+   "sum_last_28d": 1871.0
+  },
+  {
+   "start_station_name": "Franklin St & Adams St (Temp)",
+   "probability": 1.0,
+   "sum_same_window_last_year": 180.0,
+   "sum_last_28d": 1135.0
+  },
+  {
+   "start_station_name": "Burling St & Diversey Pkwy",
+   "probability": 1.0,
+   "sum_same_window_last_year": 237.0,
+   "sum_last_28d": 1232.0
+  },
+  {
+   "start_station_name": "Broadway & Wilson Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 266.0,
+   "sum_last_28d": 1283.0
+  },
+  {
+   "start_station_name": "Halsted St & Polk St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 467.0,
+   "sum_last_28d": 2141.0
+  },
+  {
+   "start_station_name": "Broadway & Waveland Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 381.0,
+   "sum_last_28d": 1973.0
+  },
+  {
+   "start_station_name": "Broadway & Sheridan Rd",
+   "probability": 1.0,
+   "sum_same_window_last_year": 290.0,
+   "sum_last_28d": 1420.0
+  },
+  {
+   "start_station_name": "Southport Ave & Roscoe St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 332.0,
+   "sum_last_28d": 1659.0
+  },
+  {
+   "start_station_name": "Southport Ave & Wellington Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 287.0,
+   "sum_last_28d": 1240.0
+  },
+  {
+   "start_station_name": "Pine Grove Ave & Irving Park Rd",
+   "probability": 1.0,
+   "sum_same_window_last_year": 307.0,
+   "sum_last_28d": 1503.0
+  },
+  {
+   "start_station_name": "Bissell St & Armitage Ave*",
+   "probability": 1.0,
+   "sum_same_window_last_year": 223.0,
+   "sum_last_28d": 1476.0
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

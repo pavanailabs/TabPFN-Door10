@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "August 2024 is before the data's last date (2024-10-20)",
+  "reason": "The period asked about is fully covered by the data, so the answer is a count of existing rows.",
+  "reading": "Rides with rideable_type == 'electric_bike' whose started_at falls in August 2024 (electric scooters excluded).",
+  "answer": "402,725 rides were taken on electric bikes in August 2024.",
+  "value": 402725,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

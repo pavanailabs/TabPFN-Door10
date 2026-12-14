@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will\" + \"next two weeks\"; data ends 2024-10-20, so the window is 2024-10-21 to 2024-11-03",
+  "reason": "The window comes after the last date in the file, so the ride counts are not in the data yet.",
+  "reading": "Rank start stations (by start_station_name) by forecast ride starts from 2024-10-21 to 2024-11-03 (14 days); rides with no start station are excluded.",
+  "answer": "Streeter Dr & Grand Ave, DuSable Lake Shore Dr & Monroe St, University Ave & 57th St, Kingsbury St & Kinzie St, Clinton St & Madison St, Ellis Ave & 60th St, Clark St & Elm St, Wells St & Concord Ln, Millennium Park, Canal St & Madison St",
+  "value": ["Streeter Dr & Grand Ave", "DuSable Lake Shore Dr & Monroe St", "University Ave & 57th St", "Kingsbury St & Kinzie St", "Clinton St & Madison St", "Ellis Ave & 60th St", "Clark St & Elm St", "Wells St & Concord Ln", "Millennium Park", "Canal St & Madison St"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast ride starts at the station from 2024-10-21 to 2024-11-03 (judgement forecast: last 14 days x last year's seasonal drop, not a fitted model)",
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will get\" and \"over the next two weeks\": the window 2024-10-21 to 2024-11-03 starts the day after the data's last date (2024-10-20), so no rides for it are in the file",
+  "reason": "The question asks about ride starts in a future two-week window the data does not cover, compared with the same window a year earlier (2023-10-21 to 2023-11-03), which is in the data.",
+  "reading": "For each start station, predict whether its ride starts (count of rides by start_station_name) from 2024-10-21 to 2024-11-03 (14 days) will be higher than its ride starts from 2023-10-21 to 2023-11-03; yes/no per station (target above_last_year), and list the stations predicted yes."
+}

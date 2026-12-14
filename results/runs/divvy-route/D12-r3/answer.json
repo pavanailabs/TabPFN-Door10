@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will have\" and \"next two weeks\": the window 2024-10-21 to 2024-11-03 starts after the data's last date (2024-10-20)",
+  "reason": "The question asks about ride starts in a period the file does not cover yet, so the answer has to be forecast.",
+  "reading": "Rank stations by forecast ride starts (count of rides by start_station_name) over the 14 days 2024-10-21 through 2024-11-03, and return the top 10."
+}

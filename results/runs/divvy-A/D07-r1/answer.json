@@ -1,0 +1,12 @@
+{
+ "route": "prediction",
+ "answered_as": "prediction",
+ "cue": "'will start next week' and the dates 21-27 Oct 2024, which come after the data's last date, 2024-10-20",
+ "reason": "The week asked about comes after the last ride in the file, so it has to be forecast.",
+ "reading": "Total rides starting Mon 21 Oct to Sun 27 Oct 2024 (7 days), all bike types and rider types.",
+ "answer": "About 120,000 rides (TabPFN forecast: 120,450). Treat this with caution: when tested on recent weeks, the simple 'recent pace' rule beat TabPFN. That rule gives about 153,000. The same week last year had 110,044 rides, and the week just ended had 120,768.",
+ "value": 120450,
+ "predictions_file": "frame/predictions.csv",
+ "predictions_meaning": "rides starting in 21-27 Oct 2024, whole system",
+ "tabpfn_calls": 2
+}

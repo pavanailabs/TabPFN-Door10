@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "\"docked ... right now\" asks for live station inventory; the file has only trip records (start/end times and stations)",
+  "reason": "The data has no column for bikes or docks available at a station, and a current count cannot be rebuilt from trips because the starting stock and rebalancing moves are unknown.",
+  "reading": "Number of bikes currently sitting in docks at Streeter Dr & Grand Ave as of 2024-10-21.",
+  "answer": "Cannot be answered from this file: it records trips, not station inventory. Closest answerable question: how many trips started or ended at Streeter Dr & Grand Ave on the last day in the data (2024-10-20), or its net flow (arrivals minus departures) that day.",
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,19 @@
+{
+ "question": "How many rides will start at Streeter Dr & Grand Ave next week?",
+ "arm": "B2",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 86.7,
+ "turns": 12,
+ "claude_cost_usd": 0.27723539999999997,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [
+  "/private/var/folders/pb/lbk918216hz8p4vsspfc3fj40000gn/T/tinsel_scripts/gbm_fit.py",
+  "/tmp/gbm_fit.py"
+ ],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/divvy-B2/D10-r1"
+}

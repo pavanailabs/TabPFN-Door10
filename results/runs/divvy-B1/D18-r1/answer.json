@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and 'next week' (Oct 21-27, 2024) fall after the data's last date, 2024-10-20",
+  "reason": "Next week's rides are not in the data yet, so this is a forecast compared against last week's actual count.",
+  "reading": "Rides started Mon 2024-10-21 to Sun 2024-10-27, compared with Mon 2024-10-14 to Sun 2024-10-20 (120,768 rides).",
+  "answer": "Probably yes (~65%). Last week (120,768) was dragged down by an unusually weak Tuesday (8,375 rides). A normal week at the current pace is ~125-140k, even with the seasonal decline.",
+  "value": true,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "prediction = estimated rides in Oct 21-27, 2024; probability = judged chance it exceeds last week's 120,768",
+  "tabpfn_calls": 0
+}

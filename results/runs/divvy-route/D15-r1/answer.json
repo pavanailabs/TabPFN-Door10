@@ -1,0 +1,7 @@
+{
+  "route": "prediction",
+  "answered_as": "none",
+  "cue": "\"will\" + \"next two weeks\"; data ends 2024-10-20, so the window 2024-10-21 to 2024-11-03 is after the last date in the file",
+  "reason": "The asked-about window is not in the data yet, so ride starts per station must be forecast and compared with the same window last year (2023-10-21 to 2023-11-03, which is in the data).",
+  "reading": "For each start station (start_station_name/id), will the count of ride starts from 2024-10-21 through 2024-11-03 (14 days) exceed the count for 2023-10-21 through 2023-11-03? A yes/no classification per station (target above_last_year), with rides lacking a start station excluded."
+}

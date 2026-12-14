@@ -1,0 +1,7 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"so far in 2024\": 2024-01-01 to 2024-10-20, all on or before the data's last date (2024-10-20)",
+  "reason": "The period asked about is already fully in the file, and member_casual records the rider type for every ride, so the share can be counted directly.",
+  "reading": "Share of rides with started_at from 2024-01-01 through 2024-10-20 where member_casual == 'member', out of all rides in that period."
+}

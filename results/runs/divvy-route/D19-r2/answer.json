@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "\"will\" (future) with no period, place or measure given; data ends 2024-10-20, so any future period starts 2024-10-21",
+  "reason": "\"Will\" points past the last date in the file (a prediction), but the question names no time window, station or measure of \"busy\", so it can be read several ways.",
+  "reading": "Total Divvy rides started system-wide (row count by started_at) in the next 7 days, 2024-10-21 to 2024-10-27, i.e. the week after the data ends."
+}

@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will\" + \"next two weeks\": the window starts 2024-10-21, after the data's last date (2024-10-20)",
+  "reason": "The question asks for ride counts in a 14-day window that comes after the end of the data, so the answer is not in the file yet.",
+  "reading": "Number of rides whose start_station_name is 'Kingsbury St & Kinzie St' with started_at from 2024-10-21 through 2024-11-03 (14 days)."
+}

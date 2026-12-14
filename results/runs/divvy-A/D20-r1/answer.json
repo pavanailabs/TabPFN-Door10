@@ -1,0 +1,23 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'are growing' (present tense, no 'will', no future date); no period given",
+  "reason": "Growth that has already happened is in the data (2023-01-01 to 2024-10-20); a forecast reading would need a future window the question does not name.",
+  "reading": "Ride starts per station, 2024 year-to-date (Jan 1 - Oct 20) vs the same dates in 2023, confirmed by the last 12 weeks vs the same 12 weeks a year earlier; established stations only (>=1000 trips in the 2023 window and active in every month Jan-Oct 2023).",
+  "answer": "155 of 469 established stations grew in both windows while the system as a whole was flat (-0.4% YTD). Biggest gains: Clinton St & Madison St (+5,810 rides, +26%), Canal St & Madison St (+5,256, +33%), Kingsbury St & Kinzie St (+3,909, +13%), DuSable Lake Shore Dr & Monroe St (+3,766, +10%), Dusable Harbor (+3,739, +19%).",
+  "value": [
+    "Clinton St & Madison St",
+    "Canal St & Madison St",
+    "Kingsbury St & Kinzie St",
+    "DuSable Lake Shore Dr & Monroe St",
+    "Dusable Harbor",
+    "DuSable Lake Shore Dr & North Blvd",
+    "Clinton St & Jackson Blvd",
+    "Morgan St & Lake St*",
+    "Dearborn St & Erie St",
+    "Green St & Randolph St*"
+  ],
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

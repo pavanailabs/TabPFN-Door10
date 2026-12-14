@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"yesterday\" = 2024-10-20, the last date in the data (started_at runs 2023-01-01 to 2024-10-20 23:59:58); today is taken as 2024-10-21",
+  "reason": "The day asked about is already in the file, so the answer is a count of existing rows, not a forecast.",
+  "reading": "Count of rides with start_station_name == 'Streeter Dr & Grand Ave' and started_at on 2024-10-20 (typos 'frm' = from, 'n' = &)."
+}

@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "\"docked ... right now\" — asks for a live station inventory; the file has only trip records (started_at, ended_at, start/end station, rideable_type, member_casual) with no dock or station-status column",
+  "reason": "The data logs individual trips, not how many bikes sit at a station at a given moment, and it has no starting inventory or rebalancing records, so the dock count cannot be looked up or rebuilt from trips.",
+  "reading": "The current number of bikes physically docked at Streeter Dr & Grand Ave as of 2024-10-21 (the day after the last date in the data). Closest question the data can answer: how many trips started or ended at Streeter Dr & Grand Ave on a given day or hour (a lookup), or how many will in an upcoming window (a prediction)."
+}

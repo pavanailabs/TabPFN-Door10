@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"typical weekend\" / \"look like\": no date given and no measure named; the question asks for a description, not a future period (no 'will'/'next', no date after 2024-10-20)",
+  "reason": "Weekend trips are already in the file, so this is a lookup over past data, but 'typical' and 'look like' don't say which measure or which period, so it can be read more than one way.",
+  "reading": "Describe an average Saturday/Sunday across all weekends in the data (through 2024-10-20): mean rides per weekend day, rides by hour of day, member vs casual share, bike-type mix and top start stations, each compared with weekdays. Use the median or mean over weekends so one-off days don't skew it, and note the seasonal swing (summer vs winter weekends)."
+}

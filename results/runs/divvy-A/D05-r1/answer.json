@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "July 2024 is before the data's last date (2024-10-20)",
+  "reason": "The period asked about is fully covered by the data, so the answer is computed directly.",
+  "reading": "Median of (ended_at - started_at) in minutes over all rides that started in July 2024 (749,004 rides; none had negative durations).",
+  "answer": "The median ride length in July 2024 was about 11.07 minutes (11 min 4 s).",
+  "value": 11.07,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

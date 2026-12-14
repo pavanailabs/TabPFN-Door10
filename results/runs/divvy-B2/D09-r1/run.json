@@ -1,0 +1,16 @@
+{
+ "question": "How many rides will members take over the next two weeks?",
+ "arm": "B2",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 96.4,
+ "turns": 13,
+ "claude_cost_usd": 0.2931116,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/divvy-B2/D09-r1"
+}

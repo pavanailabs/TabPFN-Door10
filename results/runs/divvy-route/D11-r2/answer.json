@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will\" + \"over the next two weeks\"; data ends 2024-10-20, so the window is 2024-10-21 to 2024-11-03, after the last date in the file",
+  "reason": "The question asks for ride counts in a 14-day window that begins after the data ends, so the answer is not in the file yet.",
+  "reading": "Number of rides with start_station_name = 'Kingsbury St & Kinzie St' whose started_at falls between 2024-10-21 and 2024-11-03 (14 days), counted as rows.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

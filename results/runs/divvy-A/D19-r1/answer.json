@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "'will' with no period or place named; data ends 2024-10-20",
+  "reason": "'Will' points to a future period, but the question names no window, place or measure, so I picked the most useful reading: total rides across the whole system over the next 7 days.",
+  "reading": "Total Divvy rides (trip starts, all stations, all bike types) from 2024-10-21 to 2024-10-27, the week after the last date in the data.",
+  "answer": "About 120,000 rides in the week of Oct 21-27, 2024 (TabPFN: 120,450), roughly as many as last week (120,768) and a bit more than the same week last year (110,044). The simple 'recent pace' rule did better in the backtest and gives 153,466. The tool's 80% range (137k-297k) is not reliable.",
+  "value": 120450,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "number of rides started system-wide from 2024-10-21 to 2024-10-27",
+  "tabpfn_calls": 2
+}

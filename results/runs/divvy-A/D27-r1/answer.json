@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will ... end up with'; the data ends 2024-10-20, so Oct 21-31 (11 days) is not in the file yet",
+  "reason": "October is only 20/31 days in the data, so the month total needs the observed Oct 1-20 count plus a forecast of the remaining 11 days.",
+  "reading": "Total rides started in October 2024 = observed rides Oct 1-20 (418,380) + forecast rides Oct 21-31.",
+  "answer": "About 643,000 rides (418,380 already counted + ~224,000 forecast for Oct 21-31). The simple 'recent pace' rule, which beat TabPFN in the backtest, gives ~660,000.",
+  "value": 642771,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast number of rides started 2024-10-21 to 2024-10-31 (add 418,380 observed Oct 1-20 rides for the month total)",
+  "tabpfn_calls": 2
+}

@@ -1,0 +1,16 @@
+{
+ "question": "How many rides will there be in total from 21 October to 3 November 2024?",
+ "arm": "B2",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 95.2,
+ "turns": 12,
+ "claude_cost_usd": 0.2950816,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/divvy-B2/D08-r1"
+}

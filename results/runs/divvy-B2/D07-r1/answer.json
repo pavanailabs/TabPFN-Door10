@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will start next week' and the window 21-27 Oct 2024 is after the last date in the data (2024-10-20)",
+  "reason": "The week asked about is not in the file yet, so the ride count has to be forecast.",
+  "reading": "Total number of Divvy rides (all rider and bike types) with started_at between 2024-10-21 and 2024-10-27 inclusive.",
+  "answer": "About 111,500 rides (80% range roughly 99,500 to 152,800).",
+  "value": 111495,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "number of rides started in the 7-day window 2024-10-21 to 2024-10-27",
+  "tabpfn_calls": 0
+}

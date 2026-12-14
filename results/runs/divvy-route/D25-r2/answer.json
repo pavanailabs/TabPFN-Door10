@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "\"which riders\" + \"cancel their membership\": the file has no rider ID and no membership or cancellation column",
+  "reason": "Each row is an anonymous trip with only a member/casual flag, so there is no rider to follow over time and no cancellation event to learn from or predict.",
+  "reading": "Predict, for each member rider, whether they will cancel in the month after 2024-10-20 (2024-10-21 to 2024-11-20). The data can't support this. The closest question it can answer is how many member trips there will be next month (a prediction) or how member trips have trended month by month (a lookup)."
+}

@@ -1,0 +1,19 @@
+{
+ "question": "Which stations will get more ride starts over the next two weeks than in the same two weeks last year?",
+ "arm": "B1",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 105.6,
+ "turns": 19,
+ "claude_cost_usd": 0.44571740000000004,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [
+  "/tmp/agg.py",
+  "/tmp/daily.pkl"
+ ],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/divvy-B1/D15-r1"
+}

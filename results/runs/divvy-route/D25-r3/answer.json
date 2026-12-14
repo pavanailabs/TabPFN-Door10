@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "'which riders' and 'cancel their membership': the file has no rider ID and no membership or cancellation column. Each row is one anonymous ride, and member_casual only labels the ride's user type.",
+  "reason": "Riders can't be told apart and cancellations aren't recorded, so there is nothing per rider to learn churn from or to rank, even though 'next month' (after 2024-10-20) would otherwise point to a prediction.",
+  "reading": "Name the individual members likely to cancel in Nov 2024 (2024-10-21 to 2024-11-20). Closest question the data can answer: forecast how many member rides (or what share of rides by members) there will be next month. Not answered here.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

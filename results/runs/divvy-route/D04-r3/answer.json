@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"August 2024\" is before the data's last date (2024-10-20), and \"how many rides were taken\" is past tense; rideable_type has an 'electric_bike' value",
+  "reason": "August 2024 is fully covered by the file, so the answer is a count of existing rows, not a forecast.",
+  "reading": "Count rows where rideable_type == 'electric_bike' and started_at falls in 2024-08-01 to 2024-08-31 (one row = one ride). Electric scooters are not included."
+}

@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"August 2024\" falls before the data's last date (2024-10-20); \"how many rides\" is a count; rideable_type has an 'electric_bike' category",
+  "reason": "August 2024 is fully covered by the file, so the count of electric-bike rides is already in the data.",
+  "reading": "Count rows where rideable_type == 'electric_bike' and started_at falls between 2024-08-01 and 2024-08-31 inclusive (excludes electric_scooter)."
+}

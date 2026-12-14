@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will\" and \"next two weeks\"; data ends 2024-10-20, window is 2024-10-21 to 2024-11-03",
+  "reason": "The two weeks asked about come after the last date in the file, so the rides are not in the data yet.",
+  "reading": "Count of rides with member_casual = 'member' starting 2024-10-21 through 2024-11-03 (14 days), all bike types and stations.",
+  "answer": "About 153,000 member rides (80% range roughly 144,000 to 187,000) from Oct 21 to Nov 3, 2024.",
+  "value": 152733,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "number of member rides started in the 14-day window 2024-10-21 to 2024-11-03",
+  "tabpfn_calls": 0
+}

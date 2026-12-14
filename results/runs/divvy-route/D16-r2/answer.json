@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will have\" + \"next week\": the data ends 2024-10-20, so next week (2024-10-21 to 2024-10-27) is after the last date in the file",
+  "reason": "The question asks about ride starts in a 7-day window that the data does not cover yet, so it needs a forecast, not a lookup.",
+  "reading": "For each start station (start_station_id), predict whether it will have any ride starts (count of rides > 0) from 2024-10-21 to 2024-10-27; answer with the stations whose predicted probability of any start is low. In a framing spec: entity = start_station_id, measure = ride count, predict_from = 2024-10-21, horizon_days = 7, target = any (classification), backtest = true."
+}

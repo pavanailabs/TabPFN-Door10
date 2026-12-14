@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"last week\" and \"had\" (past tense); data runs to 2024-10-20, so today = 2024-10-21 and last week (2024-10-14 to 2024-10-20) is fully inside the file",
+  "reason": "The ride starts for last week are already in the data, so the answer is a count of rows by start_station_name over that week, not a forecast.",
+  "reading": "Count rides by start_station_name where started_at falls in the last full week, Mon 2024-10-14 to Sun 2024-10-20 inclusive, ignoring rides with no start station, and return the station with the highest count."
+}

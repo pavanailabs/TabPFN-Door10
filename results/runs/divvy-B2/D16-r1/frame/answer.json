@@ -1,0 +1,208 @@
+{
+ "task": "classification",
+ "entity": "start_station_name",
+ "scale": "none",
+ "predict_window": [
+  "2024-10-21",
+  "2024-10-27"
+ ],
+ "target": {
+  "type": "any"
+ },
+ "rows_predicted": 1614,
+ "backtest": {
+  "origins": [
+   "2024-10-14"
+  ],
+  "rows": 1624,
+  "auc": 0.9533,
+  "accuracy_at_0.5": 0.882,
+  "brier": 0.0856,
+  "predicted_positives": 1088.2,
+  "actual_positives": 1030
+ },
+ "expected_positives": 1037.7,
+ "top": [
+  {
+   "start_station_name": "Halsted St & Fulton St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 349.0,
+   "sum_last_28d": 2445.0
+  },
+  {
+   "start_station_name": "Blackstone Ave & 59th St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 390.0,
+   "sum_last_28d": 1661.0
+  },
+  {
+   "start_station_name": "Lincoln Ave & Fullerton Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 438.0,
+   "sum_last_28d": 1906.0
+  },
+  {
+   "start_station_name": "Ellis Ave & 60th St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 799.0,
+   "sum_last_28d": 3489.0
+  },
+  {
+   "start_station_name": "Damen Ave & Pierce Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 353.0,
+   "sum_last_28d": 2057.0
+  },
+  {
+   "start_station_name": "Dearborn Pkwy & Delaware Pl",
+   "probability": 1.0,
+   "sum_same_window_last_year": 421.0,
+   "sum_last_28d": 2478.0
+  },
+  {
+   "start_station_name": "Dearborn St & Erie St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 459.0,
+   "sum_last_28d": 2728.0
+  },
+  {
+   "start_station_name": "Dearborn St & Monroe St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 377.0,
+   "sum_last_28d": 1844.0
+  },
+  {
+   "start_station_name": "Desplaines St & Kinzie St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 479.0,
+   "sum_last_28d": 2379.0
+  },
+  {
+   "start_station_name": "DuSable Lake Shore Dr & Monroe St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 448.0,
+   "sum_last_28d": 4667.0
+  },
+  {
+   "start_station_name": "DuSable Lake Shore Dr & North Blvd",
+   "probability": 1.0,
+   "sum_same_window_last_year": 289.0,
+   "sum_last_28d": 2717.0
+  },
+  {
+   "start_station_name": "Dusable Harbor",
+   "probability": 1.0,
+   "sum_same_window_last_year": 310.0,
+   "sum_last_28d": 2545.0
+  },
+  {
+   "start_station_name": "Pine Grove Ave & Waveland Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 372.0,
+   "sum_last_28d": 1693.0
+  },
+  {
+   "start_station_name": "Ellis Ave & 55th St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 564.0,
+   "sum_last_28d": 2816.0
+  },
+  {
+   "start_station_name": "Sheridan Rd & Irving Park Rd",
+   "probability": 1.0,
+   "sum_same_window_last_year": 400.0,
+   "sum_last_28d": 1591.0
+  },
+  {
+   "start_station_name": "Peoria St & Jackson Blvd",
+   "probability": 1.0,
+   "sum_same_window_last_year": 354.0,
+   "sum_last_28d": 1999.0
+  },
+  {
+   "start_station_name": "Shedd Aquarium",
+   "probability": 1.0,
+   "sum_same_window_last_year": 316.0,
+   "sum_last_28d": 2602.0
+  },
+  {
+   "start_station_name": "Orleans St & Merchandise Mart Plaza",
+   "probability": 1.0,
+   "sum_same_window_last_year": 408.0,
+   "sum_last_28d": 2279.0
+  },
+  {
+   "start_station_name": "Broadway & Waveland Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 381.0,
+   "sum_last_28d": 1973.0
+  },
+  {
+   "start_station_name": "Broadway & Cornelia Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 361.0,
+   "sum_last_28d": 1918.0
+  },
+  {
+   "start_station_name": "Broadway & Barry Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 541.0,
+   "sum_last_28d": 2316.0
+  },
+  {
+   "start_station_name": "Franklin St & Monroe St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 393.0,
+   "sum_last_28d": 1382.0
+  },
+  {
+   "start_station_name": "Green St & Madison St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 370.0,
+   "sum_last_28d": 2160.0
+  },
+  {
+   "start_station_name": "Sheffield Ave & Webster Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 376.0,
+   "sum_last_28d": 1480.0
+  },
+  {
+   "start_station_name": "Sheffield Ave & Waveland Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 394.0,
+   "sum_last_28d": 1396.0
+  },
+  {
+   "start_station_name": "New St & Illinois St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 328.0,
+   "sum_last_28d": 2267.0
+  },
+  {
+   "start_station_name": "Wilton Ave & Belmont Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 551.0,
+   "sum_last_28d": 2434.0
+  },
+  {
+   "start_station_name": "Calumet Ave & 33rd St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 373.0,
+   "sum_last_28d": 1342.0
+  },
+  {
+   "start_station_name": "Wells St & Huron St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 531.0,
+   "sum_last_28d": 2665.0
+  },
+  {
+   "start_station_name": "Daley Center Plaza",
+   "probability": 1.0,
+   "sum_same_window_last_year": 378.0,
+   "sum_last_28d": 2190.0
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

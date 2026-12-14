@@ -1,0 +1,148 @@
+{
+ "task": "classification",
+ "entity": "start_station_name",
+ "scale": "none",
+ "predict_window": [
+  "2024-10-21",
+  "2024-11-03"
+ ],
+ "target": {
+  "type": "above_last_year"
+ },
+ "rows_predicted": 1755,
+ "backtest": {
+  "origins": [
+   "2024-09-23"
+  ],
+  "rows": 1739,
+  "auc": 0.867,
+  "accuracy_at_0.5": 0.768,
+  "brier": 0.1508,
+  "predicted_positives": 795.1,
+  "actual_positives": 697
+ },
+ "expected_positives": 733.4,
+ "top": [
+  {
+   "start_station_name": "Kilbourn Ave & Belden Ave",
+   "probability": 0.979,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 68.0
+  },
+  {
+   "start_station_name": "Leavitt St/North Ave",
+   "probability": 0.976,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 284.0
+  },
+  {
+   "start_station_name": "Noble St & Milwaukee Ave",
+   "probability": 0.974,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 824.0
+  },
+  {
+   "start_station_name": "Central Park Ave & Ardmore Ave",
+   "probability": 0.973,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 50.0
+  },
+  {
+   "start_station_name": "Kostner Ave & Belmont Ave",
+   "probability": 0.972,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 20.0
+  },
+  {
+   "start_station_name": "Loomis St & 89th St",
+   "probability": 0.968,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 27.0
+  },
+  {
+   "start_station_name": "Midway Orange Line",
+   "probability": 0.968,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 54.0
+  },
+  {
+   "start_station_name": "Fairfield Ave & Pratt Blvd",
+   "probability": 0.965,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 44.0
+  },
+  {
+   "start_station_name": "Shabbona Park",
+   "probability": 0.964,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 26.0
+  },
+  {
+   "start_station_name": "Wells St & Randolph St",
+   "probability": 0.964,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1374.0
+  },
+  {
+   "start_station_name": "Sacramento Blvd & Fulton Ave",
+   "probability": 0.962,
+   "sum_same_window_last_year": 4.0,
+   "sum_last_28d": 50.0
+  },
+  {
+   "start_station_name": "Milwaukee Ave & Agatite Ave",
+   "probability": 0.954,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 49.0
+  },
+  {
+   "start_station_name": "Kildare Ave & North Ave",
+   "probability": 0.954,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 22.0
+  },
+  {
+   "start_station_name": "Sacramento Ave & Pratt Blvd",
+   "probability": 0.953,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 19.0
+  },
+  {
+   "start_station_name": "Sayre Ave & Diversey Ave",
+   "probability": 0.952,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 34.0
+  },
+  {
+   "start_station_name": "Kedzie Ave & 60th St",
+   "probability": 0.951,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 20.0
+  },
+  {
+   "start_station_name": "Mango Ave & Diversey Ave",
+   "probability": 0.951,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 18.0
+  },
+  {
+   "start_station_name": "Lockwood Ave & Grand Ave",
+   "probability": 0.951,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 32.0
+  },
+  {
+   "start_station_name": "Kedzie Ave & 54th Pl",
+   "probability": 0.95,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 19.0
+  },
+  {
+   "start_station_name": "Kilbourn Ave & Diversey Ave",
+   "probability": 0.95,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 68.0
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

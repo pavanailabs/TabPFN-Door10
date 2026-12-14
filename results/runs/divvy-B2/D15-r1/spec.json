@@ -1,0 +1,4 @@
+{"data": "divvy_to_2024-10-20.csv", "time_col": "started_at", "entity": "start_station_name",
+ "measure": {"agg": "count"}, "horizon_days": 14, "predict_from": "2024-10-21",
+ "target": {"type": "above_last_year"}, "distinct_cols": ["end_station_name"],
+ "backtest": true}

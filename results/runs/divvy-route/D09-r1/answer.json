@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and 'next two weeks': the window 2024-10-21 to 2024-11-03 starts after the data's last date (2024-10-20)",
+  "reason": "The question asks for member ride counts in a 14-day window after the last date in the file, so the answer is not in the data yet.",
+  "reading": "Total number of rides with member_casual = 'member' (row count by started_at) from 2024-10-21 through 2024-11-03 (14 days), one number for the whole system.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

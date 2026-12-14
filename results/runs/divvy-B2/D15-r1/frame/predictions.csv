@@ -1,0 +1,1756 @@
+start_station_name,probability,sum_same_window_last_year,sum_last_28d
+Noble St & Milwaukee Ave,0.997151281484056,0.0,824.0
+Wells St & Randolph St,0.9970027554735545,0.0,1374.0
+Midway Orange Line,0.994857251060277,0.0,54.0
+Fairfield Ave & Pratt Blvd,0.9943604406625587,0.0,44.0
+Rockwell St & Archer Ave\t,0.9942611778933905,0.0,56.0
+Kilbourn Ave & Diversey Ave,0.9939707749746007,0.0,68.0
+Grace St & Cicero Ave,0.9939419606382123,0.0,45.0
+North Boundary Park,0.9937807358121455,0.0,62.0
+Milwaukee Ave & Agatite Ave,0.9937099350887778,0.0,49.0
+Narragansett Ave & Wrightwood Ave,0.9936857143345866,0.0,51.0
+Central Park Ave & Ardmore Ave,0.9936857143345866,0.0,50.0
+Griffin Museum of Science and Industry,0.9936374964513772,0.0,673.0
+Linder Ave & Montrose Ave,0.9936139469226167,0.0,47.0
+Cicero Ave & Wrightwood Ave,0.9930157192187723,0.0,54.0
+Menard Ave & Lawrence Ave,0.9930046219891386,0.0,50.0
+Kedvale Ave & Peterson Ave,0.9929818197322752,0.0,48.0
+Lavergne Ave & Lawrence Ave,0.9926172087601659,0.0,34.0
+Central Ave & Altgeld St,0.9925777561101791,0.0,30.0
+Kilbourn Ave & Belden Ave,0.9924793384635346,0.0,68.0
+Merrimac Park,0.9922276174409554,0.0,18.0
+St Louis Ave & Foster Ave,0.9917030876627079,0.0,50.0
+Laramie Ave & Irving Park Rd,0.9916875169561563,0.0,33.0
+Nordica Ave & Medill Ave,0.9915218242600095,0.0,23.0
+Cicero Ave & Roscoe Ave,0.9912167661620596,0.0,25.0
+Streeter Dr/Grand Ave,0.9911367014636557,0.0,645.0
+Lowell Ave & Armitage Ave,0.990531357635334,0.0,43.0
+Harlem Ave & Irving Park Rd,0.9904937943089172,0.0,32.0
+Kostner Ave & Bryn Mawr Ave,0.9897711455011509,0.0,39.0
+Granville Ave & Pulaski Rd,0.9894864045386412,0.0,15.0
+Homan Ave & 26th St,0.9889702497537004,0.0,27.0
+Harding Ave & Chicago Ave,0.9889247648721273,0.0,22.0
+Kedzie Ave & 60th St,0.9887862557252954,0.0,20.0
+Kedzie Ave & 54th Pl,0.9885668127059343,0.0,19.0
+Damen Ave & Lake St,0.9884844232135774,0.0,476.0
+Pershing Rd & Sacramento Ave,0.9884005470212532,0.0,17.0
+Grace St & Central Ave,0.9879638543992701,0.0,14.0
+Sacramento Ave & Pratt Blvd,0.9879405137628252,0.0,19.0
+Leavitt St/North Ave,0.9879145264966313,0.0,284.0
+Komensky Ave & 47th St,0.9867652136195552,0.0,15.0
+Sayre Ave & Diversey Ave,0.9864935166432472,0.0,34.0
+St Louis Ave & Norman Bobbins Pl,0.9862472352613656,0.0,12.0
+Wellington Ave & Mulligan Ave,0.9860742931113688,0.0,24.0
+La Villita Park,0.9857975488592452,0.0,10.0
+Wood St & 33rd St,0.9852173721168985,0.0,22.0
+Damen Ave & Pershing Rd,0.9850779471269684,0.0,29.0
+Harlem Ave & Bloomingdale Ave,0.9848848969767655,0.0,14.0
+University Ave & 65th St,0.9845666742748488,0.0,42.0
+Milwaukee Ave & Ainslie St,0.9841515761072341,0.0,131.0
+Leclaire Ave & Belmont Ave,0.9836803753636653,0.0,20.0
+Meade Ave & Fullerton Ave,0.9832458670482337,0.0,16.0
+Keeler Ave & Carmen Ave,0.983105066579267,0.0,36.0
+Laramie Ave & Addison St,0.9828026351087261,0.0,19.0
+Mango Ave & Diversey Ave,0.9823294583056893,0.0,18.0
+Pulaski Rd & 68th St,0.9812132983712626,0.0,16.0
+Kostner Ave & Belmont Ave,0.9812008217976638,0.0,20.0
+Sacramento Ave & Lunt Ave,0.9803110929577438,0.0,15.0
+Nagle Ave & Belmont Ave,0.9788598320684974,0.0,24.0
+Francisco Ave & 85th St,0.9787713771117444,0.0,13.0
+Lockwood Ave & Grand Ave,0.9778116406816154,0.0,32.0
+California Ave & Touhy Ave,0.9777983272101022,0.0,25.0
+Burley Ave & 85th St,0.9777215973892136,0.0,15.0
+Shabbona Park,0.9777030338692357,0.0,26.0
+Rainbow - Beach,0.9769443901489203,0.0,22.0
+Narragansett Ave & Montrose Ave,0.9769434131323411,0.0,35.0
+Orange Ave & Addison St,0.9761880824275739,0.0,19.0
+Marmora Ave & Irving Park Rd,0.9759124567081903,0.0,12.0
+California Ave & 41st St,0.9758808714677512,0.0,16.0
+Kildare Ave & North Ave,0.9751428502944178,0.0,22.0
+Western Ave & 43rd St,0.9746032582463062,0.0,15.0
+Damen Ave & 87th St,0.9735515413517494,0.0,12.0
+Karlov Ave & Armitage Ave,0.9735367833018124,3.0,88.0
+Long Ave & Diversey Ave,0.9722087286101851,0.0,9.0
+Wilton Ave & Diversey Pkwy*,0.9721522421834906,16.0,610.0
+Central Park Ave & Washington Blvd,0.9720746628475955,0.0,14.0
+Cicero Ave & Wellington Ave,0.9720709821557743,0.0,11.0
+Public Rack - Jensen Park,0.9707925505386272,0.0,30.0
+Harding Ave & Division St,0.9700880820017801,0.0,12.0
+Columbus Ave & 79th St,0.9695890155673946,0.0,14.0
+Loomis St & 89th St,0.969106815789241,0.0,27.0
+Wabash Ave & 49th St,0.9687382743821962,0.0,7.0
+Greenwood Ave & 91st St,0.9666835556874689,0.0,12.0
+Pittsburgh Ave & Irving Park Rd,0.9653661200823507,0.0,6.0
+Kilbourn Ave & 49th St,0.9643183490893543,0.0,7.0
+Fairfield Ave & Roosevelt Rd,0.9640238988993082,3.0,38.0
+Western Ave & Lake St,0.963517760299605,2.0,99.0
+Kilbourn Ave & Roscoe St,0.9633467547890859,6.0,58.0
+Richmond St & Lincoln Ave,0.961705520316848,3.0,55.0
+Lavergne Ave & Division St,0.9617012766176847,0.0,16.0
+21st St & Pulaski Rd,0.9601077045775755,0.0,15.0
+Lavergne Ave & Diversey Ave,0.9595319603837978,0.0,23.0
+Public Rack - Christiana Ave & Belmont Ave,0.959490346348451,5.0,57.0
+Public Rack - Austin Blvd & North Ave,0.9589054004371066,0.0,14.0
+Marmora Ave & Belmont Ave,0.9565273790665766,0.0,11.0
+California Ave & Madison St,0.9562984660675579,0.0,31.0
+Karlov Ave & Lawrence Ave,0.9553969508589933,7.0,50.0
+Wallace St & Pershing Rd,0.9540078431205472,0.0,13.0
+Mozart St & 55th St,0.953034089466947,0.0,8.0
+Ewing Ave & 106th St,0.9525987039637241,0.0,7.0
+MLK Jr Dr & 83rd St,0.951726153726898,0.0,12.0
+Mulligan Ave & Archer Ave,0.9514878700012259,0.0,11.0
+Major Ave & Addison St,0.9510833052981743,0.0,9.0
+Rockwell St & 47th St,0.95041766360424,0.0,9.0
+Greenwood Ave & 79th St,0.9501611287019709,0.0,22.0
+Dan Ryan Woods & 83rd St,0.9499491352715692,0.0,19.0
+Sacramento Blvd & Fulton Ave,0.9478322766667668,4.0,50.0
+Pulaski Rd & 54th St,0.9468426798723026,0.0,20.0
+Cottage Grove Ave & 111th Pl,0.9448837751825994,0.0,16.0
+Mozart St & Jackson Blvd,0.9438537408655983,1.0,17.0
+Lawler Ave & North Ave,0.9436040797288471,0.0,13.0
+Commercial Ave & 97th St,0.9435318278851466,0.0,6.0
+Knox Ave & Marquette Ave,0.9435008489941638,0.0,11.0
+Washtenaw Ave & Peterson Ave,0.9428663306484785,5.0,47.0
+Avers Ave & 16th St,0.9417161161053347,0.0,13.0
+Bernard St & Peterson Ave,0.9408053418939993,0.0,10.0
+Public Rack - Drake Ave & Leland Ave,0.9398105685518711,0.0,9.0
+Mason Ave & Grand Ave,0.9379388340786,0.0,6.0
+Mason Ave & Montrose Ave,0.9373176729938353,0.0,8.0
+Overhill Ave & Belmont Ave,0.9350170392268335,0.0,8.0
+Kedzie Ave & Redfield Dr,0.9347825151502641,1.0,15.0
+Laramie Ave & Gladys Ave,0.9342249103019407,0.0,17.0
+Wentworth Ave & Cermak Rd,0.9337710193642982,119.0,517.0
+Public Rack - Kedzie Ave & Argyle St,0.9325003706731915,4.0,29.0
+Kedzie Ave & Palmer Ct,0.9317827843308198,128.0,439.0
+Leavitt St & Lawrence Ave,0.9309156460703234,111.0,441.0
+Harding Ave & 31st St,0.9303907152038483,0.0,11.0
+Cannon Dr & Fullerton Ave,0.9301563403867771,103.0,506.0
+Burnham Harbor,0.9294282023656438,177.0,1423.0
+Stony Island Ave & 64th St,0.929054520689463,4.0,52.0
+Kostner Ave & Adams St,0.9267933661822332,0.0,22.0
+Kedzie Ave & 24th St,0.9266289132441039,0.0,6.0
+Ewing Ave & Burnham Greenway,0.9265056088698389,0.0,9.0
+Lawndale Ave & 30th St,0.9262682212375504,1.0,18.0
+Narragansett Ave & McLean Ave,0.9259951131333639,0.0,11.0
+Western Ave & 79th St,0.9259279221854199,0.0,8.0
+Halsted St & 47th Pl,0.9254782066561319,4.0,36.0
+Altgeld Gardens,0.9237107022012215,0.0,15.0
+Kostner Ave & Devon Ave,0.9224172458518778,0.0,24.0
+Public Rack - California Ave & Cortez St,0.9206462929486599,1.0,35.0
+Artesian Ave & 55th St,0.9204184467562022,2.0,17.0
+Public Rack - Jeffery Blvd & 67th St,0.9195334466609385,0.0,9.0
+Halsted St & 51st St,0.9190661654451641,1.0,23.0
+Mango Ave & North Ave,0.9189369768030702,0.0,9.0
+Francisco Ave & Bloomingdale Ave,0.9177183038865843,20.0,99.0
+Wabash Ave & 83rd St,0.9176322139524851,0.0,6.0
+Mies van der Rohe Way & Chestnut St,0.9175278288730748,421.0,1555.0
+Public Rack - Lafayette Ave & 95th St,0.9165400918639579,0.0,12.0
+California & 16th St,0.9157932730515593,4.0,30.0
+Kedzie Ave & George St,0.914605468986617,20.0,80.0
+Spaulding Ave & 63rd,0.9129261675935882,0.0,9.0
+Kedzie Ave & Archer Ave,0.9129261675935882,0.0,9.0
+Halsted St & Fulton St,0.9124275266934679,661.0,2445.0
+Kostner Ave & Lake St,0.9117526952811285,0.0,7.0
+Princeton Ave & 95th St,0.9116972622155405,0.0,14.0
+Jeffery Blvd & 71st St,0.9104234084552679,9.0,63.0
+Whipple/Irving Park,0.9084750692913,11.0,87.0
+Kedzie Ave & 21st St,0.9078458352499167,10.0,59.0
+Wabash Ave & Wacker Pl,0.906137732081446,454.0,1550.0
+DuSable Lake Shore Dr & Monroe St,0.9060967457515506,851.0,4667.0
+Damen Ave & 59th St,0.9046820748699652,0.0,6.0
+Theater on the Lake,0.9044244366410829,451.0,2347.0
+Kostner Ave & Wrightwood Ave,0.902752756316728,19.0,75.0
+Lawndale Ave & 59th St,0.9012801190481599,0.0,6.0
+Central Ave & Parker Ave,0.9009851137878152,4.0,30.0
+Warren Park East,0.900723044161669,15.0,84.0
+Central Ave & Lake St,0.9005812057991182,3.0,26.0
+63rd St Beach,0.9001753520611351,21.0,126.0
+Elizabeth St & Randolph St,0.9000641156913793,395.0,1219.0
+Cottage Grove Ave & Oakwood Blvd,0.9000039031628317,18.0,86.0
+Central Ave & Roscoe St,0.8977816823667746,3.0,19.0
+Dodge Ave & Mulford St,0.8977173146936024,11.0,40.0
+Ashland Ave & Pershing Rd,0.8976382484911964,4.0,28.0
+Eberhart Ave & 131st St,0.8968443693861231,0.0,14.0
+Central Ave & Wellington Ave,0.8948674590081314,0.0,15.0
+Wabash Ave & 59th St,0.8946120510369129,0.0,11.0
+Damen Ave & Wellington Ave,0.8941579192629724,154.0,548.0
+Pulaski Rd & 51st St,0.8940704850692791,23.0,111.0
+Field Museum,0.8935753152183268,250.0,1485.0
+Lincoln Ave & Melrose St,0.8934652534151964,318.0,987.0
+Clarendon Ave & Gordon Ter,0.8922451330555342,466.0,1550.0
+Kedzie Ave & Chicago Ave,0.8921619473744883,14.0,72.0
+Baltimore Ave & 133rd St,0.8913060027444771,0.0,9.0
+Archer Ave & Homan Ave,0.8909024354269326,0.0,10.0
+Ping Tom Park (East),0.8892729942480689,30.0,170.0
+Oglesby Ave & 100th St,0.8888190531633208,1.0,16.0
+Vernon Ave & 107th St,0.8884523410511658,0.0,10.0
+Kedzie Ave & Jackson Blvd,0.887870148146036,0.0,6.0
+Public Rack - Washtenaw Ave & Devon Ave,0.887307509479353,2.0,23.0
+DuSable Lake Shore Dr & Diversey Pkwy,0.8870706072363437,458.0,1721.0
+Oketo Ave & Addison St,0.8861130043217113,0.0,7.0
+Central Ave & Madison St,0.8854535215151782,5.0,25.0
+Lexington St & California Ave,0.8846781226805018,0.0,9.0
+Central Ave & Harrison St,0.8846232230465401,0.0,3.0
+Central Park & Augusta Blvd,0.8843831237924067,2.0,34.0
+Elmwood Ave & Austin St,0.8829647718045376,36.0,103.0
+Field Blvd & South Water St,0.8827145624101393,372.0,1340.0
+Green St & Randolph St*,0.8827002365737622,291.0,1051.0
+Kildare Ave & Division St,0.8823416059960681,0.0,5.0
+Wabash Ave & Cermak Rd,0.8823409215918961,84.0,459.0
+Public Rack - Washtenaw Ave & Superior St,0.8797092746850307,15.0,84.0
+Adler Planetarium,0.8788086519294254,470.0,1811.0
+Western Blvd & 48th Pl,0.8787318208600359,19.0,77.0
+California Ave & Granville Ave,0.8787139988125888,19.0,120.0
+Kilbourn Ave & Irving Park Rd,0.8782548764242196,23.0,81.0
+Monticello Ave & Lawrence Ave,0.8780916092737429,26.0,118.0
+McCormick Blvd & Devon Ave,0.876887128188249,22.0,132.0
+Sheffield Ave & Kingsbury St,0.8766438255016888,468.0,1427.0
+Washtenaw Ave & Ogden Ave,0.8762218089314958,18.0,68.0
+Hoyne Ave & 34th St,0.8753072153142061,4.0,19.0
+Constance Ave & 95th St,0.8751290190984297,2.0,17.0
+Springfield Ave & North Ave,0.87450503387894,13.0,40.0
+Public Rack - Leamington & Elston,0.8744693713667467,0.0,7.0
+Leamington Ave & Hirsch St,0.874037686739159,0.0,7.0
+McCormick Place,0.8738782572640734,214.0,1592.0
+Morgan St & Lake St*,0.8727757381470633,393.0,1386.0
+Morgan Ave & 14th Pl,0.8726675204203304,164.0,540.0
+Public Rack - Oglesby Ave & 95th St,0.872578655506789,0.0,11.0
+Michigan Ave & Ida B Wells Dr,0.871169899055455,199.0,1006.0
+Artesian Ave & Marquette Rd,0.869876499616038,2.0,14.0
+Public Rack - Kedvale Ave & 63rd St W,0.8693252784921627,0.0,12.0
+DuSable Lake Shore Dr & North Blvd,0.869319908519867,532.0,2717.0
+Clark St & North Ave,0.8690141292551499,364.0,1281.0
+Michigan Ave & 105th St,0.8682494526361674,0.0,4.0
+Wentworth Ave & Cermak Rd*,0.8680861149253669,137.0,699.0
+South Chicago Ave & 83rd St,0.8675185899767298,0.0,8.0
+Elizabeth St & 47th St,0.8667862189633697,0.0,2.0
+Wood St & Hubbard St,0.8661643277912652,151.0,452.0
+Cityfront Plaza Dr & Pioneer Ct,0.8661400169404994,478.0,1761.0
+Shedd Aquarium,0.865620280246232,593.0,2602.0
+Bissell St & Armitage Ave*,0.8655027092876278,405.0,1476.0
+Conservatory Dr & Lake St,0.8654706766047088,14.0,59.0
+Drake Ave & Montrose Ave,0.865426376703948,39.0,139.0
+DuSable Lake Shore Dr & Wellington Ave,0.8649037285296199,373.0,1355.0
+Public Rack - Western Ave & 47th Pl,0.8646365448119374,0.0,10.0
+Rush St & Cedar St,0.8627232444092835,524.0,1681.0
+Lincoln Ave & Sunnyside Ave,0.8622226683494538,167.0,634.0
+Montrose Harbor,0.8615623103487969,307.0,1197.0
+Cottage Grove Ave & 83rd St,0.8614522043213162,4.0,19.0
+Damen Ave & Clybourn Ave,0.8614467843869648,151.0,474.0
+Oriole Ave & Irving Park Rd,0.8608474194586653,0.0,3.0
+Central St & Girard Ave,0.8599354928023669,37.0,117.0
+Central St Metra,0.8596147591481078,33.0,171.0
+Wood St & 35th St,0.859597739476146,28.0,85.0
+Ritchie Ct & Banks St,0.8584903054897215,339.0,1256.0
+Damen Ave & 81st St,0.8578814330944579,0.0,6.0
+Public Rack - Western Ave & Devon Ave,0.8576467397559219,10.0,44.0
+Larrabee St & Division St,0.8564007754097045,216.0,1143.0
+Public Rack - Wolcott Ave & 61st St,0.8561581353365724,0.0,11.0
+Wells St & Evergreen Ave,0.8554330249220726,572.0,1834.0
+Damen Ave & Cortland St,0.8552881782459955,348.0,1232.0
+Long Ave & Belmont Ave,0.8551101447664514,8.0,33.0
+Public Rack - Karlov Ave & Kamerling Ave,0.8549193065717532,0.0,22.0
+Buckingham Fountain,0.8532996524596389,338.0,1455.0
+Public Rack - Hollywood Park,0.8525551124580496,5.0,18.0
+Federal St & Polk St,0.8524424075921213,571.0,1871.0
+Woodlawn Ave & 58th St,0.8514551789375157,454.0,1266.0
+Delano Ct & Roosevelt Rd,0.8514102755449326,182.0,819.0
+Lavergne Ave & 46th St,0.8506719112492372,0.0,5.0
+Racine Ave & 15th St,0.8506434517305644,111.0,406.0
+Western Ave & 24th St,0.8492959262131233,20.0,70.0
+MLK Jr Dr & 47th St,0.8481695857951861,27.0,92.0
+2112 W Peterson Ave,0.8481695857951861,25.0,89.0
+Wood St & Milwaukee Ave,0.8479427205733835,469.0,1294.0
+Canal St & Harrison St,0.8478005450864857,97.0,378.0
+Fairbanks Ct & Grand Ave,0.847727689326305,556.0,1737.0
+Hoyne Ave & 47th St,0.847679084763355,14.0,41.0
+Kedzie Ave & Bryn Mawr Ave,0.8469695384054325,34.0,85.0
+Dorchester Ave & 63rd St,0.8467684547521902,27.0,142.0
+Union Ave & Root St,0.8459021161202747,6.0,20.0
+Wells St & Polk St,0.8431293186515871,365.0,1254.0
+Dusable Harbor,0.842921911536395,605.0,2545.0
+Lakefront Trail & Bryn Mawr Ave,0.842786478650472,255.0,904.0
+Major Taylor Trail & 115th St,0.841886371220587,0.0,7.0
+Ridge Blvd & Touhy Ave,0.8417381804181611,37.0,109.0
+Lincoln Ave & Addison St,0.8410317246611401,144.0,398.0
+Clark St & Elmdale Ave,0.8404622994389291,115.0,382.0
+Sacramento Blvd & Addison St,0.8400162823445207,35.0,85.0
+South Shore Dr & 67th St,0.839753122687313,35.0,121.0
+Clinton St & Polk St,0.8395017939154281,42.0,172.0
+Keystone Ave & Fullerton Ave,0.8395017939154281,41.0,154.0
+Spaulding Ave & 16th St,0.8394059332753108,1.0,14.0
+Kilpatrick Ave & Parker Ave,0.8387435338321508,6.0,31.0
+Lincoln Park Conservatory,0.8376727355625091,350.0,1317.0
+Michigan Ave & Oak St,0.8375437756195222,763.0,3281.0
+Lincolnwood Dr & Central St,0.8371330635798985,17.0,73.0
+Public Rack - Hiawatha & Mendota,0.8370513598818319,0.0,3.0
+Harper Ave & 59th St,0.8356608284234229,139.0,364.0
+Lincoln Ave & Belle Plaine Ave,0.8350945468186781,168.0,536.0
+Millennium Park,0.834705763706446,716.0,3771.0
+Ashland Ave & Grand Ave,0.8336789051256716,173.0,564.0
+Calumet Ave & 18th St,0.8335209523024789,240.0,976.0
+Canal St & Madison St,0.8333924081835059,834.0,3196.0
+Racine Ave & Garfield Blvd,0.8324611959358459,1.0,10.0
+South Shore Dr & 71st St,0.8323011622718962,28.0,100.0
+Public Rack - St Louis Ave & Berteau Ave,0.832209256593739,0.0,10.0
+Damen Ave & 51st St,0.8312284906581852,0.0,9.0
+Lakefront Trail & Wilson Ave,0.8307295701234655,174.0,711.0
+Ashland Ave & Belle Plaine Ave,0.8305199112352052,123.0,334.0
+Fort Dearborn Dr & 31st St*,0.8300901216795818,94.0,398.0
+Francisco Ave & Chicago Ave,0.8285415425911214,29.0,127.0
+Kedzie Ave & 48th Pl,0.8281161359829526,32.0,108.0
+Clark St & Lake St,0.8279583925769151,671.0,2003.0
+Lake Park Ave & 47th St,0.8277917081771743,37.0,314.0
+Troy St & Grace St,0.8272278560919133,38.0,105.0
+Central Ave & Chicago Ave,0.8269082427418422,5.0,32.0
+Dayton St & North Ave,0.8265145776188104,447.0,1314.0
+Ada St & Washington Blvd,0.8260825736465779,269.0,885.0
+Francisco Ave & 47th St,0.8254035148517775,6.0,21.0
+Maplewood Ave & Peterson Ave,0.8253515861183113,19.0,70.0
+Dodge Ave & Church St,0.8237560050604767,37.0,112.0
+Clarendon Ave & Junior Ter,0.8237549665441787,324.0,1143.0
+Rush St & Superior St,0.8236236577420407,537.0,1558.0
+Stony Island Ave & 63rd St,0.823537406061664,12.0,77.0
+Burling St & Diversey Pkwy,0.8222842763487502,447.0,1232.0
+LaSalle Dr & Huron St,0.8214503985268525,402.0,1171.0
+Clinton St & 18th St,0.8214456326243066,134.0,375.0
+Michigan Ave & Jackson Blvd,0.8211858558026839,385.0,1440.0
+Calumet Ave & 21st St,0.8209472103709105,121.0,660.0
+Franklin St & Adams St (Temp),0.8202748544878431,358.0,1135.0
+Green St & Washington Blvd,0.8202739748207335,219.0,872.0
+McClurg Ct & Erie St,0.8194888729024227,582.0,1687.0
+Loomis Blvd & 84th St,0.8183928830712895,3.0,22.0
+Central Park Blvd & 5th Ave,0.817138887875064,0.0,9.0
+Public Rack - Fullerton Ave & Narragansett Ave,0.8164378901042578,0.0,5.0
+Menard Ave & North Ave,0.8155654839564643,0.0,1.0
+Clinton St & Madison St,0.8153977731028462,1180.0,3686.0
+Aberdeen St & Jackson Blvd,0.8149738104647143,650.0,1868.0
+Clark St & Schiller St,0.8149531783749195,688.0,1866.0
+Calumet Ave & 51st St,0.8135739292088746,37.0,93.0
+Keystone Ave & Montrose Ave,0.8134068148489256,25.0,127.0
+Hamlin Ave & Grand Ave,0.8123156580048331,6.0,19.0
+Mason Ave & Belmont Ave,0.8121463777946994,1.0,14.0
+Ravenswood Ave & Berteau Ave,0.8112953873493735,148.0,408.0
+Ashland Ave & Chicago Ave,0.8110050640009288,206.0,648.0
+Larrabee St & Webster Ave,0.8108211840224708,632.0,1871.0
+Southport Ave & Roscoe St,0.8105975264321849,614.0,1659.0
+Damen Ave & Cullerton St,0.8099413398557646,65.0,326.0
+South Shore Dr & 74th St,0.8091317760688614,10.0,35.0
+Millard Ave & 26th St,0.8090716605065439,8.0,32.0
+Stockton Dr & Wrightwood Ave,0.8086298761320585,432.0,1313.0
+Clark St & Lincoln Ave,0.8085754189809722,747.0,2445.0
+Oakley Ave & Touhy Ave,0.8084777177885266,32.0,98.0
+Lincoln Ave & Peterson Ave,0.8068988887476152,21.0,72.0
+Cottage Grove Ave & 67th St,0.806665379186394,12.0,43.0
+Whipple St & Roosevelt Rd,0.8058760909449476,0.0,5.0
+Marine Dr & Ainslie St,0.8055790922619511,168.0,691.0
+Albany Ave & Douglas Blvd,0.8043083668033297,0.0,5.0
+State St & Randolph St,0.8021307367077248,613.0,1726.0
+Public Rack - Kildare Ave & North Ave,0.8019437581043315,0.0,3.0
+Public Rack - Lavergne Ave & Belle Plaine Ave,0.8010973821587414,0.0,16.0
+Stetson Ave & South Water St,0.8005248092300499,398.0,1317.0
+Michigan Ave & 18th St,0.7990934424844413,302.0,1137.0
+California Ave & North Ave,0.797629872908415,150.0,370.0
+Ridge Blvd & Howard St,0.7972014727594544,29.0,92.0
+Kedzie Ave & 57th St,0.7969680984376505,9.0,49.0
+Franklin St & Lake St,0.7951236582840682,598.0,1515.0
+Blue Island Ave & 18th St,0.7942491515256139,177.0,592.0
+Damen Ave/Coulter St,0.7941886601676247,35.0,105.0
+Damen Ave & 74th St,0.7940480066765213,1.0,14.0
+Public Rack - Woodlawn Ave & 63rd St S,0.7937575479405844,0.0,8.0
+Clark St & Berwyn Ave,0.7934364263684056,374.0,1101.0
+Hamlin Ave & 62nd Pl,0.7931987172461096,0.0,3.0
+Shore Dr & 55th St,0.792993444672986,381.0,1286.0
+Kenneth Ave & Lawrence Ave,0.7929412882729332,14.0,31.0
+DuSable Museum,0.7922181192178025,21.0,74.0
+Public Rack - Rockwell & Division,0.7913234181594935,13.0,54.0
+Wells St & 19th St,0.7908649531937147,42.0,241.0
+Clark St & Armitage Ave,0.7908482753296685,790.0,2772.0
+State St & 45th St,0.7905306158749097,0.0,3.0
+LaSalle St & Adams St,0.7892023552664864,179.0,575.0
+Albany Ave & 26th St,0.7879221116631969,2.0,17.0
+Fairbanks St & Superior St,0.7867765307361201,272.0,793.0
+Michigan Ave & Madison St,0.7851408533606878,321.0,1118.0
+Western Ave & Walton St,0.7845454417341403,231.0,645.0
+Commercial Ave & 100th St,0.7841716572650435,0.0,3.0
+Public Rack - Talman Ave & 51st St,0.783897934461558,0.0,4.0
+Public Rack - Lynch & Elston,0.7836754165439224,0.0,8.0
+Stony Island Ave & 75th St,0.7832719218867339,8.0,22.0
+Scottsdale Park,0.7832246475974102,0.0,5.0
+Dearborn St & Erie St,0.7827960897851807,886.0,2728.0
+Sedgwick St & Schiller St,0.7827357527729917,169.0,501.0
+Lincoln Ave & Balmoral Ave,0.7816282100677565,19.0,62.0
+Commercial Ave & 90th St,0.7815135152416602,0.0,3.0
+Central Park Ave & Douglas Blvd,0.7812054221033292,2.0,23.0
+Seeley Ave & Roscoe St,0.780934339131148,208.0,653.0
+Prospect Sq & 91st St,0.7789670978372051,2.0,9.0
+Columbus Dr & Randolph St,0.7784089238839422,761.0,2425.0
+900 W Harrison St,0.7783614877470126,677.0,1759.0
+Campbell Ave & Irving Park Rd,0.7770787934263511,16.0,48.0
+Clark St & Elm St,0.7769415899752161,1226.0,3698.0
+Pine Ave & Division St,0.7769068217639991,0.0,4.0
+Exchange Ave & 79th St,0.7754779486336462,11.0,33.0
+N Shore Channel Trail & Argyle St,0.7744001871010706,26.0,98.0
+Glenwood Ave & Touhy Ave,0.7736346643181381,57.0,279.0
+Vincennes Ave & 79th St,0.7729861091692997,0.0,3.0
+Loomis St & Archer Ave,0.7729790555017682,49.0,184.0
+Lakeview Ave & Fullerton Pkwy,0.7729745148715865,593.0,1673.0
+Indiana Ave & Roosevelt Rd,0.7722575235151825,840.0,2662.0
+Lavergne Ave & Fullerton Ave,0.7712022572073404,15.0,51.0
+Valli Produce - Evanston Plaza,0.770954175580523,26.0,107.0
+Public Rack - Cumberland & Catherine,0.7706647648457318,6.0,17.0
+Public Rack - Pulaski Rd & 44th St,0.7698714955902115,2.0,24.0
+Steelworkers Park,0.7695609980972036,4.0,23.0
+Wells St & Huron St,0.7694072582284736,949.0,2665.0
+Wabash Ave & Grand Ave,0.7692422420423591,909.0,2634.0
+Bennett Ave & 79th St,0.768138493656825,0.0,4.0
+Public Rack - Natoma Ave & Bryn Mawr Ave,0.7677538327661749,3.0,21.0
+Dearborn Pkwy & Delaware Pl,0.7671781267320673,704.0,2478.0
+Oak Park & Wellington,0.7655021927073797,6.0,26.0
+Clinton St & Tilden St,0.76508730023778,226.0,787.0
+New St & Illinois St,0.7649145716298682,608.0,2267.0
+Prairie Ave & 43rd St,0.7647367500172505,22.0,75.0
+State St & Harrison St,0.7637374724302394,282.0,915.0
+Elston Ave & Wabansia Ave,0.7637341237869001,106.0,406.0
+Monticello Ave & Chicago Ave,0.7634959920509434,2.0,12.0
+Phillips Ave & 79th St,0.7625277388609855,4.0,11.0
+Kildare Ave & 85th St (Kostner Ave & 87th St TEMPORARY),0.7621479494260538,0.0,5.0
+Bradley Park,0.7619625532520233,0.0,3.0
+Western Ave & Granville Ave,0.7610981901914761,51.0,131.0
+Narragansett Ave & School St,0.760344228859972,7.0,19.0
+Public Rack - Leclaire Ave & Division St,0.7601893396949267,0.0,2.0
+Sangamon St & Washington Blvd,0.7584469269092224,292.0,866.0
+Ewing Ave & 98th St,0.7583966352356101,0.0,6.0
+Avenue O & 118th St,0.7579578106965407,1.0,6.0
+University Ave & 59th St,0.7576589159927526,421.0,1157.0
+Big Marsh Park,0.7571514391668988,4.0,25.0
+Winchester (Ravenswood) Ave & Balmoral Ave,0.75707436221285,53.0,223.0
+Public Rack - Keating & Peterson,0.75672044135893,0.0,6.0
+Damen Ave & Sunnyside Ave,0.7566052866225282,106.0,404.0
+Homan Ave & Arthington Ave,0.7556308350306875,0.0,3.0
+DuSable Lake Shore Dr & Belmont Ave,0.7547196475645784,498.0,1654.0
+Public Rack - Hamlin Ave & Montrose Ave,0.7545084394625596,8.0,24.0
+Damen Ave & Pierce Ave,0.7532181967708195,658.0,2057.0
+Kildare Ave & 26th St,0.7528544986808519,4.0,15.0
+Austin Blvd & Chicago Ave,0.7528196779630165,4.0,17.0
+Drexel Ave & 60th St,0.751184678312648,247.0,580.0
+Lincoln Ave & Byron St,0.7497540959946086,154.0,561.0
+Racine Ave & Belmont Ave,0.7489872188834198,421.0,1083.0
+McClurg Ct & Ohio St,0.7483405732678097,620.0,2127.0
+LaSalle St & Jackson Blvd,0.7464695629355528,599.0,1635.0
+St. Louis Ave & Balmoral Ave,0.7458110406473402,29.0,97.0
+Daley Center Plaza,0.7456547525970973,672.0,2190.0
+Laramie Ave & Madison St,0.745464170298027,3.0,20.0
+Washtenaw Ave & Madison St,0.7442905086793096,7.0,26.0
+Cottage Grove Ave & 43rd St,0.7428429776918007,28.0,77.0
+Western Ave & Howard St,0.7426260635423734,38.0,102.0
+Clinton St & Jackson Blvd,0.7422904616685276,898.0,3007.0
+Kedzie Ave & Harrison St,0.741871292977883,3.0,13.0
+MLK Jr Dr & Pershing Rd,0.7411728215990896,42.0,139.0
+State St & Pershing Rd,0.7402649283432085,6.0,16.0
+Damen Ave & Melrose Ave,0.7399972790146513,132.0,380.0
+Kimball Ave & Belmont Ave,0.7393257421157996,154.0,358.0
+Orleans St & Hubbard St,0.7389735491188891,327.0,977.0
+Greenview Ave & Jarvis Ave,0.7384878994487815,109.0,353.0
+Sheridan Rd & Argyle St,0.7378672824791421,224.0,717.0
+Pulaski Rd & 60th Pl,0.7375525989006047,0.0,2.0
+Desplaines St & Kinzie St,0.7375345949947306,939.0,2379.0
+Elston Ave & George St,0.7368089593847281,43.0,141.0
+Kildare Ave & Chicago Ave,0.7364335542249796,3.0,12.0
+Pine Grove Ave & Waveland Ave,0.7362898689250797,678.0,1693.0
+Orleans St & Elm St,0.7362244587522915,246.0,719.0
+Kilbourn Ave & Milwaukee Ave,0.7361705082572566,16.0,48.0
+Warren Park West,0.7348958546370511,31.0,86.0
+Meade Ave & Diversey Ave,0.7334449741097949,4.0,11.0
+Public Rack - Pulaski Rd & 65th St,0.7326619459314678,0.0,8.0
+Public Rack - Mango & Higgins,0.731530744312061,1.0,12.0
+Public Rack - Ewing Ave & Indianapolis Ave,0.7308198261339085,0.0,6.0
+Albany Ave & 16th St,0.7300976813654129,2.0,10.0
+Public Rack - Elizabeth St & 115th St,0.7296373924773852,0.0,6.0
+Drake Ave & Addison St,0.7285742428265122,53.0,208.0
+Central Park Ave & Ogden Ave,0.7283996470306621,25.0,91.0
+Milwaukee Ave & Rockwell St,0.7265371052598392,127.0,353.0
+Kedzie Ave & 83rd St,0.7255145780395169,0.0,4.0
+Public Rack - Menard Ave & Grand Ave,0.7252843322275956,0.0,4.0
+Damen Ave & Chicago Ave,0.7245500148331302,328.0,1045.0
+Oconto Ave & Belmont Ave,0.7245136402414585,0.0,4.0
+California Ave & Montrose Ave,0.7241517880164657,83.0,327.0
+Western Ave & 111th St,0.7193750158689235,4.0,15.0
+Eberhart Ave & 91st St,0.7192602435289869,1.0,14.0
+Public Rack - Sacramento Ave & Devon Ave,0.7164965388032776,1.0,14.0
+Smith Park,0.7152759240487845,53.0,225.0
+Rockwell St & Fletcher St,0.7148573418778533,38.0,159.0
+Milwaukee Ave & Fullerton Ave,0.714194973708633,111.0,327.0
+N Green St & W Lake St,0.713893456747014,239.0,807.0
+Public Rack - Langley Ave & 105th Pl,0.7137536130634585,0.0,5.0
+Pulaski Rd & Lake St,0.7132823559974657,5.0,11.0
+Springfield Ave & 80th St,0.712589154376022,0.0,2.0
+Clark St & Montrose Ave,0.7122777691395186,246.0,696.0
+Blackstone Ave & 59th St,0.7120335791982212,716.0,1661.0
+Milwaukee Ave & Wabansia Ave,0.7117740609734908,427.0,1216.0
+Public Rack - Longwood Dr & 95th St,0.7116479011811895,0.0,3.0
+Michigan Ave & 8th St,0.7106509956933501,614.0,2803.0
+Franklin St & Chicago Ave,0.7100736539880972,478.0,1336.0
+Public Rack - Milwaukee Ave & Diversey Ave,0.7081838961406344,9.0,22.0
+Wabash Ave & 9th St,0.7080387094409631,526.0,1672.0
+Halsted St & Willow St,0.7079219223756464,327.0,1045.0
+Sheffield Ave & Wellington Ave,0.7074628203339293,539.0,1522.0
+Kedzie Ave & Foster Ave,0.7065135024328575,45.0,118.0
+Racine Ave & 18th St,0.7058481423986945,214.0,738.0
+Calumet Park,0.7057028236874576,3.0,16.0
+Austin Blvd & Lake St,0.7054057777607594,9.0,24.0
+Lawndale Ave & 111th St,0.7046681142958408,5.0,16.0
+Wolcott Ave & Fargo Ave,0.703244057313229,19.0,51.0
+Campbell Ave & Montrose Ave,0.703118983690193,103.0,333.0
+Public Rack - Whipple St & 63rd St,0.7007058096831922,0.0,6.0
+Kedzie Ave & Leland Ave,0.6989481013712276,69.0,258.0
+Sawyer Ave & Irving Park Rd,0.6977778010833974,44.0,111.0
+Wood St & Augusta Blvd,0.6977206380352086,273.0,639.0
+Albany Ave & Montrose Ave,0.6976696953639225,53.0,198.0
+Desplaines St & Jackson Blvd,0.6973208276350313,484.0,1484.0
+Michigan Ave & 114th St,0.6970662297107579,0.0,2.0
+Public Rack - Canfield & Victoria,0.6968113886011708,0.0,4.0
+Public Rack - Kilpatrick & Elston,0.696674822886069,7.0,16.0
+California Ave & Altgeld St,0.6966227409939632,134.0,377.0
+Public Rack - Harper Ave & 63rd St,0.6932137845320568,0.0,5.0
+N Carpenter St & W Lake St,0.6932016193037721,104.0,322.0
+Laflin St & Cullerton St,0.6932016193037721,106.0,317.0
+Public Rack - Northwest Hwy & Bryn Mawr,0.6928512761080674,0.0,3.0
+Halsted St & Dickens Ave,0.6920395694531055,481.0,1356.0
+Milwaukee Ave & Grand Ave,0.6917468904149674,598.0,1649.0
+Kenton Ave & Madison St,0.6915124390062721,0.0,4.0
+Western Ave & Leland Ave,0.6910432371807887,259.0,731.0
+Morgan St & 31st St,0.6905542469996138,160.0,400.0
+N Damen Ave & W Chicago Ave,0.6903427539241007,33.0,96.0
+Sheridan Rd & Columbia Ave,0.6897687812050582,89.0,351.0
+Central Park Ave & Elbridge Ave,0.6890322914559401,94.0,314.0
+Malcolm X College,0.6876069428450501,95.0,293.0
+Public Rack - King Dr & 115th St,0.6872973578594554,0.0,2.0
+Martin Luther King Dr & 87th St,0.6868420715910474,0.0,5.0
+Public Rack - Delphina & Foster,0.6866047408587905,0.0,2.0
+Humboldt Blvd & Armitage Ave,0.6861570020484428,175.0,491.0
+State St & Kinzie St,0.6815554483017909,569.0,1533.0
+University Library (NU),0.6812511160520476,150.0,334.0
+Prairie Ave & Garfield Blvd,0.6810334660651771,50.0,137.0
+Kildare Ave & 55th St,0.6809451624773999,0.0,5.0
+Woodlawn & 103rd,0.6804079786692349,0.0,4.0
+Desplaines St & Randolph St,0.6800326347226525,318.0,980.0
+California Ave & Fletcher St,0.6792946914459415,103.0,283.0
+Public Rack - 63rd Pl & Narraganssett Ave,0.678872783077885,1.0,14.0
+May St & Cullerton St,0.6786244295832444,96.0,326.0
+May St & 69th St,0.678613828578381,0.0,3.0
+Monticello Ave & Irving Park Rd,0.6778199775454532,76.0,282.0
+State St & 54th St,0.6765829118606672,8.0,16.0
+Clark St & Columbia Ave,0.6750549071846422,101.0,269.0
+Indiana Ave & 26th St,0.6748211287440717,124.0,442.0
+State St & 19th St,0.6745501202909431,111.0,340.0
+Public Rack - Jeffrey Blvd & 71st St,0.673277763159296,0.0,2.0
+Tripp Ave & 15th St,0.673277763159296,0.0,2.0
+Washtenaw Ave & Lawrence Ave,0.6728261302625808,98.0,269.0
+California Ave & 26th St,0.6720037069349013,11.0,30.0
+Homan Ave & Fillmore St,0.6719924469286263,0.0,4.0
+Kedzie Ave & Lake St,0.6706749336589204,30.0,84.0
+Hoyne Ave & Balmoral Ave,0.6696757044340391,61.0,258.0
+Michigan Ave & Pearson St,0.6694205541487703,329.0,1042.0
+Ashland Ave & McDowell Ave,0.6691797492774189,6.0,14.0
+Public Rack - Olmstead Ave & Oliphant Ave,0.6690752993769037,1.0,4.0
+Public Rack - Milwaukee Ave & Culyer Ave,0.6690098896559954,3.0,8.0
+Talman Ave & Addison St,0.6689663910329214,123.0,322.0
+Clark St & Chicago Ave,0.6687967869473348,366.0,1242.0
+Sedgwick St & Huron St,0.6672340815217419,632.0,1594.0
+Woodlawn Ave & 75th St,0.6667758932711491,1.0,10.0
+State St & Van Buren St,0.6664223077705574,337.0,1050.0
+Ogden Ave & Chicago Ave,0.6663236619975614,508.0,1294.0
+Clifton Ave & Armitage Ave,0.6651371840480652,372.0,1157.0
+Western Ave & Grace St,0.6644977868903428,52.0,113.0
+Public Rack - Milwaukee Ave & Leland Ave,0.6643326594878809,0.0,2.0
+Evans Ave & 75th St,0.6633302796246259,1.0,10.0
+Sheridan Rd & Greenleaf Ave,0.6625474918547791,68.0,210.0
+Campbell Ave & Fullerton Ave,0.6625165172605436,110.0,290.0
+St. Louis Ave & Fullerton Ave,0.6625165172605436,96.0,295.0
+MLK Jr Dr & 56th St,0.6604747634946808,11.0,30.0
+Pine Grove Ave & Irving Park Rd,0.6600688535640941,576.0,1503.0
+Halsted St & Wrightwood Ave,0.6579297394234822,706.0,1614.0
+Aberdeen St & Randolph St,0.6579013621799582,438.0,1281.0
+Chicago Ave & Sheridan Rd,0.6570141234859838,273.0,839.0
+Pulaski Rd & Ann Lurie Pl,0.6567501176664075,0.0,5.0
+Halsted St & 21st St,0.6564596368226627,111.0,307.0
+W Armitage Ave & N Sheffield Ave,0.6564596368226627,91.0,305.0
+Damen Ave & 77th St,0.6563433475940097,0.0,2.0
+Ravenswood Ave & Lawrence Ave,0.6560266752000278,749.0,1760.0
+Western Ave & 21st St,0.6550055990375335,51.0,141.0
+Francisco Ave & Foster Ave,0.6544212933631057,63.0,205.0
+Public Rack - Central & Prescott,0.6543970314058305,0.0,3.0
+Public Rack - Kedzie Ave & 63rd St,0.6528957368822358,0.0,2.0
+Public Rack - St Louis & Lincoln,0.652489191767896,0.0,2.0
+Public Rack - Campbell Ave & Pratt Blvd,0.6523487017919171,3.0,10.0
+California Ave & Francis Pl,0.6523006320404003,174.0,463.0
+Dorchester Ave & 49th St,0.6521077371422157,53.0,121.0
+Burnham Greenway & 112th St,0.6520063487262829,7.0,21.0
+Western Ave & 81st St,0.65160356218512,0.0,2.0
+Public Rack - Kedzie Ave & Chicago Ave,0.6514587290201926,0.0,6.0
+Lamon Ave & Chicago Ave,0.6501198526598295,3.0,9.0
+Public Rack - Touhy Ave & Oconto Ave,0.6497418474667688,0.0,3.0
+Avers Ave & Belmont Ave,0.6497054794111555,68.0,227.0
+Sheridan Rd & Irving Park Rd,0.6493888229856837,702.0,1591.0
+Public Rack - Kenneth & Carmen,0.6491995713487291,1.0,7.0
+Public Rack - Springfield Ave & Lawrence Ave,0.6485667374918824,1.0,7.0
+Monitor Ave & Division St,0.647708925719606,0.0,5.0
+Halsted St & Roscoe St,0.6461742698903978,661.0,1749.0
+Halsted St & Archer Ave,0.646071822277056,105.0,311.0
+Public Rack - Kedzie Ave & 58th St,0.6454829905231948,1.0,9.0
+Public Rack - Central Ave & Lawrence Ave,0.644786885381147,1.0,7.0
+Rush St & Hubbard St,0.6439490556983625,342.0,1102.0
+Christiana Ave & Lawrence Ave,0.643454703703247,68.0,192.0
+Rockwell St & Eastwood Ave,0.6425259006104076,116.0,309.0
+Public Rack - Western Ave & 92nd Pl,0.6424195891048989,0.0,6.0
+Southport Ave & Clark St,0.6418375347695687,125.0,325.0
+Public Rack - Ozark Ave & Addison St,0.6416827150386234,0.0,4.0
+Public Rack - Hamlin Ave & Fullerton Ave,0.6415772449277348,7.0,14.0
+Fairfield Ave & 44th St,0.6409311937575072,9.0,22.0
+Clyde Ave & 87th St,0.640258164108903,1.0,10.0
+Public Rack - Chopin Park,0.639065714259572,0.0,5.0
+N Clark St & W Elm St,0.6382363819474882,17.0,49.0
+Public Rack - Kimball Ave & Carmen Ave,0.6362675098909882,0.0,3.0
+Halsted St & 104th St,0.636146380460966,0.0,1.0
+LaSalle St & Washington St,0.6358772112343307,336.0,845.0
+Doty Ave & 111th St,0.6351706225259848,2.0,11.0
+Clark St & Ida B Wells Dr,0.6347941412041421,258.0,839.0
+Public Rack - Holbrook St & Milwaukee Ave,0.6347639178665107,0.0,2.0
+Halsted St & 111th St,0.63426643848848,1.0,3.0
+Damen Ave & Division St,0.6326150011095615,292.0,915.0
+Claremont Ave & Hirsch St,0.6318079667044375,119.0,349.0
+Paulina St & 18th St,0.6281536702326727,169.0,452.0
+Chicago State University,0.6273908396916242,12.0,50.0
+Public Rack - Western Ave & Jarvis Ave,0.6257202109089249,0.0,4.0
+Indiana Ave & 103rd St,0.6220952265371452,1.0,4.0
+Chicago Ave & Washington St,0.6219099443605552,95.0,294.0
+Green St & Madison St,0.6201831877267303,729.0,2160.0
+Albany Ave & Bloomingdale Ave,0.6197893705583378,172.0,439.0
+Oakley Ave & Irving Park Rd,0.61952210103,94.0,297.0
+Laramie Ave & Bloomingdale Ave,0.6174110335531995,0.0,4.0
+Western Ave & Lunt Ave,0.6170759234612293,58.0,208.0
+Kedzie Ave & 45th St,0.6164334185959505,3.0,9.0
+Ogden Ave & Race Ave,0.6143754338038153,357.0,928.0
+Tripp Ave & 65th St,0.6137328717568015,1.0,6.0
+Mies van der Rohe Way & Chicago Ave,0.6129229928186456,510.0,1345.0
+Peoria St & Jackson Blvd,0.612577062169229,704.0,1999.0
+Halsted St & 56th St,0.6117166730154546,2.0,12.0
+Glenwood Ave & Morse Ave,0.6099940081626836,138.0,368.0
+California Ave & 71st St,0.6096957984315565,4.0,12.0
+Clinton St & Roosevelt Rd,0.6075525361402734,260.0,732.0
+Public Rack - Pulaski Rd & Fullerton Ave,0.6069774630767485,3.0,11.0
+California Ave & Cortez St,0.6067485242715286,204.0,554.0
+Broadway & Ridge Ave,0.6056782551147845,157.0,469.0
+California Ave & Division St,0.6048442416579481,131.0,317.0
+Eggleston Ave & 92nd St,0.6048114487978936,0.0,3.0
+Kildare Ave & Montrose Ave,0.603750505798012,28.0,66.0
+Harlem Ave & Grace St,0.6017750137497043,2.0,15.0
+Avondale Ave & Irving Park Rd,0.5996105734188933,97.0,301.0
+Lincoln Ave & Waveland Ave,0.59933461325013,156.0,420.0
+Dearborn St & Monroe St,0.5989175573781318,702.0,1844.0
+Public Rack - N. Oakview and W. Gregory St,0.5988053448522423,0.0,2.0
+Winthrop Ave & Lawrence Ave,0.5985469906536489,259.0,645.0
+Kedzie Ave & 104th St,0.5984200867551748,2.0,7.0
+Springfield Ave & 47th St,0.5971898767193915,7.0,24.0
+Racine Ave & 57th St,0.5957159089673971,0.0,2.0
+Latrobe Ave & Chicago Ave,0.593541597958003,3.0,6.0
+Wentworth Ave & 92nd St,0.5923711848249348,0.0,5.0
+Kingsbury St & Kinzie St,0.5922285272878479,1387.0,4065.0
+Mayfield Ave & Roosevelt Rd,0.5902726796135925,0.0,2.0
+Broadway & Waveland Ave,0.589719357780195,711.0,1973.0
+Stewart Ave & 123rd St,0.5889580094110477,0.0,3.0
+Hamilton Park,0.5889455513093376,0.0,4.0
+Clark St & Drummond Pl,0.5887753542826113,693.0,1738.0
+Indiana Ave & 133rd St,0.5886060158492608,0.0,1.0
+Clark St & Bryn Mawr Ave,0.5884666976101002,284.0,901.0
+Streeter Dr & Grand Ave,0.5882413493966439,1618.0,6149.0
+Broadway & Cornelia Ave,0.5879046965444091,696.0,1918.0
+Kedzie Ave & Milwaukee Ave,0.5876365030446385,403.0,1141.0
+Sangamon St & Lake St,0.5875747146029839,403.0,1075.0
+State St & Chicago Ave,0.5871675286958709,966.0,2970.0
+Austin Blvd & Madison St,0.5858618496060967,6.0,11.0
+Major Taylor Trail & 124th St,0.5857344879083637,0.0,0.0
+Lake Park Ave & 56th St,0.5856441436706974,474.0,1085.0
+Damen Ave & Wabansia Ave,0.585603023395296,139.0,306.0
+Laramie Ave & Kinzie St,0.5824862085517771,6.0,19.0
+Dearborn St & Adams St,0.5809655014185017,333.0,1027.0
+Wentworth Ave & 107th St,0.5806591230181112,0.0,3.0
+Public Rack - Irving Park Rd & Leclaire Ave,0.5790267763859871,4.0,14.0
+Winchester Ave & Elston Ave,0.5786159129655086,120.0,285.0
+Ashland Ave & 66th St,0.578316149461355,1.0,10.0
+Public Rack - Monticello Ave & Belmont Ave,0.5741647602317453,12.0,27.0
+Paulina Ave & North Ave,0.5737037791482755,266.0,789.0
+Kildare & Cermak,0.5719142203525993,0.0,2.0
+Broadway & Granville Ave,0.5716374900162307,216.0,697.0
+Franklin St & Illinois St,0.571079223913918,543.0,1466.0
+Rockwell St & 57th St,0.5702869856213204,5.0,7.0
+Eberhart Ave & 61st St,0.5699304100254035,12.0,27.0
+California Ave & Winona St,0.5694226552837808,24.0,61.0
+Elston Ave & Cortland St,0.5686971086362501,370.0,1107.0
+Clark St & Leland Ave,0.5674101645341667,349.0,1021.0
+Elizabeth St & Fulton St,0.5658022028528824,286.0,850.0
+Honore St & Division St,0.5654263955310315,399.0,1191.0
+Clark St & Wellington Ave,0.5645811873919193,553.0,1348.0
+California Ave & 29th St,0.5643372452433685,1.0,5.0
+Broadway & Thorndale Ave,0.5635931713504089,222.0,650.0
+Public Rack - California Ave & Devon Ave - NW,0.562105511646696,0.0,3.0
+Kostner Ave & 63rd St,0.5613763545809048,4.0,13.0
+Public Rack - Ada St & 79th St,0.5605726889063444,0.0,4.0
+Wilton Ave & Belmont Ave,0.5604184282812166,953.0,2434.0
+Shields Ave & 28th Pl,0.5602260341363885,101.0,333.0
+Public Rack - Peterson Park,0.5573383438994294,0.0,1.0
+Wentworth Ave & 33rd St,0.5570719884474135,141.0,317.0
+Kedzie Ave & 52nd St,0.5551568811147987,4.0,14.0
+Sacramento Ave & 25th St,0.5546805644607643,8.0,20.0
+Public Rack - Melvina Ave & Belmont Ave,0.5539145580753161,0.0,0.0
+Commercial Ave & 130th St,0.5538025351075332,3.0,6.0
+Public Rack - Christiana Ave & Lawrence Ave,0.5527147895837585,0.0,1.0
+Wells St & Walton St,0.5524585862229703,490.0,1392.0
+Public Rack - Bryn Mawr Ave & Spaulding Ave,0.5495588071571984,1.0,8.0
+Columbus Ave & 83rd Pl,0.5478864107693718,0.0,3.0
+University Ave & 57th St,0.5474716138031844,1666.0,3472.0
+Cottage Grove Ave & 71st St,0.5454750127982375,3.0,14.0
+Wells St & Institute Pl,0.5451012463372503,303.0,807.0
+Lawler Ave & 50th St,0.5441140577300709,4.0,9.0
+Franklin St & Jackson Blvd,0.5440252848343938,743.0,1950.0
+Burnham Greenway & 105th St,0.5434961252981558,2.0,10.0
+Maplewood Ave & 59th St,0.5427402609483908,4.0,5.0
+Michigan Ave & 14th St,0.542637705894537,387.0,1347.0
+Ashland Ave & Blackhawk St,0.5421059393546594,283.0,796.0
+Ashland Ave & 13th St,0.538135656344643,138.0,321.0
+Kildare Ave & Archer Ave,0.5379864167744037,0.0,4.0
+Archer Ave & 49th St,0.5377858984374676,0.0,1.0
+Public Rack - Peterson Ave & Drake Ave,0.5361748492700774,0.0,2.0
+Pulaski & Ann Lurie Pl,0.536161958143567,0.0,0.0
+Canal St & Jackson Blvd,0.534463487938807,512.0,1308.0
+Leavitt St & Chicago Ave,0.5344204918083142,189.0,496.0
+Sheridan Rd & Montrose Ave,0.5337471687336482,521.0,1359.0
+Paulina Ave & 87th St,0.5327966662839118,2.0,10.0
+Sheffield Ave & Wrightwood Ave,0.532334977644705,611.0,1464.0
+California Ave & Milwaukee Ave,0.5317429040219401,440.0,1070.0
+Marshfield Ave & 59th St,0.5304963192031484,2.0,14.0
+Cicero Ave & Lake St,0.5299689245503978,7.0,15.0
+Campbell Ave & 51st St,0.5294372312719948,3.0,14.0
+Public Rack - Komensky Ave & 59th St,0.527113040082354,0.0,1.0
+Public Rack - Oketo & Talcott,0.5262597398249328,0.0,4.0
+Larrabee St & Armitage Ave,0.5249260562358593,291.0,845.0
+Broadway & Belmont Ave,0.5240605653378337,547.0,1308.0
+Dauphin Ave & 87th St,0.523919117330741,6.0,10.0
+Benson Ave & Church St,0.5236682795325089,234.0,652.0
+Halsted St & North Branch St,0.5235536503628312,78.0,261.0
+Komensky Ave & 31st St,0.5234044380887273,8.0,30.0
+Public Rack - Nagel & Higgins,0.5225399359094737,4.0,7.0
+Public Rack - California Ave & Ogden Ave,0.5203282045202966,0.0,1.0
+Public Rack - Keystone Ave & Irving Park Rd,0.5201123734559999,4.0,7.0
+Newcastle Ave & Irving Park Rd,0.5193887829005575,0.0,5.0
+Clark St & Newport St,0.5188711036413144,733.0,1825.0
+Sacramento Blvd & Polk St,0.5187345212382833,0.0,2.0
+Sheridan Rd & Loyola Ave,0.5171562166700585,177.0,458.0
+Clark St & Winnemac Ave,0.5165348255688792,567.0,1405.0
+Broadway & Sheridan Rd,0.5165348255688792,553.0,1420.0
+Public Rack - Ewing Ave & 101st St,0.5137601273039824,0.0,2.0
+Wallace St & 35th St,0.5133465902244797,93.0,252.0
+Leavitt St & Belmont Ave,0.5123460343200126,178.0,447.0
+Wentworth Ave & 24th St,0.5114406431655726,73.0,226.0
+Clark St & 9th St (AMLI),0.5101575469691543,191.0,612.0
+Public Rack - Halsted St & 95th St - SE,0.5093739660179509,0.0,2.0
+Wabash Ave & 16th St,0.5093252148969833,280.0,977.0
+Damen Ave & Charleston St,0.5081019089720232,231.0,557.0
+Long & Irving Park,0.5075742352726893,21.0,45.0
+Throop St & Taylor St,0.5069604818238614,314.0,953.0
+Seeley Ave & Garfield Blvd,0.5068581010377906,2.0,9.0
+Public Rack - Spaulding Ave & North Ave,0.5063645735820019,8.0,29.0
+Public Rack - Greenwood Ave & Lake Park Ave,0.5032556646595259,2.0,6.0
+Major Ave & Bloomingdale Ave,0.5026389253148129,0.0,0.0
+Wells St & Concord Ln,0.5013326407055422,1168.0,3523.0
+Springfield Ave & 71st St,0.5008657575927268,5.0,9.0
+Public Rack - Spaulding Ave & Evergreen Ave,0.5002413613975815,12.0,27.0
+Wolcott Ave & Polk St,0.4999537065999584,395.0,1055.0
+Public Rack - Langley Ave & 79th St,0.4984382298295256,0.0,1.0
+Stewart Ave & 83rd St,0.49822288650458435,2.0,5.0
+Wabash Ave & Adams St,0.4965464389638139,411.0,1269.0
+Aberdeen St & Monroe St,0.49528127249600074,416.0,1014.0
+Public Rack - Halsted St & 76th St,0.49478484198852224,0.0,1.0
+Kosciuszko Park,0.49469766592931536,79.0,247.0
+Leavitt St & Armitage Ave,0.49437843101486767,212.0,629.0
+Clark St & Lunt Ave,0.49376288139194313,161.0,386.0
+Walsh Park,0.4928402173787104,258.0,664.0
+Elston Ave & Henderson St,0.4915618210827566,34.0,70.0
+Public Rack - Kenton & Lawrence,0.49129852896554094,0.0,3.0
+Eastlake Ter & Howard St,0.49111171509623786,72.0,172.0
+Ashland Ave & Division St,0.48900650652556865,729.0,2071.0
+Public Rack - Canty Elementary School,0.48865355748434347,0.0,0.0
+Orleans St & Merchandise Mart Plaza,0.48792410239609585,740.0,2279.0
+Clark St & Wrightwood Ave,0.48792410239609585,720.0,2110.0
+Hale Ave & 107th St,0.48721522496610364,5.0,11.0
+Public Rack - Forrestville Ave & 47th St,0.486432409290143,0.0,2.0
+Ellis Ave & 60th St,0.48622932701175103,1519.0,3489.0
+Rockwell St & Cermak Rd,0.4835403782670499,25.0,49.0
+Evanston Civic Center,0.4832452502555483,85.0,214.0
+Central Park Ave & 66th St,0.4815127810684616,0.0,1.0
+Southport Ave & Wrightwood Ave,0.4809860930088617,406.0,1030.0
+Campbell Ave & Augusta Blvd,0.48015193127757705,81.0,261.0
+Kildare Ave & 47th St,0.4800895260179441,3.0,14.0
+Campbell Ave & North Ave,0.47877278540962237,243.0,602.0
+Wabash Ave & Roosevelt Rd,0.47786615659327486,746.0,2341.0
+Mozart St & 79th St,0.4773926745929664,0.0,2.0
+Public Rack - Peterson Ave & Milwaukee Ave,0.47359537750806197,0.0,2.0
+W 103rd St & S Avers Ave,0.47355799888943734,2.0,4.0
+Halsted St & Clybourn Ave,0.4734817088371165,749.0,2077.0
+Damen Ave & Madison St,0.4729956903303118,165.0,374.0
+Michigan Ave & Lake St,0.47258942910506363,724.0,2265.0
+Racine Ave & 61st St,0.47200330843437177,0.0,1.0
+Wells St & Elm St,0.47160276179558225,1113.0,3063.0
+Komensky Ave & 55th St,0.4699962948600211,6.0,11.0
+Lake Park Ave & 35th St,0.4699398714745972,96.0,308.0
+Public Rack - Spaulding Ave & Bryn Mawr Ave,0.4695595026371566,1.0,3.0
+Public Rack - Loomis Blvd & 47th St,0.46944792414082037,0.0,2.0
+Kedzie Ave & 73rd St,0.4693598665913261,1.0,4.0
+Broadway & Wilson Ave,0.46868359233223356,487.0,1283.0
+Public Rack - Wilbur Wright College South,0.4685230626060929,3.0,11.0
+Public Rack - Emerald Ave & 43rd St,0.4684353237200607,0.0,1.0
+Yates Blvd & 93rd St,0.4670348001724681,1.0,3.0
+Ashland Ave & Wellington Ave,0.46671000812278807,263.0,649.0
+Spaulding Ave & Armitage Ave,0.4663378696295505,194.0,540.0
+Wacker Dr & Washington St,0.4651927840116958,424.0,1028.0
+Public Rack - Wentworth Park,0.46512962522671597,0.0,3.0
+Panama Ave & Grace St,0.46491511553022014,0.0,0.0
+Wood St & Taylor St (Temp),0.46272824701872833,255.0,718.0
+Ellis Ave & 83rd St,0.46217892727687976,3.0,6.0
+Marquette Ave & 89th St,0.46032070607850734,1.0,5.0
+Summit Ave & 86th St,0.45877599513099304,3.0,5.0
+Wolcott (Ravenswood) Ave & Montrose Ave,0.4585108208800055,212.0,555.0
+Pulaski Rd & Eddy St,0.4580694988684214,26.0,42.0
+North Ave & New England Ave,0.45652464393158604,2.0,4.0
+Public Rack - 56th St & Mulligan Ave,0.456272984891377,0.0,1.0
+Western Ave & Ardmore Ave,0.4558795014445503,8.0,14.0
+Rockwell St & 63rd St,0.45535597340725276,2.0,7.0
+Lincoln Ave & Diversey Pkwy,0.454514121837609,430.0,1059.0
+Halsted St & 69th St,0.4544009155577222,4.0,5.0
+Damen Ave & Grand Ave,0.4536706590158251,208.0,562.0
+Public Rack - Parkside & Archer,0.4514947883395484,1.0,3.0
+Public Rack - Woodlawn Ave & 63rd St N,0.45043905607200896,20.0,47.0
+Sedgwick St & Webster Ave,0.44993616365900435,529.0,1434.0
+Public Rack - Maplewood Ave & 63rd St,0.4498761327238161,0.0,1.0
+Houston Ave & 92nd St,0.4489389436673838,5.0,8.0
+Southport Ave & Waveland Ave,0.4482512561446081,720.0,1764.0
+Dearborn St & Van Buren St,0.44765368147360673,215.0,602.0
+Damen Ave & Thomas St (Augusta Blvd),0.44753627534119766,281.0,784.0
+Hegewisch Metra Station,0.4473067963305159,2.0,6.0
+Fullerton & Monitor,0.4467529843745951,2.0,8.0
+Public Rack - Evans Ave & 63rd St,0.44640462434690886,2.0,14.0
+Paulina St & Flournoy St,0.4459928914482169,380.0,981.0
+Public Rack - Linder Ave & 64th Pl,0.4457920433564347,0.0,4.0
+Public Rack - Milwaukee Ave & Catalpa Ave,0.44556320325053456,1.0,3.0
+Public Rack - 532 E 43rd St,0.4438349038924946,0.0,1.0
+Public Rack - Forest Glen & Peterson,0.44337373637427724,1.0,1.0
+Public Rack - Sawyer Ave & Bryn Mawr Ave - SE,0.44304644486769307,2.0,2.0
+Parkside Ave & Armitage Ave,0.4422450780505488,2.0,3.0
+Clark St & Schreiber Ave,0.4417100107963831,116.0,276.0
+Halsted St & 37th St,0.44117494378428196,28.0,47.0
+Larrabee St & Menomonee St,0.43997171941511604,213.0,566.0
+Public Rack - Hyde Park Blvd & 55th St,0.4387241913731366,10.0,15.0
+Public Rack - Keeler Ave & Madison St S,0.4379835390813609,0.0,3.0
+Stave St & Armitage Ave,0.4365305090716149,207.0,520.0
+Morgan St & 18th St,0.43602044994810213,209.0,615.0
+Public Rack - Paxton Ave & 79th St,0.43571491459274525,0.0,3.0
+Manistee Ave & 95th St,0.43563453142828595,0.0,3.0
+Leavitt St & Addison St,0.43478919673103283,110.0,252.0
+Albany Ave & Belmont Ave,0.4338436028765285,32.0,48.0
+Kedzie Ave & Roosevelt Rd,0.43337530431519966,5.0,8.0
+Sedgwick St & North Ave,0.43092526619521077,533.0,1432.0
+Wood St & 84th St,0.4306966801683188,0.0,1.0
+Public Rack - Sayer & Northwest Hwy,0.4300743100601789,0.0,4.0
+Sheffield Ave & Willow St,0.429967041656176,399.0,973.0
+Rhodes Ave & 71st St,0.4294555595871631,0.0,3.0
+Public Rack - Bell Ave & 95th St,0.42826399207840626,0.0,3.0
+Public Rack - William Rainey Harper High School,0.42799560813973625,0.0,1.0
+Public Rack - Bishop St & 81st St,0.42799560813973625,0.0,1.0
+Public Rack - West Lawn Park,0.42799560813973625,0.0,1.0
+Public Rack - Vincennes Ave & 91st St,0.42799560813973625,0.0,1.0
+Public Rack - Kenton Ave & Palmer St,0.4276268931262884,1.0,3.0
+California Ave & Byron St,0.42687232676268694,101.0,239.0
+Public Rack - Cicero Ave & Belle Plaine Ave,0.42622351701207417,1.0,4.0
+Public Rack - Elston Ave & Kenneth Ave,0.425609233975591,0.0,0.0
+Cornell Ave & Hyde Park Blvd,0.42550292249551114,294.0,879.0
+Public Rack - Bernard St & Foster Ave,0.4254671872506056,0.0,3.0
+Public Rack - Lotus Ave & Lawrence Ave,0.42429530108804897,1.0,3.0
+Wood St & Webster Ave,0.4241093866812399,130.0,261.0
+Long Ave & Belden Ave,0.4228567426580141,5.0,8.0
+California Ave & 23rd Pl,0.42254623345594355,25.0,52.0
+Public Rack - Kedzie Ave & 64th St - SE,0.4220073777061893,0.0,4.0
+Public Rack - Menard Ave & Belmont Ave,0.42108634526089944,0.0,1.0
+Lamon Ave & 47th St,0.42074957999348384,0.0,1.0
+Homan Ave & 65th St,0.4185822428193212,2.0,4.0
+Public Rack - Lockwood & Archer,0.4178550664404212,1.0,2.0
+Ashland Ave & Augusta Blvd,0.417416088732261,248.0,646.0
+Public Rack - Imlay & Milwaukee,0.41691586140691145,0.0,0.0
+Kimbark Ave & 53rd St,0.4166235186680826,752.0,1991.0
+Western Ave & Winnebago Ave,0.41544224598077717,355.0,914.0
+California Ave & Lake St,0.4154078876668546,41.0,68.0
+California Ave & Marquette Rd,0.41399746963283435,5.0,6.0
+Torrence Ave & 126th Pl,0.4138419827953744,2.0,12.0
+Harding Ave & 26th St,0.41310943476933953,4.0,4.0
+Western Ave & 28th St,0.41251093116761833,4.0,8.0
+Public Rack - Austin Ave & Wellington Ave,0.4117135987723555,0.0,0.0
+Throop St & 52nd St,0.41121082619519794,1.0,4.0
+Public Rack - Forest Glen Station,0.40936752422711586,0.0,1.0
+Public Rack - Mozart Elementary School,0.4089890061285343,1.0,5.0
+Public Rack - Linder & Elston,0.4075178905218777,0.0,4.0
+Public Rack - Damen Ave & 47th St,0.4074912298991667,1.0,5.0
+Public Rack - Halsted St & 113th St,0.4053093791468237,0.0,2.0
+SCOOTERS CLASSIC - 2132 W Hubbard ST,0.40524134983609933,0.0,2.0
+MLK Jr Dr & 63rd St,0.4049811686134347,11.0,21.0
+Ogden Ave & Congress Pkwy,0.4047455410894701,187.0,447.0
+Public Rack - Christiana Ave & Bryn Mawr Ave,0.40428455546858283,0.0,0.0
+Southport Ave & Belmont Ave,0.4040983474632212,416.0,1009.0
+California Ave & 36th St,0.40406283285222516,3.0,6.0
+Public Rack - Kimball Ave & Lawrence Ave,0.4038092959778736,2.0,7.0
+Avenue O & 134th St,0.40361090389015425,3.0,4.0
+Public Rack - Mulligan & Northwest Hwy,0.40245742957792635,0.0,1.0
+Public Rack - Keystone Ave & North Ave,0.4021777586956178,0.0,1.0
+Public Rack - Homan Ave & Roosevelt,0.4021212045305988,0.0,2.0
+Public Rack - Halsted St & 63rd St,0.4020439138674087,0.0,2.0
+Public Rack - Mackinaw Ave & 85th St,0.401470954792904,0.0,1.0
+Public Rack - Winona St & Elston Ave,0.4010327773102641,1.0,5.0
+Public Rack - Michele Clark Magnet High School,0.4009858136438622,0.0,3.0
+Broadway & Berwyn Ave,0.40077101252941977,247.0,666.0
+Public Rack - Sawyer Ave & Bryn Mawr Ave - SW,0.399384282802148,0.0,3.0
+Lincoln Ave & Fullerton Ave,0.39937367020992404,755.0,1906.0
+Kedzie Ave & 38th St,0.3987770624578203,0.0,2.0
+Public Rack - Garfield Park Conservatory,0.39853919062913695,0.0,1.0
+Lake Park Ave & 53rd St,0.3984012122936765,276.0,807.0
+St. Clair St & Erie St,0.3981885624533782,760.0,1805.0
+Public Rack - Kinzua Ave & Devon Ave,0.3977429657060912,3.0,5.0
+South Chicago Ave & Elliot Ave,0.3976453039903987,0.0,2.0
+Public Rack - Austin & Higgins,0.3976453039903987,0.0,2.0
+Pulaski Rd & 84th St,0.39763237592808026,0.0,0.0
+Public Rack - Laflin St & 51st St,0.39749049239490714,0.0,2.0
+Public Rack - Hiawatha Ave & Minnehaha Ave,0.39733974306802733,0.0,1.0
+Public Rack - Avenue M & 132nd St,0.39680303778507264,0.0,1.0
+Public Rack - Pulaski & Rosemont,0.3950987316598647,0.0,0.0
+Halsted St & 18th St,0.3939788771096672,185.0,566.0
+Kilpatrick Ave & Grand Ave,0.3932593215575133,9.0,17.0
+State St & 95th St,0.39317667480514634,29.0,63.0
+Public Rack - Mulligan Ave & 56th St,0.3921069786528092,0.0,1.0
+Public Rack - Robert Fulton Elementary School,0.39121618785261136,0.0,3.0
+Public Rack - Natoma Ave & 61st St,0.3905244592468016,0.0,1.0
+Vernon Ave & 79th St,0.39031268438406963,4.0,7.0
+Public Rack - Michigan Ave & 121st St,0.3897417641947597,0.0,2.0
+Hermitage Ave & Polk St,0.38902706001890436,269.0,676.0
+Public Rack - Penn Elementary School / KIPP Ascend Middle School,0.3888601364959092,0.0,1.0
+Public Rack - Prairie Ave & 47th St,0.3869453511025714,3.0,11.0
+Public Rack - Irving Park Rd & Melvina Ave,0.384988872934149,0.0,1.0
+Public Rack - Western Ave & 118th St,0.3848331353003275,0.0,2.0
+Weekend Night Parking Area C,0.3837292161998847,0.0,0.0
+Public Rack - Pulaski & Ardmore,0.38367820358430066,0.0,1.0
+Public Rack - Exchange Ave & 73rd Pl,0.38367820358430066,0.0,0.0
+Clark St & Jarvis Ave,0.38347264593898395,66.0,134.0
+Western Ave & 62nd St,0.38282302514102695,0.0,1.0
+Public Rack - Odell & Talcott,0.38244515113780825,0.0,0.0
+Public Rack - Central Park & Peterson,0.38244515113780825,0.0,0.0
+Public Rack - Monticello & Lawrence,0.38244515113780825,0.0,0.0
+Public Rack - Pratt Ave & Odell Ave,0.3821778320893198,0.0,1.0
+Public Rack - Laramie Ave & Warwick Ave,0.3819215673155256,0.0,4.0
+Halsted St & 73rd St,0.3814637401737386,1.0,3.0
+Public Rack - Lowe Park,0.3814042350958494,0.0,1.0
+Public Rack - Karlov Ave & Milwaukee Ave,0.380972998985844,2.0,3.0
+Lockwood Ave & Wrightwood Ave,0.3805895763251184,17.0,37.0
+Jefferson St & Monroe St,0.3799358350205254,334.0,967.0
+Public Rack - Christiana Ave & Archer Ave,0.37945485145301266,0.0,1.0
+Cottage Grove Ave & 63rd St,0.37804644129278164,66.0,122.0
+Marshfield Ave & 44th St,0.37766418356550363,9.0,11.0
+Ellis Ave & 58th St,0.37565391585863805,491.0,1147.0
+Public Rack - Irving Park Rd & Parkside Ave,0.373820310723587,0.0,0.0
+Central Park Ave & Ohio St,0.3725158228557478,6.0,15.0
+Racine Ave & 13th St,0.37240166581888445,66.0,170.0
+Public Rack - Milwaukee Ave & Waveland Ave,0.3709580148352797,0.0,0.0
+Public Rack - Overhill Ave & Touhy Ave,0.36947260141703314,0.0,1.0
+Public Rack - Hamlin Ave & Grand Ave,0.36669944161604523,0.0,1.0
+Public Rack - Irving Park Rd & Menard Ave,0.3658095047637894,0.0,0.0
+Leavitt St & Division St,0.3609939039277314,178.0,388.0
+Central Park Ave & North Ave,0.360992860277673,39.0,61.0
+Public Rack - Nordica & Archer,0.3609540798583652,1.0,2.0
+Damen Ave & Leland Ave,0.36030433965109654,239.0,589.0
+Public Rack - Milwaukee Ave & Lawrence Ave,0.35884459579202804,2.0,3.0
+Public Rack - Wentworth Ave & 103rd St,0.3584844223827431,0.0,1.0
+Public Rack - Wood St & 47th St,0.35745171321286107,0.0,1.0
+Public Rack - Racine Ave & 74th St,0.35706306083549294,0.0,2.0
+Public Rack - Tripp Ave & North Ave,0.3568463913664417,0.0,1.0
+Public Rack - Kedzie Ave & Pershing Rd,0.3561277969066222,0.0,0.0
+Public Rack - Michigan Ave & 119th St,0.35586325344245573,0.0,2.0
+Clark St & Grace St,0.35575244847907933,433.0,1027.0
+Public Rack - Emerald Ave & 45th St,0.3557427790944464,0.0,0.0
+Public Rack - Central Park Ave & Fulton Blvd,0.3541230424800336,0.0,3.0
+East End Ave & 87th St,0.3520386650003599,3.0,5.0
+Cottage Grove Ave & 47th St,0.35145986033366816,46.0,71.0
+Public Rack - Elston Ave & Gunnison St,0.3504348260664483,0.0,3.0
+Ashland Ave & Garfield Blvd,0.3503983793202457,2.0,6.0
+Public Rack - Halsted St & 64th St,0.34956368865718696,0.0,3.0
+Southport Ave & Wellington Ave,0.349200652786431,534.0,1240.0
+Lincoln Ave & Roscoe St*,0.3485742561023601,351.0,879.0
+LaSalle St & Illinois St,0.3480278225766714,823.0,2493.0
+Normal Ave & Archer Ave,0.34763287493118256,69.0,127.0
+Troy Ave & 27th St,0.346760943368991,2.0,2.0
+Public Rack - 85th Pl & Pulaski Rd,0.3455336541401484,0.0,2.0
+Kenosha Ave & Wellington Ave,0.34465243464377965,29.0,33.0
+Karlov Ave & Madison St,0.3444324633742569,6.0,9.0
+Public Rack - Lake Shore Dr & Hayes Dr,0.34358282927982525,0.0,1.0
+Public Rack - Nina Ave & Avondale Ave,0.3435578441124793,0.0,1.0
+Clinton St & Lake St,0.33787642376797533,795.0,2162.0
+Racine Ave & Wrightwood Ave,0.3375211454511858,252.0,621.0
+Avenue L & 114th St,0.3371973507492845,1.0,1.0
+Public Rack - Buffalo Ave & 133rd St,0.33587598257162227,0.0,3.0
+Greenview Ave & Diversey Pkwy,0.3354960000019851,237.0,572.0
+Ravenswood Ave & Irving Park Rd,0.3354960000019851,238.0,525.0
+Sacramento Ave & 51st St,0.3352370162034636,0.0,4.0
+Public Rack - Jonathan Y Scammon Public School,0.3345199399125965,2.0,3.0
+Public Rack - Neenah & Archer,0.3337758993400077,0.0,1.0
+Public Rack - Ewing Ave & 99th St,0.3335460662500765,0.0,0.0
+Public Rack - Vincennes Ave & 77th St,0.3329344345751221,0.0,1.0
+Sheridan Rd & Lawrence Ave,0.32820868726848357,265.0,633.0
+Halsted St & 96th St,0.32810167091065606,6.0,12.0
+Central Park Ave & Bloomingdale Ave,0.32782032824495405,61.0,168.0
+W Washington Blvd & N Peoria St,0.3272123846918017,87.0,200.0
+Public Rack - Northwest Hwy & Neva Ave,0.32702035808674035,0.0,2.0
+Leavitt St & North Ave,0.32675901176443695,269.0,456.0
+Loomis St & Jackson Blvd,0.32662038081178496,269.0,632.0
+Ashland Ave & 78th St,0.3264136094035777,2.0,9.0
+Stony Island Ave & 82nd St,0.32546345387379044,3.0,6.0
+Public Rack - Houston Ave & 130th St,0.32533753420915645,0.0,3.0
+May St & Taylor St,0.3248784831521203,539.0,1388.0
+Richmond St & Diversey Ave,0.32331999581150567,101.0,269.0
+Public Rack - Central Ave & George St,0.3232569264999084,0.0,0.0
+Troy St & Jackson Blvd,0.3224435627895911,5.0,4.0
+Clinton St & Washington Blvd,0.32160801532848593,1417.0,3360.0
+Public Rack - Spaulding Ave & Foster Ave,0.3198514784285031,0.0,3.0
+Public Rack - Michigan Ave & 107th St,0.3194824650049148,0.0,1.0
+Cicero Ave & Flournoy St,0.3186935023664121,4.0,5.0
+Halsted St & 59th St,0.3182488017817714,1.0,2.0
+Public Rack - Milwaukee Ave & Warner Ave,0.31750113796613205,0.0,2.0
+Public Rack - Perry Ave & 111th St,0.3166422148678934,0.0,1.0
+Clarendon Ave & Leland Ave,0.31485667922247773,219.0,632.0
+Commercial Ave & 83rd St,0.3095848254028435,7.0,9.0
+Knox Ave & Montrose Ave,0.30730910969074027,57.0,144.0
+Public Rack - Langley Ave & Oakwood Blvd,0.3071625726602163,3.0,5.0
+Public Rack - Pulaski Rd & Lake St,0.3055661351493508,1.0,1.0
+Public Rack - Abbott Park,0.3055257890595655,0.0,3.0
+Ashland Ave & Wrightwood Ave,0.3047794041154335,215.0,518.0
+Burley Ave & 91st St,0.3047402452457659,0.0,2.0
+Ashland Ave & Lake St,0.30382687584995777,250.0,575.0
+Public Rack - Pullman - Ross Dress for Less,0.3037197381687967,0.0,4.0
+Public Rack - Maplewood Ave & 47th St,0.3035223976374864,0.0,1.0
+Public Rack - Eberhart Ave & 61st St,0.3029726327502473,0.0,1.0
+Public Rack - Torrence Ave & 98th St,0.302448048287985,0.0,1.0
+Western Ave & Division St,0.302092564326163,213.0,478.0
+Public Rack - Francisco Ave & Touhy Ave,0.3014009345082177,0.0,0.0
+Wells St & Hubbard St,0.3011127702172755,856.0,2528.0
+Public Rack - Kimbark Ave & 67th St,0.3010119163482809,1.0,2.0
+Public Rack - Pulaski Rd & 41st,0.30010147027548995,0.0,0.0
+Western Ave & 104th St,0.299988106562254,6.0,7.0
+Public Rack - Chappel Ave & 71st St,0.2995887882853887,0.0,1.0
+Lincoln Ave & Winona St,0.29922646676919534,84.0,186.0
+Public Rack - Spencer Elementary Technology Academy,0.2990869490972179,0.0,1.0
+Public Rack - Grand Ave & Lawndale Ave,0.2990869490972179,0.0,1.0
+Public Rack - Latrobe Ave & Lake St,0.2990869490972179,0.0,1.0
+Public Rack - Waller Ave & Chicago Ave,0.2990869490972179,0.0,1.0
+Public Rack - Justine St & 87th St,0.298424005178753,0.0,2.0
+Woodlawn Ave & Lake Park Ave,0.2980028517511674,65.0,145.0
+Wentworth Ave & 63rd St,0.2975914938682749,13.0,22.0
+Sheffield Ave & Webster Ave,0.29729577188479633,658.0,1480.0
+Plainfield & Irving Park,0.29615494040373425,0.0,0.0
+Public Rack - Central Park Ave & Fillmore St,0.295280992639124,0.0,1.0
+Public Rack - Milwaukee Ave & Pensacola Ave,0.294990112295413,2.0,6.0
+Stony Island Ave & 67th St,0.29416469343003976,16.0,37.0
+Public Rack - Western Ave & 116th St,0.2940247763695631,0.0,0.0
+Greenwood Ave & 47th St,0.2934716727928368,106.0,218.0
+Public Rack - Central Park Ave & Ogden Ave,0.29338771167194905,1.0,2.0
+Public Rack - Pulaski Rd & Polk St,0.29211609350683837,0.0,0.0
+Public Rack - Central & Berteau,0.29178864891147227,0.0,2.0
+Public Rack - Menard Ave & Adams Blvd,0.29085101803569285,0.0,1.0
+Public Rack - Muskegon Ave & 89th St,0.29032924528391424,0.0,1.0
+Public Rack - Laramine Ave & Winnemac Ave,0.29013455123819676,1.0,4.0
+Princeton Ave & 47th St,0.28926865604793345,17.0,30.0
+Public Rack - Parkside & Elston,0.288936936186867,0.0,0.0
+Augusta Blvd & Laramie Ave,0.2886264954598302,2.0,4.0
+Public Rack - Norwood Park Station,0.28777493778842816,2.0,6.0
+Public Rack - Central Park & Bryn Mawr,0.2859080295206421,0.0,1.0
+Francisco Ave & Montrose Ave,0.2857440641196482,45.0,67.0
+Public Rack - Yates Ave & 100th St,0.28528510253254125,0.0,0.0
+Public Rack - Pulaski Rd & Roosevelt Rd,0.2849361952533531,0.0,0.0
+Public Rack - Homan Ave & Lake St,0.28471226698623503,0.0,1.0
+Weekend Night Parking Area D,0.2844825330368645,0.0,0.0
+Public Rack - Nordica Ave & Addison St,0.28420218931944674,0.0,0.0
+Dodge Ave & Main St,0.28401829975611187,25.0,55.0
+Blackstone Ave & Hyde Park Blvd,0.28365155824856364,221.0,606.0
+Public Rack - Ashland Ave & 63rd St,0.28314227465325537,0.0,1.0
+Francisco Ave & Hollywood Ave,0.2815147818769205,4.0,5.0
+Stewart Ave & 63rd St,0.28126042727825984,3.0,3.0
+Keeler Ave & Roosevelt Rd,0.2810479674963259,1.0,2.0
+Franklin St & Monroe St,0.2807383804835498,639.0,1382.0
+Milwaukee Ave & Cuyler Ave,0.2797277870827698,52.0,78.0
+Public Rack - Kedvale Ave & 63rd St E,0.2795635310454891,0.0,1.0
+Public Rack - Bryn Mawr Ave & Milwaukee Ave,0.2792040318018987,0.0,1.0
+Public Rack - Neva Ave & Grand Ave,0.27793823507075693,0.0,0.0
+Halsted St & Maxwell St,0.27682367231376726,537.0,1349.0
+Larrabee St & North Ave,0.2756482325643584,296.0,731.0
+State St & Pearson St,0.2753045020889046,374.0,873.0
+Public Rack - Rockwell Ave & Touhy Ave,0.2750789596564799,4.0,5.0
+Public Rack - Kenneth Ave & 63rd St E,0.2748383682602176,0.0,1.0
+Sheffield Ave & Waveland Ave,0.27475591931062254,665.0,1396.0
+Financial Pl & Ida B Wells Dr,0.2709881918414321,452.0,1153.0
+Rockwell St & Archer Ave,0.26988828773697193,0.0,4.0
+Public Rack - Kedzie Ave & 62nd Pl,0.26865050551935143,0.0,3.0
+Lowell Ave & Armitage,0.2682744201688734,0.0,0.0
+Public Rack - S. Kilpatrick and W. 79th,0.2680948355254986,1.0,2.0
+Public Rack - Linder Ave & Archer Ave,0.2675748046202751,0.0,1.0
+St. Louis & 71st St,0.26565156026611714,3.0,5.0
+Fort Dearborn Dr & 31st St,0.2654032404893947,79.0,227.0
+Public Rack - Oketo Ave & Belmont Ave,0.2651480956501923,0.0,0.0
+Public Rack - Milwaukee Ave & Sunnyside Ave,0.26402491784317983,0.0,0.0
+Western Ave & Roscoe St,0.2639738162499406,141.0,273.0
+Public Rack - Avenue J & 106th St,0.2639420808245232,0.0,0.0
+Orleans St & Chestnut St (NEXT Apts),0.2631746563813578,319.0,831.0
+Public Rack - King Dr & Oakwood Blvd,0.2626730473593101,0.0,1.0
+Public Rack - Laporte Ave & Armitage Ave,0.2621971517946915,0.0,1.0
+Carpenter St & Huron St,0.2621091268038701,416.0,960.0
+Public Rack - Oketo & Northwest Hwy,0.2616135681047577,0.0,0.0
+Public Rack - Avers Ave & Ogden Ave,0.26158934176459986,0.0,1.0
+Southport Ave & Irving Park Rd,0.2609379917746064,311.0,763.0
+Ada St & 113th St,0.2608572144442685,0.0,0.0
+Public Rack - Normandy Ave & Archer Ave,0.26052292529154647,0.0,1.0
+Public Rack - Walden Pkwy & 99th St,0.26047924300056546,0.0,1.0
+Public Rack - Kildare Ave & Division Ave,0.25998750909087004,0.0,2.0
+Sacramento Blvd & Franklin Blvd,0.258376342578675,26.0,46.0
+Homan Ave & 77th St,0.2579233187167003,0.0,0.0
+Public Rack - Harlem & Palatine,0.257352932574977,0.0,1.0
+Public Rack - Chase Ave & Touhy Ave - NE,0.25732784324375674,1.0,5.0
+Public Rack - Kedzie & 103rd St - W,0.2572251940540397,0.0,0.0
+Cottage Grove Ave & 78th St,0.25615868771037287,2.0,2.0
+Public Rack - Kostner Ave & Lake St,0.2560160520079593,0.0,2.0
+Western Ave & Gunnison St,0.2558154450542919,32.0,44.0
+Wood St & Chicago Ave,0.25544673914912386,307.0,715.0
+Public Rack - Newcastle & Archer,0.25509413569016687,0.0,0.0
+Public Rack - Avers & Lawrence,0.2547313630589609,7.0,8.0
+Public Rack - Bradley Park,0.25450047066662784,0.0,0.0
+Public Rack - Orville T Bright School,0.25450047066662784,0.0,0.0
+Public Rack - Western Blvd & 52nd St,0.2543082830339755,0.0,1.0
+Public Rack - South Shore High School,0.2532769415430863,0.0,0.0
+Public Rack - 10101 S Stony Island Ave,0.2512608520274161,0.0,1.0
+Public Rack - Kingston Ave & 75th St,0.24915789374002284,0.0,0.0
+Sheridan Rd & Buena Ave,0.24884820196768304,433.0,969.0
+Eggleston Ave & 69th St,0.2487668812363829,7.0,11.0
+Wentworth Ave & 35th St,0.24771176331590103,81.0,261.0
+Public Rack - Harriet E Sayre Public School,0.2460650551968371,0.0,0.0
+Public Rack - Ewing Ave & 106th St,0.24514700126660108,0.0,0.0
+Ashland Ave & 74th St,0.24476675207285054,3.0,6.0
+Pulaski Rd & Congress Pkwy,0.2441850235092224,5.0,4.0
+Wilton Ave & Diversey Pkwy,0.24365985732587334,601.0,1121.0
+Public Rack - Pulaski Rd & Stevens Ave,0.243596734783423,0.0,0.0
+Public Rack - Central Ave & Pensacola Ave,0.24226799126830897,1.0,2.0
+Public Rack - Troy & 111th St,0.24196844681886587,0.0,2.0
+Public Rack - Kostner & Peterson,0.2419594658684233,1.0,2.0
+Public Rack - Harvey Ave & North Ave,0.2411531088068781,0.0,0.0
+Public Rack - Linder & 51st,0.24104908043236814,0.0,0.0
+Public Rack - Brainerd Park,0.24088049432046735,0.0,1.0
+Ellis Ave & 55th St,0.24074327417394073,1125.0,2816.0
+Public Rack - Western Blvd & 49th St,0.2401216072801303,4.0,4.0
+State St & 79th St,0.2397554182066433,13.0,16.0
+Stony Island Ave & South Chicago Ave,0.2396828850846139,3.0,5.0
+State St & 29th St,0.2395821464421112,51.0,113.0
+Public Rack - Oakley Ave & 50th Pl,0.23915979382940322,0.0,1.0
+Public Rack - Nordica Ave & Higgins Ave,0.23906471844196509,0.0,1.0
+Public Rack - Lorel Ave & Chicago Ave,0.23751589379875362,0.0,2.0
+Public Rack - Newcastle Ave & Belmont Ave,0.23721035096483764,0.0,0.0
+Public Rack - Laflin St & 79th St,0.23561338685762734,0.0,1.0
+Public Rack - Pullman - Planet Fitness,0.2341608022018281,0.0,0.0
+N Southport Ave & W Newport Ave,0.23406718352767894,66.0,96.0
+Bosworth Ave & Howard St,0.23399518205738531,48.0,76.0
+Public Rack - Wilbur Wright College North,0.23325531855720613,0.0,0.0
+Kenneth Ave & 50th St,0.23319453368373538,4.0,3.0
+Meade Ave & Addison St,0.23211014159981372,6.0,5.0
+Indiana Ave & 31st St,0.22977611736850143,205.0,473.0
+Public Rack - Melvina & Foster,0.22898733961365758,3.0,6.0
+Elizabeth St & 92nd St,0.22896725026933962,2.0,5.0
+Public Rack - Green St & 103rd St,0.22890711568181535,0.0,0.0
+Eckhart Park,0.22885654861373858,327.0,821.0
+Ogden Ave & Roosevelt Rd,0.22806874098223703,79.0,179.0
+Public Rack - Central & Leland,0.22743807820545212,1.0,0.0
+Public Rack - Neenah & Dakin,0.22663402330761678,0.0,0.0
+Ashland Ave & 50th St,0.22621003716112173,12.0,19.0
+Public Rack - Ashland Ave & 71st St,0.22613479398886518,0.0,2.0
+Public Rack - Normal Blvd & 61st Pl,0.22587620711982553,0.0,1.0
+Cottage Grove Ave & 51st St,0.2258461310752768,50.0,88.0
+Public Rack - Minnehaha Ave & Devon Ave,0.2256623703226279,0.0,2.0
+Cherry Ave & Blackhawk St,0.22502814764528623,86.0,200.0
+Public Rack - Oak Park & Higgins,0.2249645824519226,0.0,0.0
+Public Rack - Ewing Ave & 102nd St,0.22465280733430285,0.0,0.0
+Public Rack - Torrence Ave  & 106th St,0.224641528588099,0.0,0.0
+Larrabee St & Oak St,0.2243751743936235,367.0,910.0
+Stony Island Ave & 90th St,0.22420306124534015,1.0,3.0
+Public Rack - Cottage Grove & 86th St,0.22373401487462322,1.0,3.0
+Public Rack - Independence Blvd & Roosevelt,0.22341276586091666,0.0,0.0
+Public Rack - Ozman & Talcott,0.2232515593870137,0.0,0.0
+Shields Ave & 43rd St,0.22228886313830581,12.0,23.0
+Canal St & Taylor St,0.22150607315499515,252.0,574.0
+Public Rack - Leader & Caldwell,0.2209736832473998,1.0,2.0
+Public Rack - Ozanam Ave & Devon Ave,0.22018027481357585,0.0,0.0
+Public Rack - Higgins Ave & Neva Ave,0.21939531751421443,0.0,1.0
+Public Rack - Kostner Ave & North Ave,0.21921593227078326,0.0,0.0
+Public Rack - Newcastle Ave & Belden Ave,0.21838421558962784,0.0,0.0
+Public Rack - Meade Ave & Archer Ave,0.21717466598187274,0.0,0.0
+Public Rack - Lafayette Ave & 87th St SW,0.2165020724986134,0.0,0.0
+Public Rack - Newcastle Ave & Wellington Ave,0.21569460599941853,0.0,0.0
+Racine Ave & Washington Blvd,0.21504072532049764,241.0,490.0
+Public Rack - Pulaski Rd & Lexington St,0.2145484054490124,0.0,1.0
+Public Rack - Stony Island & 87th St,0.2134093395371897,0.0,0.0
+Public Rack - Kolin Ave & Archer Ave,0.21337955284842475,0.0,1.0
+Public Rack - Princeton Ave & 43rd St,0.21333249862216347,0.0,0.0
+Public Rack - Kostner Ave & 16th St,0.21311002138842447,0.0,0.0
+Public Rack - Oak Park Ave & Foster Ave,0.21269595081196946,0.0,0.0
+Public Rack - Halsted St & 41st St,0.212379243654002,0.0,0.0
+State St & 123rd St,0.2122607196814839,0.0,2.0
+Public Rack - Pulaski Rd & Grenshaw St,0.21177837449385922,0.0,0.0
+S Michigan Ave & E 118th St,0.21138749728295947,1.0,1.0
+Public Rack - McVicker Ave & Grand Ave,0.21024050699764696,0.0,1.0
+MLK Jr Dr & 29th St,0.21004843127352946,736.0,1481.0
+Public Rack - Milwaukee Ave & Haussen Ct,0.20930957632965208,9.0,12.0
+Public Rack - Mason Ave & Archer Ave,0.20904889460940904,0.0,1.0
+California Ave & 21st St,0.2089019372933433,40.0,51.0
+Public Rack - Marquette Ave & 79th St,0.20827296382286717,0.0,0.0
+Public Rack - Kedzie Ave & 54th St - SW,0.20741228241438134,0.0,1.0
+Public Rack - Cottage Grove & 84th St,0.20721649651477841,0.0,1.0
+Public Rack - Kedzie Ave & Arthington St,0.20721649651477841,0.0,0.0
+Public Rack - 61st St & Melvina Ave,0.2067734611151818,0.0,0.0
+Public Rack - Ashland Ave & 45th St,0.20653050157478275,0.0,1.0
+Public Rack - Cottage Grove Ave & 75th St,0.20614456076622192,0.0,0.0
+Public Rack - Yates Blvd & Exchange Ave,0.20523098581122876,0.0,0.0
+Public Rack - Lake Park Ave & 44th St,0.20453602795615003,0.0,0.0
+Logan Blvd & Elston Ave,0.20391006051397773,232.0,460.0
+Public Rack - Linder Ave & Belmont Ave,0.20367336569243974,0.0,0.0
+Public Rack - Austin Ave & Archer Ave,0.2032410757207667,0.0,0.0
+Public Rack - Osceola Ave & Touhy Ave,0.2032410757207667,0.0,0.0
+Western Ave & Monroe St,0.20310629778729528,73.0,153.0
+Public Rack - Oleander Ave & Addison St,0.20295149086813838,0.0,0.0
+Sheridan Rd & Noyes St (NU),0.201972416936015,374.0,856.0
+Public Rack - Miami Ave & Milwaukee Ave,0.20168706631774114,0.0,1.0
+Public Rack - Paul Revere Elementary School,0.20168706631774114,0.0,1.0
+Public Rack - Ottowa Ave & Touhy Ave,0.2015876019197898,0.0,0.0
+Public Rack - Baltimore Ave & 132nd St,0.20153746800547181,0.0,1.0
+Public Rack - Karlov Ave & 26th St,0.20091694379915195,0.0,0.0
+Public Rack - Kostner Ave & Wrightwood Ave,0.20039432514337555,1.0,0.0
+Public Rack - Lafayette Ave & 119th St,0.19879135685197652,0.0,0.0
+Troy St & Elston Ave,0.19805323272768185,104.0,214.0
+Public Rack - Cicero Ave & Le Moyne St - midblock,0.1975700383352785,0.0,0.0
+Public Rack - Ewing Ave & 96th St S,0.1975700383352785,0.0,0.0
+Public Rack - Halsted St & 109th St,0.19707274261887633,0.0,0.0
+Public Rack - Ewing Ave & 106th St NW,0.19707274261887633,0.0,0.0
+Public Rack - Martin Luther King Dr & 69th St,0.19707274261887633,0.0,0.0
+Public Rack - Ave N & 106th St,0.19705675921191812,0.0,0.0
+Public Rack - Central Ave & Congress Pkwy,0.19702345445100897,0.0,1.0
+Public Rack - Oglesby Ave & 105th St,0.1962882446411082,0.0,0.0
+Public Rack - Normandy Ave & Raven St,0.19590448599147098,0.0,0.0
+Public Rack - Mackinaw Ave & 108th St,0.19499714813785585,0.0,0.0
+Public Rack - Hiawatha Park,0.19492682571785228,0.0,0.0
+Public Rack - Mackinaw Ave & 106th St,0.19469745057485024,0.0,0.0
+Public Rack - Chase Ave & Touhy Ave - NW,0.19447799901880433,0.0,0.0
+Public Rack - Prairie Ave & Garfield Blvd N,0.19321782627193573,4.0,2.0
+Public Rack - Central Park Ave & 16th St,0.19286035852516845,0.0,0.0
+Public Rack - Panama Ave & Forest Preserve Ave,0.19253103657015708,0.0,0.0
+Public Rack - Harlem & Summerdale,0.19253103657015708,0.0,0.0
+Public Rack - Western Ave & 62nd St,0.1919788705646699,0.0,1.0
+Public Rack - May St & 87th St,0.1919788705646699,0.0,1.0
+Public Rack - Komensky Ave & 63rd St,0.19120138050325255,0.0,1.0
+Baltimore Ave & 87th St,0.1910935995937004,16.0,30.0
+Weekend Night Parking Area A,0.19089088355779762,0.0,0.0
+Weekend Night Parking Area B,0.19089088355779762,0.0,0.0
+Wrigley Events Parking Area,0.19089088355779762,0.0,0.0
+Public Rack - Devon Ave & Minnehaha Ave (east),0.19073506715925348,0.0,1.0
+Public Rack - Devon Ave & Central Ave,0.1906135771220826,0.0,0.0
+Public Rack - Normal Ave & 72nd St,0.1904445817177801,0.0,0.0
+Public Rack - Christiana & Lincoln,0.19014957800507654,1.0,1.0
+Public Rack - Western Ave & 106th St - East,0.1896907851782165,0.0,0.0
+Ashland Ave & 63rd St,0.18960981428202275,5.0,5.0
+Public Rack - Jeffery Blvd & 83rd St,0.18885560516172833,0.0,1.0
+Public Rack - Hamlin Ave & Madison St,0.18728119596672424,0.0,0.0
+Racine Ave & Randolph St,0.1857086971910658,199.0,386.0
+Damen Ave & 33rd St,0.18512754687129335,4.0,2.0
+Public Rack - Bishop St & 46th St,0.18384764529324546,1.0,1.0
+Public Rack - Kedzie Ave & 61st Pl W,0.18243435711674932,0.0,2.0
+Public Rack - Marshfield Ave & 45th St,0.18231470919963674,0.0,1.0
+Public Rack - Houston Ave & 131st St,0.18175467839358234,1.0,0.0
+Public Rack - Rockwell Ave & 71st St,0.18132701263034523,0.0,2.0
+NEW HASTINGS,0.1810850702416834,0.0,1.0
+Public Rack - May St & 78th St,0.1810840851004492,0.0,1.0
+Public Rack - Torrence Ave & 103rd St,0.17988964943009128,0.0,0.0
+Public Rack - Hyde Park Blvd & 53rd St,0.17988099317007977,22.0,37.0
+Public Rack - Sangamon St & 87th St,0.17909026690062083,0.0,1.0
+Public Rack - Wolcott Ave & 56th St,0.17909026690062083,0.0,1.0
+Public Rack - Damen & 87th,0.1787148315990883,0.0,2.0
+Public Rack - 53rd St & Indiana Ave,0.1781457480068064,0.0,0.0
+Public Rack - Avondale Ave & Addison St,0.1780747152418207,2.0,1.0
+Public Rack - Mason Ave & Roosevelt Rd,0.17805076619058774,0.0,2.0
+Virginia Ave & Catalpa Ave,0.17790237072254636,8.0,10.0
+Halsted St & Polk St,0.177671963123218,899.0,2141.0
+Public Rack - Pullman - Walmart,0.17688469200453347,0.0,3.0
+Western Ave & Fillmore St,0.17680386052508473,159.0,295.0
+Michigan Ave & Washington St,0.17614179355834392,887.0,2549.0
+Paulina St & Howard St,0.17589280409502056,90.0,204.0
+Public Rack - California Ave & Pershing Rd,0.17550078451930248,0.0,0.0
+Public Rack - Morgan St & 87th St,0.17521883509334468,0.0,1.0
+Public Rack - Honore St & 87th St - SE,0.1750573229091845,0.0,1.0
+Public Rack - Halsted St & 95th St - SW,0.17426816849748902,0.0,0.0
+Public Rack - Lawndale Ave & Polk St,0.17406006927522336,0.0,0.0
+Public Rack - Honore St & 87th St,0.17396537123746578,0.0,1.0
+Public Rack - Hoyne Ave & 51st St,0.1737620023264103,0.0,1.0
+Public Rack - Western Blvd & 53rd St,0.17274582777646635,0.0,1.0
+Public Rack - Ashland Ave & 45th St  S,0.17274582777646635,0.0,1.0
+Jeffery Blvd & 76th St,0.17255688609711836,5.0,3.0
+Public Rack - Sayre Ave & 59th St,0.17246128301800057,0.0,0.0
+Public Rack - Ewing Ave & 107th St,0.17246128301800057,0.0,0.0
+Public Rack - Archer Park,0.17213572674719418,0.0,0.0
+Public Rack - Rutherford & 53rd,0.17213572674719418,0.0,0.0
+Public Rack - Kimball & Ardmore,0.1721120470524719,2.0,3.0
+Public Rack - Lowe Ave & 94th St,0.1718505116229247,0.0,0.0
+Public Rack - Ellis Ave & 132nd Pl,0.1713854946651525,0.0,1.0
+Larrabee St & Kingsbury St,0.17054601169279152,889.0,2081.0
+Public Rack - McVicker & 52nd,0.1702037875703383,0.0,0.0
+Archer (Damen) Ave & 37th St,0.16978385561744905,26.0,38.0
+Public Rack - May St & 63rd St,0.16881406916664776,0.0,1.0
+Public Rack - Lorel Ave & Grand Ave,0.16875821589490048,0.0,0.0
+Princeton Ave & Garfield Blvd,0.16872871453666777,19.0,33.0
+Public Rack - Mason Ave & Milwaukee Ave,0.16845599714949172,0.0,0.0
+Public Rack - Stony Is Ave & 73rd St,0.16841955465715144,0.0,1.0
+Public Rack - Vincennes Ave & 87th St,0.16826216858864185,0.0,1.0
+Public Rack - Pulaski Rd & 83rd St,0.16735582086163933,0.0,0.0
+Public Rack - Roscoe St & Osceola Ave,0.16735582086163933,0.0,0.0
+Public Rack - Loomis Blvd & 83rd St,0.16692159780089438,0.0,1.0
+Public Rack - Damen Ave & 84th St,0.16692159780089438,0.0,1.0
+Public Rack - Racine Ave & 83rd St,0.16687247711258973,0.0,1.0
+Public Rack - Washtenaw Ave & 63rd St,0.1665686816376932,0.0,1.0
+Public Rack - Western Ave & 110th St,0.16639977468551143,1.0,0.0
+Emerald Ave & 28th St,0.1654228562274399,90.0,223.0
+Public Rack - Brooks Park,0.16472222988630283,0.0,0.0
+Public Rack - Cottage Grove Ave & 92nd St,0.16398849401274945,0.0,0.0
+Public Rack - Pulaski Rd & 40th St,0.16377055974229576,0.0,0.0
+Paulina St & Montrose Ave,0.1625672603351938,233.0,463.0
+Public Rack - Lamon Ave & Archer Ave,0.16231745143957435,0.0,0.0
+Kingsbury St & Erie St,0.16181603695519042,892.0,2114.0
+State St & 76th St,0.16174826883184654,4.0,3.0
+Public Rack - Ashland Ave & 46th St,0.1614041941400404,0.0,1.0
+Public Rack - Throop St & 48t ST,0.1614041941400404,0.0,1.0
+Public Rack - Kedzie Ave & 54th Pl,0.1614041941400404,0.0,1.0
+Lawndale Ave & 16th St,0.16123691483813146,2.0,3.0
+Public Rack - S Menard & W 63rd,0.16072848639034526,0.0,0.0
+Public Rack - Richmond St & Thorndale Ave,0.16050972383469442,0.0,0.0
+Public Rack - Halsted St & 111th St,0.1604312233955457,0.0,0.0
+Public Rack - State ST & 42nd St,0.15988949800398108,1.0,1.0
+Leavitt St & Archer Ave,0.15969731193561282,75.0,138.0
+State St & 35th St,0.1594497226227056,269.0,569.0
+Public Rack - Kedvale Ave & 26th St,0.15918952592463112,0.0,0.0
+Public Rack - Mont Clare Ave & Higgins Ave,0.15872607938338998,1.0,0.0
+Public Rack - Laflin St &51st ST,0.1583380290640676,0.0,1.0
+"Public Rack - Senka ""Edward Duke"" Park",0.1576116436440237,0.0,1.0
+Ashland Ave & Grace St,0.1574222568295985,303.0,694.0
+Woodlawn Ave & 55th St,0.15706873426058504,663.0,1426.0
+Sheffield Ave & Fullerton Ave,0.15700888622778278,950.0,2140.0
+Public Rack - Crandon Ave & 80th St,0.15694664518767837,0.0,1.0
+Public Rack - W. Talcott & N. Oriole,0.1567318138290964,0.0,0.0
+Public Rack - Neola & Northwest Hwy,0.1567318138290964,0.0,0.0
+Public Rack - Harlem and W. 59th,0.15571894022896623,0.0,0.0
+Public Rack - Racine Ave & 76th,0.15467659647548374,0.0,1.0
+Public Rack - Winchester Ave & 87th St,0.15467659647548374,0.0,1.0
+Public Rack - Hermitage & 83rd St,0.15467659647548374,0.0,1.0
+Public Rack - Horner & 85th,0.15467659647548374,0.0,1.0
+Public Rack - Ashland Ave & 73rd St,0.15467659647548374,0.0,1.0
+Public Rack - Clyde Ave & 87th St,0.15424794966448718,0.0,0.0
+Public Rack - S Kostner Ave & W 18th Pl,0.15360622054407103,0.0,0.0
+Public Rack - Western Ave & 111th St - SE,0.15356510563516906,0.0,0.0
+Pulaski Rd & 60th St,0.1532794137073548,3.0,1.0
+Public Rack - Lotus Ave & Harrison St,0.15321495519155262,0.0,1.0
+Public Rack - Ford City Mall,0.15261853436169107,0.0,0.0
+Ashland Ave & Archer Ave,0.15208774657561938,57.0,111.0
+Spaulding Ave & Division St,0.15156870915973736,70.0,164.0
+Public Rack - Back of the Yards Park,0.15140576283254314,0.0,1.0
+Tripp Ave & 31st St,0.15089271919243818,2.0,1.0
+Bernard St & Elston Ave,0.15074707816502145,64.0,84.0
+Public Rack - Brighton Park Branch Chicago Library,0.15058306892105566,0.0,1.0
+Public Rack - Division St & Christiana Ave,0.14975958144957807,1.0,1.0
+Public Rack - Ashland Ave & 74th St,0.14949130823544673,0.0,1.0
+Public Rack - Damen & 81st,0.14949130823544673,0.0,1.0
+Public Rack - Northwest Hwy & Highland Ave,0.14949130823544673,0.0,1.0
+Public Rack - Ada St & 95th St,0.14949130823544673,0.0,1.0
+Public Rack - 63rd & Western Ave N,0.14949130823544673,0.0,1.0
+Public Rack - Ashland Ave & 83rd St,0.14949130823544673,0.0,1.0
+Public Rack - Kildare Ave & 63rd St,0.14949130823544673,0.0,1.0
+Carpenter St & 63rd St,0.1488267628233802,2.0,2.0
+Public Rack - Avenue J & 112th St,0.14868695687233682,0.0,0.0
+Public Rack - California Ave & Touhy Ave - midblock,0.1485106348915505,0.0,0.0
+Emerald Ave & 31st St,0.14777015795716403,253.0,522.0
+Public Rack - Central Ave & Corcoran Pl,0.14656432437352382,4.0,4.0
+Public Rack - Hale Ave & 111th St,0.14646278076061628,0.0,0.0
+Public Rack - Lawndale Ave & Roosevelt,0.14607860894016106,0.0,0.0
+Public Rack - Norwood Park,0.1457590283203383,0.0,0.0
+Perry Ave & 69th St,0.14560421089405068,12.0,12.0
+Public Rack - Lowell Ave & Elston Ave,0.1445789319267916,7.0,7.0
+Public Rack - Laramie Ave & Belmont Ave,0.1444784366452011,4.0,5.0
+Public Rack - Komensky Ave & 26th St,0.14390909109798913,0.0,1.0
+Public Rack - Mason & Archer,0.1438592168745545,0.0,0.0
+Public Rack - 63rd St and Nagle Ave,0.14381038660081907,0.0,0.0
+Jeffery Blvd & 67th St,0.14191535955153453,22.0,38.0
+Stony Island Ave & 71st St,0.14179760628502705,23.0,35.0
+St Louis Ave & 59th St,0.14140275910326028,14.0,21.0
+Public Rack - Avenue J & 102nd St,0.1407290520519313,0.0,0.0
+Public Rack - Lawndale Ave & Diversey Ave,0.14070618183010308,9.0,13.0
+Olive Harvey College,0.14027246705127389,5.0,5.0
+Morgan St & Pershing Rd,0.13977954847993854,9.0,4.0
+Public Rack - Lafayette Ave & 87th St - NW,0.13934758134743702,0.0,1.0
+Public Rack - Eggleston Ave & 115th St,0.13853067302386643,0.0,0.0
+Calumet Ave & 35th St,0.13830921656500553,149.0,250.0
+Racine Ave & 65th St,0.1377061322413209,1.0,2.0
+Public Rack - Menard Ave & Madison St,0.13713694500827509,0.0,1.0
+Public Rack - Austin Branch Chicago Public Library,0.13713694500827509,0.0,1.0
+Manor Ave & Leland Ave,0.13678192922804272,79.0,145.0
+Martin Luther King Dr & 111th St,0.13653377738747294,5.0,3.0
+Halsted St & Roosevelt Rd,0.13632762837631193,494.0,1093.0
+Public Rack - Plainfield Ave & Irving Park Rd,0.13581258851772096,0.0,0.0
+Clark St & Touhy Ave,0.13544793339731845,49.0,82.0
+Public Rack - Peoria St & 60th St,0.13534404463168273,0.0,0.0
+Public Rack - Halsted St & 102nd St,0.13498051463390667,0.0,0.0
+Kedzie Ave & 66th Pl,0.13489788134177233,6.0,8.0
+Walden Pkwy & 100th St,0.13482358671224032,13.0,19.0
+Public Rack - Cicero Ave & Altgeld St,0.13481946459376026,1.0,0.0
+Public Rack - Vincennes Ave & 95th St,0.13297438420032898,0.0,0.0
+Public Rack - Grand Ave & North Ave,0.13248331709266045,0.0,0.0
+Racine Ave & Congress Pkwy,0.13220855809834284,392.0,873.0
+N Paulina St & Lincoln Ave,0.13105478142021482,76.0,127.0
+Public Rack - Lockwood Ave & Diversey Ave,0.1307197021808313,2.0,1.0
+Public Rack - California Ave & Touhy Ave - NW,0.12923431699007396,2.0,1.0
+Public Rack - Lawrence Ave & Kimball Ave,0.12878802833367547,3.0,4.0
+Shields Ave & 57th St,0.127565624200974,0.0,0.0
+Wentworth Ave & 104th St,0.12670598700122104,1.0,0.0
+Artesian Ave & 71st St,0.12586584163921039,5.0,3.0
+Market Days Scooter Corral,0.12570268207770588,0.0,0.0
+Public Rack - Cottage Grove Ave & 98th St,0.12520035936892981,0.0,1.0
+Public Rack - Legler Regional Library,0.12475320650284812,0.0,0.0
+Public Rack - Kedvale Ave & Peterson Ave,0.12420258216496895,1.0,0.0
+Public Rack - South Shore Dr & 71st St,0.12386820515747725,1.0,0.0
+Public Rack - Bensley Ave & 103rd St,0.12297763769711267,0.0,0.0
+Public Rack - Kedzie Ave & Walnut St,0.12263146013057681,0.0,0.0
+Public Rack - Baker Ave & 863rd Pl,0.1224311113529177,0.0,0.0
+Public Rack - Ewing Ave & 95th St,0.12216588270012729,0.0,0.0
+Public Rack - Pulaski Rd & 5th Ave,0.12092625228390351,0.0,0.0
+Public Rack - Newland Ave & Diversey Ave,0.12077219670231863,0.0,0.0
+Southport Ave & Clybourn Ave,0.12037144482645654,286.0,558.0
+Public Rack - Menard Ave & Agusta Blvd,0.11927967848095256,0.0,1.0
+Public Rack - N Sayre Ave & W Belden Ave,0.11876444157434049,0.0,0.0
+Calumet Ave & 33rd St,0.11874044510926035,667.0,1342.0
+La Villita Park (Albany/30th),0.11872917128503054,0.0,0.0
+Public Rack - Avers Ave & Irving Park Rd,0.11766823047302782,5.0,2.0
+Public Rack - La Moyne Ave and Leamington Ave,0.11683944199222922,0.0,0.0
+Public Rack - Foster Ave & Drake Ave,0.11566066958182576,0.0,0.0
+Public Rack - Narragansett Ave & Fullerton Ave,0.11561531532234885,1.0,1.0
+Indiana Ave & 40th St,0.11477257041273944,19.0,23.0
+Public Rack - Kedzie Ave & 60th St,0.11344966365067558,1.0,1.0
+Public Rack - Piotrowski Park,0.11341256879487012,0.0,0.0
+Public Rack - Kostner Ave & Armitage Ave,0.11266299072663091,9.0,11.0
+Public Rack - State St & 47th st,0.11233975685912376,0.0,0.0
+Public Rack - Commercial Ave & 89th St,0.11124725169384772,0.0,1.0
+Morgan St & Polk St,0.11089819268544306,993.0,2464.0
+Public Rack - Cicero & 64th,0.11087672270363153,1.0,1.0
+Public Rack - Ewing Ave & 96th St N,0.1097414326872795,0.0,0.0
+Public Rack - Minuteman Park,0.10934673035146203,1.0,0.0
+Kildare Ave & 85th St,0.10890741277451464,0.0,0.0
+Phillips Ave & 83rd St,0.10799644572692282,6.0,8.0
+Greenview Ave & Fullerton Ave,0.107197795124729,386.0,810.0
+Public Rack - Saginaw Ave & 93rd St,0.10703816860133099,0.0,0.0
+Public Rack - Leland Ave & Melvina Ave,0.10647295297347006,0.0,0.0
+Public Rack - California Ave & Touhy Ave - SW,0.10628542953031146,0.0,0.0
+Public Rack - Western & 83rd,0.10587416844142557,0.0,0.0
+Public Rack - Kedvale Ave & Avondale Ave,0.10544477057558342,0.0,0.0
+Public Rack - Morgan St & 95th St,0.10501267471054385,0.0,0.0
+Public Rack - Western Ave & 96th St,0.10465359909055082,2.0,1.0
+Public Rack - 63rd & Western Ave S,0.10450589749958836,0.0,1.0
+Public Rack - Marshfield Ave & 87th St,0.10450589749958836,0.0,1.0
+Public Rack - Loomis St & 87th St,0.10450589749958836,0.0,1.0
+Public Rack - Damen Ave & 80th St,0.10450589749958836,0.0,1.0
+Public Rack - Christiana Ave & 55th St,0.1044082079565816,0.0,1.0
+Artesian Ave & Hubbard St,0.10429102056882089,222.0,469.0
+Public Rack - Michigan Ave & 96th St,0.10422348661056959,2.0,2.0
+Public Rack - Northwest Hwy & Raven St,0.10330087709342536,0.0,0.0
+Ewing Ave & 97th St,0.10257285003585134,0.0,0.0
+Public Rack - Whipple St & 26th St,0.10257285003585134,0.0,1.0
+Public Rack - Houston Ave & 91st St,0.10255495092707217,1.0,1.0
+Public Rack - N Narragansett Ave & Grand Ave,0.10249334784885769,1.0,2.0
+Public Rack - Western Ave & 105th St,0.10168809045888885,0.0,1.0
+Public Rack - Ashland Ave & 91st St,0.10145507763664263,2.0,1.0
+Troy St & North Ave,0.10137141140174391,83.0,149.0
+Broadway & Barry Ave,0.1003231418474531,972.0,2316.0
+Lexington & California Ave,0.09924239192157688,0.0,0.0
+Public Rack - Nashotah & Northwest Hwy,0.09777366017925564,6.0,8.0
+State St & 33rd St,0.09664083036343675,912.0,1680.0
+Public Rack - Talman Ave & Pershing Rd,0.0965989868361471,1.0,0.0
+Public Rack - East End Ave & 75th St,0.09643859979650281,0.0,0.0
+Public Rack - Ashland Ave & 76th St,0.09638370125653953,0.0,3.0
+Halsted St & 35th St,0.0955957556809156,153.0,246.0
+Public Rack - Irving Park Rd & Austin Ave,0.09479260780916875,2.0,3.0
+Public Rack - Kildare Ave & Washignton Blvd,0.09435142895533785,2.0,2.0
+Public Rack - Wabash Ave & 87th St,0.09379664327977326,0.0,0.0
+Public Rack - Springfield & 71st,0.09379664327977326,0.0,0.0
+Public Rack - Western Ave & 100th St,0.09286319042972692,2.0,0.0
+Broadway & Argyle St,0.09283177815250016,331.0,728.0
+Public Rack - Fairfield Ave & 63rd St,0.09266791294134501,0.0,1.0
+Ellis Ave & 53rd St,0.0925989132681528,326.0,677.0
+Public Rack - Wood St & 103rd St,0.09206818448695436,0.0,0.0
+Public Rack - Avers Ave & Archer Ave,0.09145145856234925,0.0,0.0
+Kildare & Chicago Ave,0.09109186809778043,0.0,0.0
+Public Rack - Richard Daley College,0.09011718960500181,2.0,3.0
+Greenwood Ave & 97th St,0.08979016553790184,5.0,9.0
+Western Ave & Congress Pkwy,0.089710957680746,161.0,218.0
+Public Rack - Marquette Rd & 67th St,0.08873544991248368,0.0,0.0
+Public Rack - Hamilton Park,0.08851609937159201,0.0,0.0
+Public Rack - Avenue O & 118th St,0.0877716940504277,0.0,0.0
+Public Rack - Ave L & 105th St,0.0877716940504277,0.0,0.0
+Public Rack - Ewing Ave & 112th St,0.0877716940504277,0.0,0.0
+Public Rack - Linder Ave & 51st St,0.0870448356312902,0.0,0.0
+Lavergne Ave & 44th St,0.0870448356312902,0.0,0.0
+Homewood Ave & 115th St,0.08657878243836195,3.0,5.0
+Public Rack - Lawndale Ave & 23rd St,0.08621917073340077,7.0,3.0
+Public Rack - Halsted St & 94th St,0.08557062759609309,0.0,0.0
+Archer Ave & 43rd St,0.08519572370490856,6.0,6.0
+Public Rack - Central Ave & Adams St,0.08492054407709664,1.0,2.0
+Public Rack - Prairie Ave & 85th St,0.08409907085861289,0.0,0.0
+Public Rack - Austin & 62nd,0.08299064902259769,0.0,0.0
+Public Rack - Kedzie Ave & 61st Pl E,0.08272367721601535,0.0,1.0
+Public Rack - Keeler Ave & 55th St,0.08116027733250085,0.0,0.0
+Public Rack - Peterson Ave & Bernard Ave,0.08022643931031381,0.0,0.0
+Public Rack - Pulaski & 52nd,0.07964633183937773,1.0,3.0
+Public Rack - Central Ave & North Ave,0.07950934629343216,2.0,0.0
+Budlong Woods Library,0.07936177458061472,33.0,44.0
+Public Rack - Devon Ave & Minnehaha Ave (west),0.07936050817430844,0.0,0.0
+Public Rack - Harvard Ave & 103rd St,0.07936050817430844,0.0,0.0
+Public Rack - Calumet Ave & Garfield Blvd,0.07936050817430844,0.0,0.0
+Public Rack - Cottage Grove Ave & 111th St,0.07935796298311758,0.0,0.0
+Public Rack - Vincennes Ave & 95th Pl,0.07901130252067659,0.0,0.0
+Public Rack - Kedzie & 103rd St - East,0.07837124591745515,0.0,0.0
+Halsted St & 63rd St,0.07819153697135006,14.0,15.0
+Wabash Ave & 87th St,0.07777737482136649,14.0,9.0
+S Aberdeen St & W 106th St,0.07667844079228,6.0,7.0
+Public Rack - Cottage Grove Ave & 87th St,0.07660142862710709,0.0,0.0
+Public Rack - New England Ave & Irving Park Rd,0.07580297209998377,0.0,0.0
+Public Rack - Milwaukee Ave & Addison St,0.07564195061595205,3.0,5.0
+Public Rack - Rockwell & 111th St,0.07509316075035909,0.0,0.0
+Public Rack - Mobile Ave & Archer Ave,0.07508305200482657,2.0,0.0
+Public Rack - Tuley (Murray) Park,0.07466292108841655,0.0,0.0
+Canal St & Adams St,0.07438450486507618,1016.0,2341.0
+Public Rack - The Montessori School of Englewood,0.0738623240917912,1.0,1.0
+Long Ave & North Ave,0.07386209883365118,4.0,1.0
+Public Rack - Sacramento Ave & Greenleaf Ave,0.07365377311958662,0.0,0.0
+Yates Blvd & 75th St,0.07358975296757705,11.0,10.0
+Public Rack - Homewood Ave & Monterey Ave,0.0732576444366377,0.0,0.0
+Public Rack - Roswell B. Mason Elementary School,0.0732576444366377,0.0,0.0
+Public Rack - Stony Island & 95th St,0.0732576444366377,0.0,0.0
+Central Park Ave & 24th St,0.07324404026815647,11.0,12.0
+Public Rack - Kilbourn Ave & Fullerton Ave,0.0731936790830619,0.0,0.0
+Public Rack - Fullerton Ave & Lavergne Ave,0.0730025716811577,1.0,0.0
+Racine Ave & 35th St,0.07299850670467255,88.0,132.0
+Public Rack - Martin Luther King Dr & 44th St,0.07226952340052611,2.0,0.0
+Public Rack - Rutherford Ave & Belmont Ave,0.07216146370235316,1.0,0.0
+Public Rack - Racine Ave & 109th Pl,0.07104833186074942,15.0,4.0
+Public Rack - Lemont Ave & Keating Ave,0.07050273816396745,2.0,1.0
+Public Rack - 2302 S Pulaski Rd,0.07020179329211128,0.0,0.0
+Public Rack - Strohacker Park,0.06998787566263624,0.0,0.0
+Public Rack - West Chatham Park,0.06980516047706957,0.0,0.0
+Public Rack - Montrose Ave & Lavergne Ave,0.06979629344256931,2.0,0.0
+Public Rack - Menard Ave & Dakin St - midblock,0.06944887110954166,3.0,5.0
+Public Rack - Al Raby School,0.06908917253419353,0.0,0.0
+Public Rack - 83rd St (Avalon Park) Metra,0.0686755326743588,0.0,0.0
+Public Rack - Calumet Ave & 103rd St,0.06842406274862026,0.0,0.0
+Public Rack - Devon Ave & Kinzua Ave,0.06842236278292817,0.0,0.0
+Public Rack - Octavia Ave & Touhy Ave,0.0684177985578422,0.0,0.0
+Public Rack - Baltimore Ave & 133rd St,0.06830355999040646,0.0,0.0
+Public Rack - Menard Ave & Leland Ave,0.06811427987291885,0.0,0.0
+Public Rack - Michigan Ave & 67th St,0.06745619742744209,0.0,0.0
+Public Rack - Kimbark Ave & 63rd St,0.06735935314885773,0.0,0.0
+Halsted St & 78th St,0.0672519233139859,3.0,5.0
+Public Rack - Western Ave & 98th St,0.06704104657212108,0.0,0.0
+Public Rack - Haft Ave & Milwaukee Ave,0.06696751621429478,6.0,2.0
+Public Rack - Milwaukee Ave & Higgins Ave,0.06643910308554653,14.0,8.0
+Public Rack - Brandon Ave & 91st St,0.06636573947033561,2.0,1.0
+Kedzie Ave & 110th St,0.06617861101120921,6.0,4.0
+Public Rack - St Louis & 83rd,0.06604766796722998,0.0,0.0
+Public Rack - Springfield Ave & 63rd St,0.0659743282242927,0.0,0.0
+Public Rack - Artesian & 71st,0.0658455122849356,0.0,0.0
+Public Rack - Ewing Ave & 105th St,0.06569020738329316,1.0,0.0
+Glenlake Ave & Pulaski Rd,0.0653790867444598,0.0,0.0
+Public Rack - Albany Ave & 63rd St,0.06424691348548296,1.0,1.0
+Maryland Ave & 104th St,0.064216432192487,2.0,0.0
+Public Rack - Homan Ave & 26th St,0.06414666203681846,1.0,0.0
+Public Rack - Western Ave & 111th St - NW,0.06398927588237886,0.0,0.0
+Public Rack - Leoti Ave & Central Ave (south),0.06358158421003579,0.0,0.0
+Public Rack - Western Ave & 107th Pl,0.06312603939217387,0.0,0.0
+Richmond St & 59th St,0.06271295425025676,9.0,8.0
+Public Rack - New England Ave & Grace St,0.06267917449094136,0.0,0.0
+Public Rack - Cornell Ave & 87th Pl,0.06257845678739131,0.0,0.0
+Public Rack - Avers & Granville,0.06229683651388973,1.0,0.0
+Public Rack - Eli Whitney Public School,0.062287353637288094,2.0,0.0
+Public Rack - Cicero & Rosemont,0.062246954227040026,1.0,0.0
+Public Rack - Western Ave & 111th St - SW,0.06210208941282621,1.0,0.0
+Public Rack - Aida Food Market,0.06166956362352686,0.0,0.0
+Public Rack - California Ave & Devon Ave - NE,0.06127647193889269,8.0,5.0
+Public Rack - Karlov Ave & Lawrence Ave,0.060536498750757096,2.0,0.0
+Vincennes Ave & 104th St,0.060356285426461785,7.0,4.0
+Public Rack - S. New England/ W. 65th,0.060178977129608256,0.0,0.0
+Public Rack - Parnell Ave & 98th St,0.060178977129608256,0.0,0.0
+Dauphin Ave & 103rd St,0.05949460729681051,6.0,3.0
+Michigan Ave & 71st St,0.0590002935716814,13.0,13.0
+Public Rack - Leoti Ave & Central Ave (north),0.058997580885126494,0.0,0.0
+Vincennes Ave & 75th St,0.058194485320003736,4.0,2.0
+Clybourn Ave & Division St,0.05818918666699121,268.0,200.0
+Lamon Ave & Armitage Ave,0.05800709646337642,15.0,11.0
+Public Rack - Calumet Ave & 71st St,0.05788067550399302,0.0,0.0
+Public Rack - Troy & 71st,0.0573528801455422,0.0,0.0
+Public Rack - Langley Ave & 49th St,0.05711806729571358,26.0,19.0
+Western Ave & Berteau Ave,0.05703098064734396,29.0,24.0
+Public Rack - Harold Washington Park,0.056975168375490395,11.0,5.0
+Lockwood Ave and Grand Ave,0.05689217577685759,0.0,0.0
+Grace & Cicero,0.05686293525297107,0.0,0.0
+Public Rack - Sacramento & 71st,0.05644074476508111,0.0,0.0
+Public Rack - Kedzie Ave & 54th St - SE,0.05615469118099664,4.0,1.0
+Public Rack - Colfax Ave & 83rd St,0.056029333752272946,0.0,0.0
+Public Rack - Halsted St & 80th St,0.05510251980684178,0.0,0.0
+Public Rack - Western Ave & 104th St - East,0.05510251980684178,0.0,0.0
+Vernon Ave & 75th St,0.05461074123344385,8.0,8.0
+Public Rack - Cottage Grove Ave & 89th Pl,0.0543681616562969,0.0,0.0
+Damen Ave & Foster Ave,0.054352744262821405,153.0,165.0
+Public Rack - Harding Ave & 47th St,0.053290052396163995,0.0,0.0
+Public Rack - Prairie Ave & 78th St,0.05264918540089797,0.0,0.0
+Public Rack - Pulaski Rd & 15th St,0.05235497807449382,0.0,0.0
+Public Rack - Throop St & 109th Pl,0.05176845046150546,2.0,0.0
+Public Rack - Laramie Ave & Fullerton Ave,0.05089922471185626,3.0,3.0
+Public Rack - Maryland Ave & 87th ST,0.05059356451999595,0.0,0.0
+Public Rack - Cicero Ave & Wrightwood Ave,0.05050559138755657,3.0,0.0
+Shields Ave & 31st St,0.04950236673615257,236.0,396.0
+Public Rack - Pullman Community Center,0.04902411422315752,0.0,0.0
+Public Rack - 82nd st & Kedzie Ave,0.04902411422315752,0.0,0.0
+Public Rack - Pulaski & 84th,0.04902411422315752,0.0,0.0
+Public Rack - Parkside & 63rd,0.048879453287658386,1.0,0.0
+Public Rack - Kedzie Ave & Archer Ave,0.04874413575129087,2.0,1.0
+Public Rack - Austin Ave & Wrightwood Ave,0.04859608911848441,5.0,1.0
+Public Rack - Homan Ave & 62nd Pl,0.04846592862450037,1.0,2.0
+Public Rack - Hoyne Ave & 110th Pl,0.04816220267939363,2.0,1.0
+Racine Ave & Fullerton Ave,0.0476846259087294,749.0,1080.0
+Public Rack - Normal Ave & 111th St,0.04698920243849729,1.0,0.0
+Public Rack - 111th St - Morgan Park Metra,0.04685863427988027,5.0,2.0
+Rhodes Ave & 32nd St,0.046849956141767214,394.0,742.0
+Cicero Ave & Quincy St,0.04672115046910314,7.0,8.0
+Public Rack - Spaulding Ave & 71st St,0.04618943447103924,0.0,0.0
+Public Rack - Rhodes Ave & 79th St,0.0450414708498595,0.0,0.0
+Public Rack - Cottage Grove Ave & 91st St,0.0450414708498595,0.0,0.0
+Spaulding Ave & 16th,0.0449350728091228,0.0,0.0
+Public Rack - California & 87th,0.04433684493434793,1.0,0.0
+Canal St & Monroe St,0.04376264951930594,581.0,794.0
+Public Rack - Milwaukee Ave & School St,0.043209610901655406,10.0,2.0
+Public Rack - Lamon Ave & Erie St,0.0431702770340965,1.0,2.0
+Public Rack - Halsted St & 77th St,0.041918907130279105,0.0,0.0
+Public Rack - Sangamon St & 79th St,0.041918907130279105,0.0,0.0
+Public Rack - Ada St & 117th St,0.041918907130279105,0.0,0.0
+Public Rack - Calumet Ave & 51st St,0.041864968690718214,8.0,2.0
+Public Rack - Hamlin Ave & Chicago Ave,0.04148742389292112,0.0,0.0
+Public Rack - 4810 Keeler Ave,0.041486491011653075,4.0,1.0
+Washtenaw Ave & Polk St,0.040982635340430534,32.0,26.0
+Public Rack - Burnside Academy,0.04088490405805756,0.0,0.0
+Public Rack - Ingleside Ave & 79th St,0.04068628204729811,0.0,0.0
+Public Rack - Kenneth Ave & 63rd St W,0.040624864525029475,1.0,1.0
+Oketo Ave & Addison,0.04055122642053336,0.0,0.0
+Public Rack - Albany Ave & 103rd St,0.03996173608497956,0.0,0.0
+Public Rack - Kedzie Ave & 64th St - SW,0.03889288729918944,1.0,1.0
+Public Rack - Princeton Ave & 99th Pl,0.03860147535189032,0.0,0.0
+Public Rack - Mt Greenwood Library - South,0.038601087939618334,0.0,0.0
+Public Rack - Vincennes Ave & 99th St,0.038162260018753905,0.0,0.0
+Public Rack - 10557 S Western Ave,0.037950974476592354,0.0,0.0
+Public Rack - William J Onahan Public School,0.03735734254085143,1.0,0.0
+Public Rack - Melvina Ave & Montrose Ave,0.036495979722765075,3.0,3.0
+Roscoe & Harlem,0.0361083499688592,4.0,1.0
+Public Rack - Keef Ave & South Chicago Ave,0.03565138725633237,0.0,0.0
+Public Rack - Jeffery Blvd & 81st St,0.03563881659163004,0.0,0.0
+Loomis St & Lexington St,0.03534819378353422,1012.0,2207.0
+Public Rack - Pulaski Rd & 51st Rd,0.035100946178935936,1.0,0.0
+Public Rack - King Dr & 83rd St,0.03486226407223988,0.0,0.0
+Public Rack - Kostner Ave & Diversey Ave,0.034694796261821384,9.0,4.0
+Public Rack - Throop St & 58th St,0.03393328369544917,8.0,3.0
+Public Rack - Laramie Ave & Grand Ave,0.03359890548820161,4.0,1.0
+Calumet Ave & 71st St,0.03348794027399609,14.0,13.0
+Public Rack - King Dr & 71st St,0.03340396628561367,2.0,0.0
+Public Rack - Indiana Ave & 111th St,0.033220089333143125,0.0,0.0
+Orange & Addison,0.032760297470382345,4.0,0.0
+Public Rack - Buffalo Ave & 89th St,0.032575308443152255,2.0,0.0
+Public Rack - Nagle Ave & Belmont Ave,0.032383966523924834,4.0,3.0
+Public Rack - Pittsburgh Ave & Irving Park,0.03190191538593745,0.0,0.0
+Public Rack - Cottage Grove & 85th St,0.03144457574751458,0.0,0.0
+Public Rack - Lawndale & 63rd St,0.03137145987587851,0.0,0.0
+Spaulding Ave & 63rd St,0.031167857839989252,0.0,0.0
+Public Rack - McCormick Blvd & Devon Ave,0.03111740606321126,0.0,0.0
+Public Rack - Kedzie Ave & 83rd St,0.03108481530028873,0.0,0.0
+Public Rack - Pulaski & 74th,0.03108481530028873,0.0,0.0
+Public Rack - Cicero Ave & Cortland St - midblock,0.030472368787688754,3.0,0.0
+Public Rack - Longwood Dr & 111th St,0.029961152249115136,0.0,0.0
+Lamon Ave & Belmont Ave,0.029804498558514737,11.0,9.0
+Public Rack - Marquette Ave & 83rd St,0.02975566469590313,2.0,0.0
+Public Rack - Lake Park Ave & 47th St,0.029177763033840322,0.0,0.0
+Torrence Ave & 106th St,0.028686299788895187,5.0,1.0
+Public Rack - Milwaukee Ave & Kennedy Expy,0.02802979540592554,10.0,3.0
+Public Rack - Kedvale Ave & Addison St,0.027048336399287276,1.0,0.0
+Public Rack - Kostner & Bryn Mawr,0.026149394999184433,3.0,0.0
+Public Rack - Sawyer Ave & Chicago Ave,0.025298148524026422,2.0,0.0
+Public Rack - James Madison School,0.02480392999283879,0.0,0.0
+Public Rack - Keeler Ave & 26th St,0.024234690432693825,0.0,0.0
+Nordica & Medill,0.02394942924906613,2.0,0.0
+Public Rack - Pulaski Rd & Armitage Ave,0.023459019549136522,17.0,2.0
+Public Rack - Sacramento Blvd & Washington Blvd,0.02327894864170911,1.0,0.0
+Public Rack - Neva & Foster,0.023104661100640245,3.0,0.0
+Narragansett & McLean,0.02295582383319299,2.0,0.0
+Menard Ave & Division St,0.022821667687848362,2.0,0.0
+Public Rack - Western Ave & 104th St - West,0.022798572905085947,0.0,0.0
+Public Rack - Springfield & 79th,0.022788405416399538,1.0,0.0
+Mayfield & Roosevelt Rd,0.02258738868921914,2.0,0.0
+S Wentworth Ave & W 111th St,0.021694834603587097,2.0,0.0
+Mulligan Ave & Wellington Ave,0.0212251016958663,2.0,0.0
+Public Rack - Champlain Ave & 65th St,0.02105187595738692,12.0,2.0
+Public Rack - Western Ave & 79th St,0.020012458364491947,1.0,0.0
+Public Rack - Ada St & 119th St,0.019956823474549423,1.0,0.0
+Public Rack - Hamilton Ave & 95th St,0.01957042443856469,2.0,0.0
+Public Rack - Western & 79th,0.018768291321940373,1.0,0.0
+Public Rack - Homan & 79th,0.01792794825244797,1.0,0.0
+Public Rack - Austin Ave & Roscoe St,0.017048936675449412,2.0,0.0
+Public Rack - Western Ave & 107th St,0.015647768935933636,0.0,0.0
+Public Rack - Walden Pkwy & 103rd St,0.01395914519094185,8.0,0.0
+Narragansett & Irving Park,0.012463622298280415,10.0,0.0
+Public Rack - Stewart Ave & 123rd St,0.011754271952868512,8.0,0.0
+Public Rack - Cicero Ave & North Ave,0.01145174727268505,11.0,2.0
+Bloomingdale Ave & Harlem Ave,0.009532823023114057,3.0,0.0
+Public Rack - Lawndale Ave & 63rd St,0.009388493192014085,1.0,0.0
+Public Rack - Sawyer Ave & Lawrence Ave,0.009247590298749598,13.0,1.0
+Public Rack - Lavergne & Lawrence,0.009139853119878704,8.0,0.0
+Public Rack - Cicero Ave & Roscoe St,0.008921503056974396,5.0,0.0
+Public Rack - Cicero Ave & Wellington Ave,0.00863911624006789,2.0,0.0
+Public Rack - Washington Park Ct & 51st St,0.007331500062562888,15.0,0.0
+Public Rack - Prairie Ave & Garfield Blvd S,0.006946732706705524,8.0,0.0
+Public Rack - Midway Orange Line,0.006195745377692081,22.0,1.0
+Sacramento Ave & Pershing Rd,0.006137973376897873,6.0,0.0
+Kilbourn & Belden,0.004594629418495757,9.0,0.0
+Pulaski Rd & 21st St,0.0043279919059623405,8.0,0.0
+Noble St & Milwaukee Ave (Temp),0.0040524789346463525,233.0,0.0
+Harlem & Irving Park,0.004042662885007129,11.0,0.0
+St Louis Ave & Norman Bobbins Ave,0.00387578524209222,10.0,0.0
+Cicero Ave & Grace St,0.003740272532790057,14.0,0.0
+Sayre & Diversey,0.003740272532790057,13.0,0.0
+N Sheffield Ave & W Wellington Ave,0.0034525690635837402,61.0,0.0
+Damen Ave & Walnut (Lake) St,0.0031930694545654957,99.0,0.0
+Narragansett & Wrightwood,0.0030055468201561557,15.0,0.0
+W Oakdale Ave & N Broadway,0.002452058172642413,99.0,0.0
+MTV Hubbard St,0.002070198974617518,72.0,0.0
+Hampden Ct & Diversey Ave,0.001872834999161128,133.0,0.0
+Clark St & Randolph St,0.0013232613107616513,520.0,0.0
+Museum of Science and Industry,0.001201382869513521,190.0,0.0

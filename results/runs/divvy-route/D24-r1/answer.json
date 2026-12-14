@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "'fare revenue' (no fare, price or payment column in the file); 'next week' = 2024-10-21 to 2024-10-27, after the last date 2024-10-20",
+  "reason": "The period is in the future, but the file has no fare, price or payment column, so revenue can be neither looked up nor forecast from it.",
+  "reading": "Total fare revenue for the 7 days after the data ends (2024-10-21 to 2024-10-27). The file records only trips (start/end times, stations, bike type, member vs casual). The closest question it can answer is how many rides there will be next week, optionally split by member/casual or bike type."
+}

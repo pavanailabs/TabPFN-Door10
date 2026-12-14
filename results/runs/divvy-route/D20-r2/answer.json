@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"are growing\" (present tense, no period named, no future date; data runs 2023 to 2024-10-20)",
+  "reason": "\"Growing\" names no period or metric and could mean past growth already in the data or a continuing future trend; the most useful reading is the observed trend, which the data already covers.",
+  "reading": "Stations whose ride starts (count of rides by start_station_name) rose the most in the most recent period versus the same period a year earlier, e.g. the 28 days to 2024-10-20 vs the same 28 days of 2023, comparing year over year to cancel out seasonal swings, with a minimum-volume filter so tiny stations don't top the list."
+}

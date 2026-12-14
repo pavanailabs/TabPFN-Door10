@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "none",
+  "cue": "\"likely\" and \"next week\": the data ends 2024-10-20, so next week (2024-10-21 to 2024-10-27) is after the last date in the file",
+  "reason": "The question asks about ride starts in a week the data does not cover yet, so the counts have to be forecast.",
+  "reading": "For each start station (start_station_name), will the number of rides started (row count) from 2024-10-21 through 2024-10-27 (7 days) be at least 100? This is a yes/no per station (classification, target 'above' with threshold 100), with stations ranked by probability.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will ... take over the next two weeks\"; data ends 2024-10-20, so the window 2024-10-21 to 2024-11-03 is after the last date in the file",
+  "reason": "The question asks for ride counts in a 14-day period that the data does not cover yet.",
+  "reading": "Total number of rides (row count) with member_casual = 'member' starting 2024-10-21 through 2024-11-03 (14 days), one number for the whole system."
+}

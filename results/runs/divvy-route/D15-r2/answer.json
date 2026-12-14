@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will\" + \"next two weeks\": the window 2024-10-21 to 2024-11-03 starts after the last date in the data (2024-10-20)",
+  "reason": "The asked-about window is after the end of the file, so ride starts in it are not in the data and must be forecast per station, then compared with the same window last year (2023-10-21 to 2023-11-03), which is in the data.",
+  "reading": "For each start station (start_station_id), forecast whether ride starts (count of rides by started_at) from 2024-10-21 to 2024-11-03 (14 days) will exceed that station's ride starts from 2023-10-21 to 2023-11-03; classification target above_last_year, entity = start station, measure = ride count."
+}

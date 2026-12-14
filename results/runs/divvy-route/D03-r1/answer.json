@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"last week\" relative to today = 2024-10-21 (day after last date 2024-10-20) means 2024-10-14 to 2024-10-20, which is fully inside the data; \"had\" = past tense",
+  "reason": "The week asked about is already in the file, so the answer is a count of ride starts per start_station_name over that week.",
+  "reading": "Count rides by start_station_name with started_at from 2024-10-14 00:00 to 2024-10-20 23:59:59 (Mon-Sun, the last full week in the data), excluding rows with no start station, and return the station with the most."
+}

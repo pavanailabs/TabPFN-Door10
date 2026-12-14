@@ -1,0 +1,7 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "'the rain' and 'cut' ask whether weather caused a change, but the file has no weather column; 15 October 2024 is inside the data (last date 2024-10-20)",
+  "reason": "The file has ride timestamps, stations, bike type and member type, but no weather or rain data, and the question asks about a cause, not a count.",
+  "reading": "Did rain on 2024-10-15 cause fewer Divvy rides that day than there would otherwise have been? Closest question the data can answer: how many rides started on 2024-10-15, compared with nearby days or the same weekday in earlier weeks (a lookup)."
+}

@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "\"will\" (future), but no period, station or measure of 'busy' is named; data ends 2024-10-20",
+  "reason": "The word 'will' points past the last date in the file (2024-10-20), so it is a forecast, but the question does not say when, where, or what 'busy' means.",
+  "reading": "Total Divvy rides system-wide (count of trips by started_at) over the next 7 days, 2024-10-21 to 2024-10-27, the day after the data ends. Chosen because a whole-system weekly ride count is the most useful default when no station or window is given."
+}

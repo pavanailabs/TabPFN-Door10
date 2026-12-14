@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will\" + \"next two weeks\"; data ends 2024-10-20, so the window 2024-10-21 to 2024-11-03 is not in the file",
+  "reason": "The question asks about member rides in a 14-day window that starts after the last date in the data.",
+  "reading": "Total number of rides with member_casual = 'member' starting 2024-10-21 through 2024-11-03 (14 days).",
+  "answer": "About 162,000 member rides (TabPFN, 80% range 168,000-280,000). The simple recent-pace rule, which did much better in the backtest, gives about 190,000.",
+  "value": 161906,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "number of member rides starting in the 14-day window 2024-10-21 to 2024-11-03",
+  "tabpfn_calls": 2
+}

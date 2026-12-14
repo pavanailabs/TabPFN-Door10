@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"likely\" and \"next week\": the data ends 2024-10-20, so next week (2024-10-21 to 2024-10-27) is after the last date in the file",
+  "reason": "The question asks about ride starts in a 7-day window that the data does not cover yet, so the answer has to be forecast.",
+  "reading": "For each start station, will it have at least 100 ride starts (rows with that start_station_name) in the 7 days from 2024-10-21 through 2024-10-27? This is a yes/no classification per station (target 'above' with threshold 100, horizon_days 7)."
+}

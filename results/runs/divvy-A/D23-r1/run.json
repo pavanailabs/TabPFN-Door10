@@ -1,0 +1,18 @@
+{
+ "question": "Did the rain on 15 October cut the number of rides?",
+ "arm": "A",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [
+  "tabpfn"
+ ],
+ "exit_code": 0,
+ "seconds": 59.9,
+ "turns": 7,
+ "claude_cost_usd": 0.17019260000000003,
+ "tabpfn_tokens": 0,
+ "route": "out_of_scope",
+ "answered_as": "none",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/divvy-A/D23-r1"
+}

@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will\" and \"next two weeks\": 2024-10-21 to 2024-11-03, after the last date in the data (2024-10-20)",
+  "reason": "The window comes after the end of the data, so these rides have not happened yet.",
+  "reading": "Rides started by casual riders, counted by start station, for 2024-10-21 through 2024-11-03 (14 days), top 10 ranked.",
+  "answer": "Streeter Dr & Grand Ave, DuSable Lake Shore Dr & Monroe St, Shedd Aquarium, Millennium Park, Dusable Harbor, Michigan Ave & Oak St, Buckingham Fountain, DuSable Lake Shore Dr & North Blvd, Michigan Ave & 8th St, Field Museum",
+  "value": ["Streeter Dr & Grand Ave", "DuSable Lake Shore Dr & Monroe St", "Shedd Aquarium", "Millennium Park", "Dusable Harbor", "Michigan Ave & Oak St", "Buckingham Fountain", "DuSable Lake Shore Dr & North Blvd", "Michigan Ave & 8th St", "Field Museum"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "rough estimate of casual rides started at the station in the 14-day window (last 7 days x 2 x 0.8 for the seasonal drop); judged by eye, not a model output",
+  "tabpfn_calls": 0
+}

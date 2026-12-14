@@ -1,0 +1,7 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will\" and \"over the next two weeks\": the data ends 2024-10-20, so the window is 2024-10-21 to 2024-11-03, which comes after the last date in the file",
+  "reason": "The question asks about rides in a 14-day window that starts after the data ends, so the counts are not in the file yet.",
+  "reading": "Rank start stations (start_station_name, rows with no station dropped) by the number of rides with member_casual = 'casual' started from 2024-10-21 to 2024-11-03 (14 days), and return the top 10."
+}

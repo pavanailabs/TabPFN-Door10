@@ -1,0 +1,26 @@
+{
+ "question": "Which stations are likely to have at least 100 ride starts next week?",
+ "arm": "B1",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 111.1,
+ "turns": 18,
+ "claude_cost_usd": 0.4003198,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [
+  "~/.claude/projects/-private-var-folders-pb-lbk918216hz8p4vsspfc3fj40000gn-T-tinsel-fs80h-lg/32bbb92e-41eb-47d0-a544-03790e4c1b87/tool-results/bi2lt0j7e.txt;",
+  "/private/var/folders/pb/lbk918216hz8p4vsspfc3fj40000gn/T/tinsel_scripts",
+  "/private/var/folders/pb/lbk918216hz8p4vsspfc3fj40000gn/T/tinsel_scripts/bt.py",
+  "/private/var/folders/pb/lbk918216hz8p4vsspfc3fj40000gn/T/tinsel_scripts/ids.json",
+  "/private/var/folders/pb/lbk918216hz8p4vsspfc3fj40000gn/T/tinsel_scripts/pick.py",
+  "/private/var/folders/pb/lbk918216hz8p4vsspfc3fj40000gn/T/tinsel_scripts/preds.csv",
+  "/private/var/folders/pb/lbk918216hz8p4vsspfc3fj40000gn/T/tinsel_scripts/weekly.csv",
+  "/private/var/folders/pb/lbk918216hz8p4vsspfc3fj40000gn/T/tinsel_scripts/wk.py",
+  "/tmp/tinsel_wk.py"
+ ],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/divvy-B1/D14-r1"
+}

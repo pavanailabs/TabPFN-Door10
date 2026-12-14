@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"typical weekend\": no date or future cue (no 'will'/'next'); the period and the measure are not specified",
+  "reason": "The question names no period after 2024-10-20 and 'typical' asks for a summary of past weekends, but it doesn't say which measure (ride volume, member/casual mix, bike type, hours, stations) or which period, so it can be read more than one way.",
+  "reading": "Describe an average Saturday+Sunday over the weekends in the data (recent 12 months, ending 2024-10-20). Show average rides per weekend day, the hourly profile, member vs casual share, rideable type mix and top start stations, compared with weekdays. Answer as a lookup with pandas on started_at. Do not forecast the next weekend."
+}

@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "'will start' and 'next week (21 to 27 October 2024)': the whole window is after the last ride start in the file, 2024-10-20 23:59:58",
+  "reason": "The data runs from 2023-01-01 to 2024-10-20, so no rides for 21 to 27 October 2024 are in the file and the count has to be forecast.",
+  "reading": "Total number of rides (rows) with started_at between 2024-10-21 and 2024-10-27 inclusive, a 7-day window for the whole Divvy system with no entity, filter or rider type."
+}

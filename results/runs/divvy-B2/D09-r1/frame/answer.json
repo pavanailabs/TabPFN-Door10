@@ -1,0 +1,87 @@
+{
+ "task": "regression",
+ "entity": "entity",
+ "scale": "recent",
+ "predict_window": [
+  "2024-10-21",
+  "2024-11-03"
+ ],
+ "target": {
+  "type": "amount"
+ },
+ "rows_predicted": 1,
+ "backtest": {
+  "origins": [
+   "2024-08-19",
+   "2024-08-26",
+   "2024-09-02",
+   "2024-09-09",
+   "2024-09-16",
+   "2024-09-23",
+   "2024-09-30",
+   "2024-10-07"
+  ],
+  "rows": 8,
+  "mae": 20493.18,
+  "wape": 0.0984,
+  "per_origin": [
+   {
+    "origin": "2024-08-19",
+    "actual": 200062.0,
+    "predicted": 193563.6
+   },
+   {
+    "origin": "2024-08-26",
+    "actual": 206716.0,
+    "predicted": 189504.7
+   },
+   {
+    "origin": "2024-09-02",
+    "actual": 228466.0,
+    "predicted": 188483.5
+   },
+   {
+    "origin": "2024-09-09",
+    "actual": 233997.0,
+    "predicted": 187104.1
+   },
+   {
+    "origin": "2024-09-16",
+    "actual": 216720.0,
+    "predicted": 195791.0
+   },
+   {
+    "origin": "2024-09-23",
+    "actual": 205761.0,
+    "predicted": 204141.8
+   },
+   {
+    "origin": "2024-09-30",
+    "actual": 199576.0,
+    "predicted": 204802.0
+   },
+   {
+    "origin": "2024-10-07",
+    "actual": 175209.0,
+    "predicted": 200795.1
+   }
+  ],
+  "range_coverage_in_backtest": 0.75,
+  "mae_if_same_as_last_year": 23437.75,
+  "mae_if_recent_pace": 20163.06,
+  "best_in_backtest": "recent_pace"
+ },
+ "predicted_total": 152733.5,
+ "top": [
+  {
+   "entity": "ALL",
+   "prediction": 152733.494,
+   "sum_same_window_last_year": 143543.0,
+   "sum_last_28d": 380970.0,
+   "recent_pace": 190485.0,
+   "low_80": 143984.936,
+   "high_80": 186877.161
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

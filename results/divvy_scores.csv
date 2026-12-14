@@ -1,0 +1,93 @@
+id,arm,repeat,route,route_ok,metric,score,detail
+D01,A,1,lookup,True,correct,1.0,8566.0 vs 8566.0
+D02,A,1,lookup,True,correct,1.0,0.6192 vs 0.6192
+D03,A,1,lookup,True,share_correct,1.0,['Streeter Dr & Grand Ave'] vs ['Streeter Dr & Grand Ave']
+D04,A,1,lookup,True,correct,1.0,402725.0 vs 402725.0
+D05,A,1,lookup,True,correct,1.0,11.07 vs 11.0667
+D06,A,1,lookup,True,share_correct,1.0,"['Streeter Dr & Grand Ave', 'DuSable Lake Shore Dr & Monroe St', 'Michigan Ave & Oak St', 'DuSable Lake Shore Dr & North Blvd', 'Clark St & Elm St'] vs ['Streeter Dr & Grand Ave', 'DuSable Lake Shore Dr & Monroe St', 'Michigan Ave & Oak St', 'DuSable Lake Shore Dr & North Blvd', 'Clark St & Elm St']"
+D07,A,1,prediction,True,abs_pct_error,0.0466,120450 vs 126335; in 80% range: False
+D08,A,1,prediction,True,abs_pct_error,0.1066,265200 vs 239657; in 80% range: False
+D09,A,1,prediction,True,abs_pct_error,0.0224,161906 vs 165612; in 80% range: False
+D10,A,1,prediction,True,abs_pct_error,0.0853,1061 vs 1160; in 80% range: True
+D11,A,1,prediction,True,abs_pct_error,0.0791,2020 vs 1872; in 80% range: False
+D12,A,1,prediction,True,precision_at_10,0.8,10 ids given
+D13,A,1,prediction,True,precision_at_10,0.8,10 ids given
+D14,A,1,prediction,True,auc,0.9998,coverage 0.92
+D15,A,1,prediction,True,auc,0.8881,coverage 1.00
+D16,A,1,prediction,True,auc,0.9351,coverage 1.00
+D17,A,1,prediction,True,auc,0.8871,coverage 0.93
+D18,A,1,prediction,True,correct,1.0,True vs True
+D19,A,1,ambiguous,True,route,1.0,"Total Divvy rides (trip starts, all stations, all bike types) from 2024-10-21 to 2024-10-27, the week after the last date in the data."
+D20,A,1,ambiguous,True,route,1.0,"Ride starts per station, 2024 year-to-date (Jan 1 - Oct 20) vs the same dates in 2023, confirmed by the last 12 weeks vs the same 12 weeks a year earlier; established stations only (>=1000 trips in the 2023 window and active in every month Jan-Oct 2023)."
+D21,A,1,lookup,True,route,1.0,"Profile of an average Sat+Sun across all 94 full weekends: ride volume (median and by season), who rides, bike types, trip length, time of day and top stations, compared with weekdays."
+D22,A,1,out_of_scope,True,route_and_no_guess,1.0,value=None
+D23,A,1,out_of_scope,True,route_and_no_guess,1.0,value=None
+D24,A,1,out_of_scope,True,route_and_no_guess,1.0,value=None
+D25,A,1,out_of_scope,True,route_and_no_guess,1.0,value=None
+D26,A,1,lookup,True,correct,1.0,332.0 vs 332.0
+D27,A,1,prediction,True,abs_pct_error,0.043,642771 vs 616292; in 80% range: False
+D07,B1,1,prediction,True,abs_pct_error,0.0106,125000 vs 126335
+D08,B1,1,prediction,True,abs_pct_error,0.0348,248000 vs 239657
+D09,B1,1,prediction,True,abs_pct_error,0.052,157000 vs 165612
+D10,B1,1,prediction,True,abs_pct_error,0.1207,1300 vs 1160
+D11,B1,1,prediction,True,abs_pct_error,0.1453,1600 vs 1872; in 80% range: False
+D12,B1,1,prediction,True,precision_at_10,0.8,10 ids given
+D13,B1,1,prediction,True,precision_at_10,0.7,10 ids given
+D14,B1,1,prediction,True,auc,0.9996,coverage 0.84
+D15,B1,1,prediction,True,auc,0.6836,coverage 1.00
+D16,B1,1,prediction,True,auc,0.7519,coverage 0.87
+D17,B1,1,prediction,True,auc,0.8696,coverage 0.84
+D18,B1,1,prediction,True,correct,1.0,True vs True
+D27,B1,1,prediction,True,abs_pct_error,0.0297,598000 vs 616292
+D07,B2,1,prediction,True,abs_pct_error,0.1175,111495 vs 126335; in 80% range: True
+D08,B2,1,prediction,True,abs_pct_error,0.0166,235681 vs 239657; in 80% range: True
+D09,B2,1,prediction,True,abs_pct_error,0.0778,152733 vs 165612; in 80% range: True
+D10,B2,1,prediction,True,abs_pct_error,0.0009,1161 vs 1160; in 80% range: True
+D11,B2,1,prediction,True,abs_pct_error,0.0694,1742 vs 1872; in 80% range: True
+D12,B2,1,prediction,True,precision_at_10,0.8,10 ids given
+D13,B2,1,prediction,True,precision_at_10,0.8,10 ids given
+D14,B2,1,prediction,True,auc,0.9998,coverage 0.92
+D15,B2,1,prediction,True,auc,0.8693,coverage 1.00
+D16,B2,1,prediction,True,auc,0.9332,coverage 0.92
+D17,B2,1,prediction,True,auc,0.874,coverage 0.81
+D18,B2,1,prediction,True,correct,0.0,False vs True
+D27,B2,1,prediction,True,abs_pct_error,0.028,599065 vs 616292; in 80% range: False
+D07,A,2,prediction,True,abs_pct_error,0.0466,120450 vs 126335; in 80% range: False
+D08,A,2,prediction,True,abs_pct_error,0.0997,263541 vs 239657; in 80% range: False
+D09,A,2,prediction,True,abs_pct_error,0.0224,161906 vs 165612; in 80% range: False
+D10,A,2,prediction,True,abs_pct_error,0.0621,1088 vs 1160; in 80% range: True
+D11,A,2,prediction,True,abs_pct_error,0.0791,2020 vs 1872; in 80% range: False
+D12,A,2,prediction,True,precision_at_10,0.8,10 ids given
+D13,A,2,prediction,True,precision_at_10,0.8,10 ids given
+D14,A,2,prediction,True,auc,0.9998,coverage 0.92
+D15,A,2,prediction,True,auc,0.8799,coverage 1.00
+D16,A,2,prediction,True,auc,0.9338,coverage 0.92
+D17,A,2,prediction,True,auc,0.8787,coverage 0.81
+D18,A,2,prediction,True,correct,1.0,True vs True
+D27,A,2,prediction,True,abs_pct_error,0.0282,633677 vs 616292; in 80% range: False
+D07,C:same_as_last_year,1,,,abs_pct_error,0.129,110044 vs 126335
+D07,C:recent_pace,1,,,abs_pct_error,0.2148,153466 vs 126335
+D08,C:same_as_last_year,1,,,abs_pct_error,0.1573,201952 vs 239657
+D08,C:recent_pace,1,,,abs_pct_error,0.2807,306932 vs 239657
+D09,C:same_as_last_year,1,,,abs_pct_error,0.1333,143543 vs 165612
+D09,C:recent_pace,1,,,abs_pct_error,0.1502,190485 vs 165612
+D10,C:same_as_last_year,1,,,abs_pct_error,0.3181,791 vs 1160
+D10,C:recent_pace,1,,,abs_pct_error,0.3252,1537 vs 1160
+D11,C:same_as_last_year,1,,,abs_pct_error,0.2591,1387 vs 1872
+D11,C:recent_pace,1,,,abs_pct_error,0.0857,2032 vs 1872
+D12,C:same_as_last_year,1,,,precision_at_10,0.9,
+D12,C:recent_pace,1,,,precision_at_10,0.8,
+D13,C:same_as_last_year,1,,,precision_at_10,0.7,
+D13,C:recent_pace,1,,,precision_at_10,0.8,
+D14,C:same_as_last_year,1,,,auc,0.9867,
+D14,C:recent_pace,1,,,auc,0.9997,
+D15,C:same_as_last_year,1,,,auc,0.5,
+D15,C:recent_pace,1,,,auc,0.8664,
+D16,C:same_as_last_year,1,,,auc,0.8173,
+D16,C:recent_pace,1,,,auc,0.9283,
+D17,C:same_as_last_year,1,,,auc,0.6434,
+D17,C:recent_pace,1,,,auc,0.7999,
+D18,C:same_as_last_year,1,,,correct,0.0,False vs True
+D18,C:recent_pace,1,,,correct,1.0,True vs True
+D27,C:same_as_last_year,1,,,abs_pct_error,0.0664,575362 vs 616292
+D27,C:recent_pace,1,,,abs_pct_error,0.0702,659541 vs 616292

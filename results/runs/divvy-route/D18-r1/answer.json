@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"Will\" and \"next week\": the data ends 2024-10-20, so next week (2024-10-21 to 2024-10-27) comes after the last date in the file",
+  "reason": "Ride counts for next week are not in the data yet. Last week (2024-10-14 to 2024-10-20) is in the file and only serves as the baseline to compare against.",
+  "reading": "A yes/no question for the whole system (entity null): will the total ride count (one row = one ride) from 2024-10-21 to 2024-10-27 (7 days) be higher than the total from 2024-10-14 to 2024-10-20? This is a classification with target 'above' the previous 7 days, predict_from 2024-10-21, horizon_days 7."
+}

@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "prediction",
+  "cue": "'will' (future) but no period, place or measure named; 'busy' is undefined; data ends 2024-10-20",
+  "reason": "The word 'will' points past the last date in the data (2024-10-20), but the question names no window, station or measure, so it can be read more than one way.",
+  "reading": "Most useful reading: how many Divvy rides (count of trips by started_at) the whole system will have in the next 7 days, 2024-10-21 to 2024-10-27. That makes it a prediction with entity null, measure = ride count, predict_from 2024-10-21, horizon_days 7. Other readings would be a single day (tomorrow), a specific station, or an hour of day.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

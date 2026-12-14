@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "'are growing' (present tense, no future date or 'will/next'); no period or growth measure named; data runs 2023 to 2024-10-20",
+  "reason": "Growth that has already happened can be measured from trips in the file, but the question names no period or measure, and 'growing' could also be read as a forecast of future growth.",
+  "reading": "Start stations whose trip count (rows by start_station_name) rose the most in the most recent comparable window versus the same window a year earlier, e.g. 2024-01-01..2024-10-20 vs 2023-01-01..2023-10-20, filtered to stations with a meaningful base volume, ranked by absolute and percent change. The forecast reading (which stations will grow next) is less useful because the observed trend already answers 'are growing'."
+}

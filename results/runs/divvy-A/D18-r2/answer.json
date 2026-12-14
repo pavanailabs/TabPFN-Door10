@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and 'next week' — next week (2024-10-21..27) starts after the data's last date, 2024-10-20",
+  "reason": "Next week's rides are not in the file yet, so they have to be forecast; last week (2024-10-14..20) is a lookup: 120,768 rides.",
+  "reading": "Total rides (row count) for Mon 2024-10-21 to Sun 2024-10-27 vs. total rides for Mon 2024-10-14 to Sun 2024-10-20.",
+  "answer": "Probably a little more, but it's close to a coin flip. TabPFN forecasts about 124,600 rides next week, against 120,768 last week (+3%). That gap is far smaller than the model's typical error, so confidence is low.",
+  "value": true,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast total rides (row count) for 2024-10-21..2024-10-27",
+  "tabpfn_calls": 2
+}

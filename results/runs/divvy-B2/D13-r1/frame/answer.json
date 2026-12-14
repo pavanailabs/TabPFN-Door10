@@ -1,0 +1,121 @@
+{
+ "task": "regression",
+ "entity": "start_station_name",
+ "scale": "none",
+ "predict_window": [
+  "2024-10-21",
+  "2024-11-03"
+ ],
+ "target": {
+  "type": "amount"
+ },
+ "rows_predicted": 1636,
+ "backtest": {
+  "origins": [
+   "2024-09-23"
+  ],
+  "rows": 1646,
+  "mae": 16.4,
+  "wape": 0.2767,
+  "spearman": 0.9153,
+  "precision_at_10": 0.8,
+  "range_coverage_in_backtest": 0.8,
+  "mae_if_same_as_last_year": 14.39,
+  "mae_if_recent_pace": 19.5,
+  "best_in_backtest": "same_as_last_year"
+ },
+ "predicted_total": 62351.5,
+ "top": [
+  {
+   "start_station_name": "DuSable Lake Shore Dr & Monroe St",
+   "prediction": 1546.34,
+   "sum_same_window_last_year": 636.0,
+   "sum_last_28d": 3792.0,
+   "recent_pace": 1896.0,
+   "low_80": 1018.001,
+   "high_80": 1636.457
+  },
+  {
+   "start_station_name": "Millennium Park",
+   "prediction": 1458.886,
+   "sum_same_window_last_year": 402.0,
+   "sum_last_28d": 2619.0,
+   "recent_pace": 1309.5,
+   "low_80": 960.407,
+   "high_80": 1543.909
+  },
+  {
+   "start_station_name": "Dusable Harbor",
+   "prediction": 1458.886,
+   "sum_same_window_last_year": 419.0,
+   "sum_last_28d": 1901.0,
+   "recent_pace": 950.5,
+   "low_80": 960.407,
+   "high_80": 1543.909
+  },
+  {
+   "start_station_name": "Shedd Aquarium",
+   "prediction": 1458.886,
+   "sum_same_window_last_year": 459.0,
+   "sum_last_28d": 2207.0,
+   "recent_pace": 1103.5,
+   "low_80": 960.407,
+   "high_80": 1543.909
+  },
+  {
+   "start_station_name": "Streeter Dr & Grand Ave",
+   "prediction": 1361.14,
+   "sum_same_window_last_year": 1113.0,
+   "sum_last_28d": 4834.0,
+   "recent_pace": 2417.0,
+   "low_80": 896.037,
+   "high_80": 1440.471
+  },
+  {
+   "start_station_name": "Michigan Ave & 8th St",
+   "prediction": 488.235,
+   "sum_same_window_last_year": 317.0,
+   "sum_last_28d": 1839.0,
+   "recent_pace": 919.5,
+   "low_80": 321.185,
+   "high_80": 516.728
+  },
+  {
+   "start_station_name": "Wells St & Concord Ln",
+   "prediction": 465.486,
+   "sum_same_window_last_year": 305.0,
+   "sum_last_28d": 1405.0,
+   "recent_pace": 702.5,
+   "low_80": 306.204,
+   "high_80": 492.655
+  },
+  {
+   "start_station_name": "Adler Planetarium",
+   "prediction": 454.265,
+   "sum_same_window_last_year": 308.0,
+   "sum_last_28d": 1347.0,
+   "recent_pace": 673.5,
+   "low_80": 298.814,
+   "high_80": 480.779
+  },
+  {
+   "start_station_name": "Michigan Ave & Oak St",
+   "prediction": 435.811,
+   "sum_same_window_last_year": 372.0,
+   "sum_last_28d": 1995.0,
+   "recent_pace": 997.5,
+   "low_80": 286.662,
+   "high_80": 461.25
+  },
+  {
+   "start_station_name": "Buckingham Fountain",
+   "prediction": 420.633,
+   "sum_same_window_last_year": 281.0,
+   "sum_last_28d": 1253.0,
+   "recent_pace": 626.5,
+   "low_80": 276.666,
+   "high_80": 445.189
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

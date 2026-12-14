@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will there be\" and the window 21 Oct to 3 Nov 2024, which starts the day after the data's last date (2024-10-20)",
+  "reason": "The requested 14-day window falls entirely after the last date in the file, so the ride count is not in the data and has to be forecast.",
+  "reading": "Total number of rides (one row = one ride, counted by started_at), all rider types and bike types, from 2024-10-21 to 2024-11-03 inclusive (14 days)."
+}

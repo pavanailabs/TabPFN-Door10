@@ -1,0 +1,178 @@
+{
+ "task": "classification",
+ "entity": "start_station_name",
+ "scale": "none",
+ "predict_window": [
+  "2024-10-21",
+  "2024-11-03"
+ ],
+ "target": {
+  "type": "above_last_year"
+ },
+ "rows_predicted": 1755,
+ "backtest": {
+  "origins": [
+   "2024-09-23"
+  ],
+  "rows": 1739,
+  "auc": 0.8709,
+  "accuracy_at_0.5": 0.773,
+  "brier": 0.1479,
+  "predicted_positives": 792.2,
+  "actual_positives": 697
+ },
+ "expected_positives": 765.5,
+ "top": [
+  {
+   "start_station_name": "Kilbourn Ave & Belden Ave",
+   "probability": 0.99,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 68.0
+  },
+  {
+   "start_station_name": "Leavitt St/North Ave",
+   "probability": 0.98,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 284.0
+  },
+  {
+   "start_station_name": "Grace St & Cicero Ave",
+   "probability": 0.978,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 45.0
+  },
+  {
+   "start_station_name": "Cicero Ave & Wrightwood Ave",
+   "probability": 0.978,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 54.0
+  },
+  {
+   "start_station_name": "Kilbourn Ave & Diversey Ave",
+   "probability": 0.978,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 68.0
+  },
+  {
+   "start_station_name": "Central Park Ave & Ardmore Ave",
+   "probability": 0.976,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 50.0
+  },
+  {
+   "start_station_name": "Laramie Ave & Irving Park Rd",
+   "probability": 0.975,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 33.0
+  },
+  {
+   "start_station_name": "Kostner Ave & Belmont Ave",
+   "probability": 0.973,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 20.0
+  },
+  {
+   "start_station_name": "Menard Ave & Lawrence Ave",
+   "probability": 0.973,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 50.0
+  },
+  {
+   "start_station_name": "Narragansett Ave & Wrightwood Ave",
+   "probability": 0.973,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 51.0
+  },
+  {
+   "start_station_name": "Sayre Ave & Diversey Ave",
+   "probability": 0.972,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 34.0
+  },
+  {
+   "start_station_name": "Cicero Ave & Roscoe Ave",
+   "probability": 0.972,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 25.0
+  },
+  {
+   "start_station_name": "Fairfield Ave & Pratt Blvd",
+   "probability": 0.971,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 44.0
+  },
+  {
+   "start_station_name": "Midway Orange Line",
+   "probability": 0.971,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 54.0
+  },
+  {
+   "start_station_name": "Rockwell St & Archer Ave\\t",
+   "probability": 0.97,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 56.0
+  },
+  {
+   "start_station_name": "Lockwood Ave & Grand Ave",
+   "probability": 0.968,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 32.0
+  },
+  {
+   "start_station_name": "Sacramento Blvd & Fulton Ave",
+   "probability": 0.968,
+   "sum_same_window_last_year": 4.0,
+   "sum_last_28d": 50.0
+  },
+  {
+   "start_station_name": "Leclaire Ave & Belmont Ave",
+   "probability": 0.966,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 20.0
+  },
+  {
+   "start_station_name": "Central Ave & Altgeld St",
+   "probability": 0.964,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 30.0
+  },
+  {
+   "start_station_name": "Wells St & Randolph St",
+   "probability": 0.962,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 1374.0
+  },
+  {
+   "start_station_name": "Linder Ave & Montrose Ave",
+   "probability": 0.962,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 47.0
+  },
+  {
+   "start_station_name": "Shabbona Park",
+   "probability": 0.962,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 26.0
+  },
+  {
+   "start_station_name": "Milwaukee Ave & Agatite Ave",
+   "probability": 0.961,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 49.0
+  },
+  {
+   "start_station_name": "Mango Ave & Diversey Ave",
+   "probability": 0.96,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 18.0
+  },
+  {
+   "start_station_name": "Kedvale Ave & Peterson Ave",
+   "probability": 0.96,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 48.0
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

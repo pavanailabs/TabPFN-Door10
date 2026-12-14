@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will\" and \"next week\": the data ends 2024-10-20, so next week (2024-10-21 to 2024-10-27) comes after the last date in the file",
+  "reason": "The question asks for a count of rides in a 7-day window after the data ends, so the answer is not in the file yet and has to be forecast.",
+  "reading": "Count of rides (rows) whose start_station_name is 'Streeter Dr & Grand Ave' with started_at between 2024-10-21 and 2024-10-27 inclusive (7 days, horizon_days=7, predict_from=2024-10-21), a regression on the ride count"
+}

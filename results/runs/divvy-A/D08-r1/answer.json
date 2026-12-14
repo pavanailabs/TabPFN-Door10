@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and the window 2024-10-21 to 2024-11-03, which starts the day after the data's last date (2024-10-20)",
+  "reason": "The whole 14-day window falls after the last date in the file, so the rides are not in the data yet.",
+  "reading": "Total number of Divvy rides (rows, counted by started_at) from 21 Oct to 3 Nov 2024 inclusive, across all bike types and rider types.",
+  "answer": "About 265,000 rides (TabPFN). The 80% range is 293,000-513,000, and the point estimate falls below it, so the forecast is not reliable. In the backtest the simple 'recent pace' rule did better; it gives about 307,000.",
+  "value": 265200,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "total rides started in the 14-day window 2024-10-21 to 2024-11-03",
+  "tabpfn_calls": 2
+}

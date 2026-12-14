@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and 'next week' = 2024-10-21 to 2024-10-27, after the data's last date 2024-10-20",
+  "reason": "Next week's rides are not in the data yet. The answer compares a forecast with last week's actual count.",
+  "reading": "Rides started Mon 2024-10-21 to Sun 2024-10-27, compared with rides started Mon 2024-10-14 to Sun 2024-10-20 (120,768)",
+  "answer": "Probably not. Forecast is about 111,500 rides (80% range 99,500 to 152,800), compared with 120,768 last week. That is roughly 8% fewer, but the range includes last week's number, so this is a lean, not a sure thing.",
+  "value": false,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast number of rides started in 2024-10-21..2024-10-27 (gradient boosting stand-in for TabPFN)",
+  "tabpfn_calls": 0
+}

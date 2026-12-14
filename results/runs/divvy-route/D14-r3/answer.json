@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "none",
+  "cue": "\"likely\" + \"next week\"; data ends 2024-10-20, so next week (2024-10-21 to 2024-10-27) is after the last date in the file",
+  "reason": "The question asks about ride starts in a 7-day window that the data does not contain yet, so it has to be forecast.",
+  "reading": "For each start station (start_station_name), the probability that rides started there (count of rows) during 2024-10-21 to 2024-10-27 reach at least 100; a yes/no classification per station (target 'above', threshold 100, horizon 7 days).",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

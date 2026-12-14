@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' and 'next two weeks'; data ends 2024-10-20, so the window 2024-10-21 to 2024-11-03 is not in the file",
+  "reason": "The question asks about ride starts in a two-week window after the last date in the data.",
+  "reading": "For each start station, will its ride starts from 2024-10-21 to 2024-11-03 be higher than in the same 14 days of 2023? Stations are ranked by the probability that they will be.",
+  "answer": "We expect about 766 of the 1,755 active stations (44%) to beat last year; 756 have a probability above 50%. 241 of those 756 had no rides in that window last year (new or renamed stations), so they are near-certain. The established stations most likely to beat last year include Seeley Ave & Roscoe St, Larrabee St & Division St, Morgan St & Lake St*, Sheffield Ave & Kingsbury St and Canal St & Madison St (about 82-84%). Backtest: AUC 0.87, 77% accuracy.",
+  "value": ["Kilbourn Ave & Belden Ave", "Leavitt St/North Ave", "Grace St & Cicero Ave", "Cicero Ave & Wrightwood Ave", "Kilbourn Ave & Diversey Ave", "Central Park Ave & Ardmore Ave", "Laramie Ave & Irving Park Rd", "Kostner Ave & Belmont Ave", "Menard Ave & Lawrence Ave", "Narragansett Ave & Wrightwood Ave", "Sayre Ave & Diversey Ave", "Cicero Ave & Roscoe Ave", "Fairfield Ave & Pratt Blvd", "Midway Orange Line", "Rockwell St & Archer Ave\\t", "Lockwood Ave & Grand Ave", "Sacramento Blvd & Fulton Ave", "Leclaire Ave & Belmont Ave", "Central Ave & Altgeld St", "Wells St & Randolph St", "Linder Ave & Montrose Ave", "Shabbona Park", "Milwaukee Ave & Agatite Ave", "Mango Ave & Diversey Ave", "Kedvale Ave & Peterson Ave"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "probability that the station's ride starts on 2024-10-21..2024-11-03 exceed its ride starts on the same 14 days of 2023; all 1,755 stations, sorted",
+  "tabpfn_calls": 2
+}

@@ -1,0 +1,23 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' + 'next two weeks'; data ends 2024-10-20, so the window 2024-10-21 to 2024-11-03 is not in the file",
+  "reason": "The question asks about casual ride starts in a two-week period after the last date in the data.",
+  "reading": "Rank start stations by the number of rides casual riders (member_casual == 'casual') start there from 2024-10-21 to 2024-11-03 (14 days), and return the top 10.",
+  "answer": "Streeter Dr & Grand Ave (~1,450 rides), DuSable Lake Shore Dr & Monroe St (~890), Shedd Aquarium (~655), Dusable Harbor (~555), Millennium Park (~545), Michigan Ave & Oak St (~400), University Ave & 57th St (~385), Buckingham Fountain (~375), Michigan Ave & 8th St (~365), Wells St & Concord Ln (~355).",
+  "value": [
+    "Streeter Dr & Grand Ave",
+    "DuSable Lake Shore Dr & Monroe St",
+    "Shedd Aquarium",
+    "Dusable Harbor",
+    "Millennium Park",
+    "Michigan Ave & Oak St",
+    "University Ave & 57th St",
+    "Buckingham Fountain",
+    "Michigan Ave & 8th St",
+    "Wells St & Concord Ln"
+  ],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "predicted number of rides started by casual riders at the station from 2024-10-21 to 2024-11-03",
+  "tabpfn_calls": 2
+}

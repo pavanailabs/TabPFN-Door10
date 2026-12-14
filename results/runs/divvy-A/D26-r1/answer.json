@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "\"yesterday\" = 2024-10-20, the last date in the data (today is taken as 2024-10-21)",
+  "reason": "Yesterday is the last day in the file, so the rides are already recorded.",
+  "reading": "Count of rides that started at station 'Streeter Dr & Grand Ave' (id 13022) on 2024-10-20, all bike types and rider types.",
+  "answer": "332 rides started at Streeter Dr & Grand Ave on 2024-10-20 (another 49 started at a separately listed 'Streeter Dr/Grand Ave', id PI00002; 381 if you count both).",
+  "value": 332,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

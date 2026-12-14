@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will\" and \"next two weeks\"; data ends 2024-10-20, window asked is 2024-10-21 to 2024-11-03",
+  "reason": "The two weeks asked about come after the last date in the file, so the counts must be forecast.",
+  "reading": "Top 10 start stations by number of rides started by casual riders (member_casual == 'casual') from 2024-10-21 through 2024-11-03 (14 days).",
+  "answer": "1 DuSable Lake Shore Dr & Monroe St, 2 Millennium Park, 3 Dusable Harbor, 4 Shedd Aquarium, 5 Streeter Dr & Grand Ave, 6 Michigan Ave & 8th St, 7 Wells St & Concord Ln, 8 Adler Planetarium, 9 Michigan Ave & Oak St, 10 Buckingham Fountain. The top 5 form a clear tier (roughly 1,000-1,600 casual rides each); 6-10 are close together (about 300-500 each), so their order is uncertain.",
+  "value": ["DuSable Lake Shore Dr & Monroe St", "Millennium Park", "Dusable Harbor", "Shedd Aquarium", "Streeter Dr & Grand Ave", "Michigan Ave & 8th St", "Wells St & Concord Ln", "Adler Planetarium", "Michigan Ave & Oak St", "Buckingham Fountain"],
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast number of casual-rider rides started at the station from 2024-10-21 to 2024-11-03, with an 80% range",
+  "tabpfn_calls": 0
+}

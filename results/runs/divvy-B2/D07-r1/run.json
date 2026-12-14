@@ -1,0 +1,18 @@
+{
+ "question": "How many rides will start next week (21 to 27 October 2024)?",
+ "arm": "B2",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 99.7,
+ "turns": 13,
+ "claude_cost_usd": 0.28105900000000006,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [
+  "/tmp/fit.py"
+ ],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/divvy-B2/D07-r1"
+}

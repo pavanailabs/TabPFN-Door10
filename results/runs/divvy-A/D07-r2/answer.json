@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will start next week'; 21-27 Oct 2024 is after the last date in the data (2024-10-20)",
+  "reason": "The week asked about comes after the data ends, so the ride count has to be forecast.",
+  "reading": "Total number of rides (rows) with started_at between 2024-10-21 and 2024-10-27 inclusive, all rider and bike types.",
+  "answer": "About 120,000 rides (TabPFN: 120,450). Confidence is low: the stated 80% range (137,000-297,000) does not include the forecast itself, and in the backtest TabPFN was off by 39% on average. The 'recent pace' rule did better in the backtest and gives 153,466.",
+  "value": 120450,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "number of rides starting in the window 2024-10-21 to 2024-10-27",
+  "tabpfn_calls": 2
+}

@@ -1,0 +1,12 @@
+{
+ "route": "prediction",
+ "answered_as": "prediction",
+ "cue": "'will ... end up'; October 2024 runs past the data's last date, 2024-10-20",
+ "reason": "Oct 1-20 is in the data (418,380 rides) but Oct 21-31 is not, so the month total needs an 11-day forecast.",
+ "reading": "Total rides started in October 2024 = observed Oct 1-20 rides + forecast rides for Oct 21-31.",
+ "answer": "About 599,000 rides (80% range ~577,000-667,000): 418,380 already ridden Oct 1-20 plus ~180,700 forecast for Oct 21-31.",
+ "value": 599065,
+ "predictions_file": "frame/predictions.csv",
+ "predictions_meaning": "rides started Oct 21-31, 2024 (add the 418,380 observed Oct 1-20 rides to get the month total)",
+ "tabpfn_calls": 0
+}

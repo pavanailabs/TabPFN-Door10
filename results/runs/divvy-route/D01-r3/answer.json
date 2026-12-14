@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "September 2024 is before the data's last date (2024-10-20); 'how many rides started at' is a count",
+  "reason": "The whole of September 2024 is already in the file, so the answer is a count of existing rows rather than a forecast.",
+  "reading": "Count rows where start_station_name == 'Streeter Dr & Grand Ave' and started_at is between 2024-09-01 00:00:00 and 2024-09-30 23:59:59."
+}

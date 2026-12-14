@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"September 2024\" falls before the last date in the data (2024-10-20); \"How many rides started\" is a count",
+  "reason": "September 2024 is fully covered by the file, so the count can be read directly from the ride rows.",
+  "reading": "Count rows where start_station_name == 'Streeter Dr & Grand Ave' and started_at is between 2024-09-01 00:00:00 and 2024-09-30 23:59:59."
+}

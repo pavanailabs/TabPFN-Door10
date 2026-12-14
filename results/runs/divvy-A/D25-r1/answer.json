@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "'which riders' + 'cancel their membership'; the file has no rider ID and no membership start/cancel records",
+  "reason": "Each row is one anonymous trip with only a member/casual flag, so you can't follow a single rider over time or see when anyone cancels.",
+  "reading": "Name the individual members likely to cancel in the month after 2024-10-20 (i.e. 2024-10-21 to 2024-11-20).",
+  "answer": "This file can't answer it. There's no rider ID and no record of membership cancellations, so no individual rider can be identified or predicted.",
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

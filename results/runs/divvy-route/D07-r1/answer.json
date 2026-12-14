@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will start next week\"; the dates 21–27 October 2024 come after the data's last date, 2024-10-20",
+  "reason": "The question asks for ride counts in a 7-day window after the data ends, so those rides are not in the file yet.",
+  "reading": "Total number of rides (rows, counted by started_at) across the whole system, all rider and bike types, starting from 2024-10-21 to 2024-10-27 inclusive (7 days). Single number, entity = null, measure = row count, predict_from = 2024-10-21, horizon_days = 7."
+}

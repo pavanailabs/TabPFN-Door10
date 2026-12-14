@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will\" and \"next week\": the data ends 2024-10-20, so next week (2024-10-21 to 2024-10-27) is after the last date in the file",
+  "reason": "Next week's ride count is not in the data yet, so it has to be forecast and compared with last week's count, which is in the data.",
+  "reading": "Taking today as 2024-10-21, the day after the data ends: will total rides (one row = one ride) from 2024-10-21 to 2024-10-27 be more than total rides from 2024-10-14 to 2024-10-20? This is a yes/no question about the whole system."
+}

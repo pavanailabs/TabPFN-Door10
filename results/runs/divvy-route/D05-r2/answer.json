@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "none",
+  "cue": "\"What was ... in July 2024\" — past tense, and July 2024 is before the data's last date (2024-10-20)",
+  "reason": "July 2024 is fully covered by the file, and ride length can be computed per ride as ended_at minus started_at, so the median is already in the data.",
+  "reading": "Median of (ended_at - started_at) in minutes over all rides whose started_at falls in 2024-07-01 to 2024-07-31, all bike types and rider types included.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

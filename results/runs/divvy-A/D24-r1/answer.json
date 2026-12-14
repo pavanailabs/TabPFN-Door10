@@ -1,0 +1,12 @@
+{
+  "route": "out_of_scope",
+  "answered_as": "none",
+  "cue": "'fare revenue': no fare, price or payment column in the file (columns: started_at, ended_at, start/end station, rideable_type, member_casual)",
+  "reason": "The file records trips but not what anyone paid, so revenue can't be looked up or forecast from it without guessing a price.",
+  "reading": "Total fare revenue for the week after the last date in the data (2024-10-21 to 2024-10-27).",
+  "answer": "Can't be answered from this file: it has no fare or revenue data. The closest question it can answer is how many rides there will be next week (in total, or split into member and casual).",
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

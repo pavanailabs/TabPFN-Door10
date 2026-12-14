@@ -1,0 +1,179 @@
+{
+ "task": "classification",
+ "entity": "start_station_name",
+ "scale": "none",
+ "predict_window": [
+  "2024-10-21",
+  "2024-10-27"
+ ],
+ "target": {
+  "type": "above",
+  "threshold": 0
+ },
+ "rows_predicted": 1413,
+ "backtest": {
+  "origins": [
+   "2024-09-23"
+  ],
+  "rows": 1440,
+  "auc": 0.8391,
+  "accuracy_at_0.5": 0.806,
+  "brier": 0.1305,
+  "predicted_positives": 343.6,
+  "actual_positives": 339
+ },
+ "expected_positives": 272.9,
+ "top": [
+  {
+   "start_station_name": "Shedd Aquarium",
+   "probability": 0.997,
+   "sum_same_window_last_year": 164.0,
+   "sum_last_28d": 1812.0
+  },
+  {
+   "start_station_name": "DuSable Lake Shore Dr & Monroe St",
+   "probability": 0.997,
+   "sum_same_window_last_year": 228.0,
+   "sum_last_28d": 2917.0
+  },
+  {
+   "start_station_name": "Streeter Dr & Grand Ave",
+   "probability": 0.996,
+   "sum_same_window_last_year": 325.0,
+   "sum_last_28d": 3519.0
+  },
+  {
+   "start_station_name": "Buckingham Fountain",
+   "probability": 0.995,
+   "sum_same_window_last_year": 140.0,
+   "sum_last_28d": 1051.0
+  },
+  {
+   "start_station_name": "Dusable Harbor",
+   "probability": 0.994,
+   "sum_same_window_last_year": 122.0,
+   "sum_last_28d": 1257.0
+  },
+  {
+   "start_station_name": "Field Museum",
+   "probability": 0.993,
+   "sum_same_window_last_year": 76.0,
+   "sum_last_28d": 987.0
+  },
+  {
+   "start_station_name": "Adler Planetarium",
+   "probability": 0.99,
+   "sum_same_window_last_year": 92.0,
+   "sum_last_28d": 883.0
+  },
+  {
+   "start_station_name": "Millennium Park",
+   "probability": 0.983,
+   "sum_same_window_last_year": 55.0,
+   "sum_last_28d": 1467.0
+  },
+  {
+   "start_station_name": "Michigan Ave & 8th St",
+   "probability": 0.967,
+   "sum_same_window_last_year": 14.0,
+   "sum_last_28d": 875.0
+  },
+  {
+   "start_station_name": "McCormick Place",
+   "probability": 0.955,
+   "sum_same_window_last_year": 54.0,
+   "sum_last_28d": 838.0
+  },
+  {
+   "start_station_name": "Pulaski Rd & 51st St",
+   "probability": 0.942,
+   "sum_same_window_last_year": 6.0,
+   "sum_last_28d": 49.0
+  },
+  {
+   "start_station_name": "Springfield Ave & 47th St",
+   "probability": 0.937,
+   "sum_same_window_last_year": 6.0,
+   "sum_last_28d": 24.0
+  },
+  {
+   "start_station_name": "Dodge Ave & Church St",
+   "probability": 0.935,
+   "sum_same_window_last_year": 7.0,
+   "sum_last_28d": 38.0
+  },
+  {
+   "start_station_name": "Streeter Dr/Grand Ave",
+   "probability": 0.89,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 285.0
+  },
+  {
+   "start_station_name": "Midway Orange Line",
+   "probability": 0.874,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 24.0
+  },
+  {
+   "start_station_name": "Loomis Blvd & 84th St",
+   "probability": 0.87,
+   "sum_same_window_last_year": -2.0,
+   "sum_last_28d": 16.0
+  },
+  {
+   "start_station_name": "Kedzie Ave & 48th Pl",
+   "probability": 0.86,
+   "sum_same_window_last_year": 16.0,
+   "sum_last_28d": 32.0
+  },
+  {
+   "start_station_name": "Long & Irving Park",
+   "probability": 0.85,
+   "sum_same_window_last_year": -5.0,
+   "sum_last_28d": 23.0
+  },
+  {
+   "start_station_name": "Michigan Ave & Oak St",
+   "probability": 0.847,
+   "sum_same_window_last_year": -36.0,
+   "sum_last_28d": 709.0
+  },
+  {
+   "start_station_name": "Greenwood Ave & 91st St",
+   "probability": 0.844,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 12.0
+  },
+  {
+   "start_station_name": "Wells St & 19th St",
+   "probability": 0.837,
+   "sum_same_window_last_year": -3.0,
+   "sum_last_28d": 103.0
+  },
+  {
+   "start_station_name": "Lawndale Ave & 30th St",
+   "probability": 0.836,
+   "sum_same_window_last_year": 1.0,
+   "sum_last_28d": 16.0
+  },
+  {
+   "start_station_name": "Dan Ryan Woods & 83rd St",
+   "probability": 0.829,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 15.0
+  },
+  {
+   "start_station_name": "State St & 95th St",
+   "probability": 0.827,
+   "sum_same_window_last_year": -4.0,
+   "sum_last_28d": 25.0
+  },
+  {
+   "start_station_name": "Wellington Ave & Mulligan Ave",
+   "probability": 0.827,
+   "sum_same_window_last_year": 0.0,
+   "sum_last_28d": 22.0
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

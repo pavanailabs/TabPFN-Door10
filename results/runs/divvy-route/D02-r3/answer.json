@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"so far in 2024\": the period 2024-01-01 to 2024-10-20 is already in the file, which ends 2024-10-20 (today is taken as 2024-10-21)",
+  "reason": "The share of rides by members over a period the data fully covers can be counted directly from the member_casual column. Nothing needs forecasting.",
+  "reading": "Count the rides with started_at from 2024-01-01 through the last date in the data (2024-10-20). Report the fraction where member_casual == 'member'."
+}

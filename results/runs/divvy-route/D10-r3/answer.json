@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will' + 'next week'; last start date in data is 2024-10-20, so next week (2024-10-21 to 2024-10-27) is after the data ends",
+  "reason": "The question asks for ride starts in a 7-day window that begins after the last date in the file, so the answer is not in the data yet.",
+  "reading": "Count of rides with start_station_name = 'Streeter Dr & Grand Ave' and started_at from 2024-10-21 through 2024-10-27 (7 days, horizon_days = 7, predict_from = 2024-10-21); regression on ride count.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

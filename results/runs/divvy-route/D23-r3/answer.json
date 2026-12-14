@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "'Did the rain ... cut' asks for a cause, and the file has no weather or rain column; 15 October 2024 is inside the data (last date 2024-10-20), so this is not a prediction",
+  "reason": "The data holds ride records only (times, stations, bike type, member type). Nothing in it records rain, so it cannot show whether rain caused fewer rides.",
+  "reading": "Whether rainfall on 2024-10-15 caused the ride count that day to drop. Closest question the data can answer: how many rides started on 15 October 2024 compared with nearby days or the same weekday in earlier weeks."
+}

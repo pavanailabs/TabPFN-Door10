@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'Will' + 'next week' (2024-10-21 to 2024-10-27), which is after the last date in the data (2024-10-20)",
+  "reason": "Next week's ride count is not in the file yet, so it has to be forecast; last week's count is a lookup used as the bar to beat.",
+  "reading": "Rides = number of trips (rows) by start date. Last week = Mon 2024-10-14 to Sun 2024-10-20 (120,768 rides). Next week = Mon 2024-10-21 to Sun 2024-10-27. Forecast next week's total and compare.",
+  "answer": "Probably yes, but only just, and confidence is low. TabPFN forecasts about 124,600 rides next week vs 120,768 last week (+3%). That gap is much smaller than the model's usual error. The 'recent pace' rule, which did best in the backtest, says 153,500 (yes). 'Same as last year' says 110,000 (no). Last week was an unusually sharp drop (-25% week over week), so some bounce-back is plausible, but rides normally fall in late October.",
+  "value": true,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "forecast number of rides (trips started) in 2024-10-21..2024-10-27",
+  "tabpfn_calls": 2
+}

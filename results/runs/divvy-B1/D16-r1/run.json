@@ -1,0 +1,20 @@
+{
+ "question": "Which stations will have no ride starts at all next week?",
+ "arm": "B1",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 95.9,
+ "turns": 15,
+ "claude_cost_usd": 0.31676059999999995,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [
+  "/tmp/ly.pkl",
+  "/tmp/w.py",
+  "/tmp/wk.pkl"
+ ],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/divvy-B1/D16-r1"
+}

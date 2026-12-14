@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"last week\" vs. data ending 2024-10-20 (today = 2024-10-21); \"had\" is past tense",
+  "reason": "Last week (2024-10-14 to 2024-10-20) is fully covered by the data, so the top start station can be counted directly from start_station_name.",
+  "reading": "Count rides by start_station_name with started_at from Mon 2024-10-14 00:00 through Sun 2024-10-20 23:59:59 (the last full Mon–Sun week before 2024-10-21), excluding rides with no start station, and return the station with the most."
+}

@@ -1,0 +1,148 @@
+{
+ "task": "classification",
+ "entity": "start_station_name",
+ "scale": "none",
+ "predict_window": [
+  "2024-10-21",
+  "2024-10-27"
+ ],
+ "target": {
+  "type": "any"
+ },
+ "rows_predicted": 1614,
+ "backtest": {
+  "origins": [
+   "2024-10-14"
+  ],
+  "rows": 1624,
+  "auc": 0.9546,
+  "accuracy_at_0.5": 0.885,
+  "brier": 0.0839,
+  "predicted_positives": 1080.0,
+  "actual_positives": 1030
+ },
+ "expected_positives": 1047.0,
+ "top": [
+  {
+   "start_station_name": "Orleans St & Merchandise Mart Plaza",
+   "probability": 1.0,
+   "sum_same_window_last_year": 408.0,
+   "sum_last_28d": 2279.0
+  },
+  {
+   "start_station_name": "Clark St & Wrightwood Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 381.0,
+   "sum_last_28d": 2110.0
+  },
+  {
+   "start_station_name": "Larrabee St & Kingsbury St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 448.0,
+   "sum_last_28d": 2081.0
+  },
+  {
+   "start_station_name": "Broadway & Waveland Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 381.0,
+   "sum_last_28d": 1973.0
+  },
+  {
+   "start_station_name": "Sheffield Ave & Fullerton Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 531.0,
+   "sum_last_28d": 2140.0
+  },
+  {
+   "start_station_name": "900 W Harrison St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 370.0,
+   "sum_last_28d": 1759.0
+  },
+  {
+   "start_station_name": "Clark St & Newport St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 391.0,
+   "sum_last_28d": 1825.0
+  },
+  {
+   "start_station_name": "Daley Center Plaza",
+   "probability": 1.0,
+   "sum_same_window_last_year": 378.0,
+   "sum_last_28d": 2190.0
+  },
+  {
+   "start_station_name": "Wells St & Huron St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 531.0,
+   "sum_last_28d": 2665.0
+  },
+  {
+   "start_station_name": "Halsted St & Polk St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 467.0,
+   "sum_last_28d": 2141.0
+  },
+  {
+   "start_station_name": "Wabash Ave & Roosevelt Rd",
+   "probability": 1.0,
+   "sum_same_window_last_year": 415.0,
+   "sum_last_28d": 2341.0
+  },
+  {
+   "start_station_name": "Dearborn Pkwy & Delaware Pl",
+   "probability": 1.0,
+   "sum_same_window_last_year": 421.0,
+   "sum_last_28d": 2478.0
+  },
+  {
+   "start_station_name": "Peoria St & Jackson Blvd",
+   "probability": 1.0,
+   "sum_same_window_last_year": 354.0,
+   "sum_last_28d": 1999.0
+  },
+  {
+   "start_station_name": "Ravenswood Ave & Lawrence Ave",
+   "probability": 1.0,
+   "sum_same_window_last_year": 366.0,
+   "sum_last_28d": 1760.0
+  },
+  {
+   "start_station_name": "St. Clair St & Erie St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 438.0,
+   "sum_last_28d": 1805.0
+  },
+  {
+   "start_station_name": "Clark St & Lake St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 332.0,
+   "sum_last_28d": 2003.0
+  },
+  {
+   "start_station_name": "Aberdeen St & Jackson Blvd",
+   "probability": 1.0,
+   "sum_same_window_last_year": 316.0,
+   "sum_last_28d": 1868.0
+  },
+  {
+   "start_station_name": "Clinton St & Lake St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 444.0,
+   "sum_last_28d": 2162.0
+  },
+  {
+   "start_station_name": "Morgan St & Polk St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 541.0,
+   "sum_last_28d": 2464.0
+  },
+  {
+   "start_station_name": "Wells St & Hubbard St",
+   "probability": 1.0,
+   "sum_same_window_last_year": 457.0,
+   "sum_last_28d": 2528.0
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

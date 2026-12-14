@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "'last week' = 2024-10-14..2024-10-20, inside the data (last date 2024-10-20)",
+  "reason": "The week asked about is fully covered by the data, so the answer is a count of existing rows.",
+  "reading": "Ride starts per start_station_name from Mon 2024-10-14 to Sun 2024-10-20 (today taken as 2024-10-21); rides with no start station excluded.",
+  "answer": "Streeter Dr & Grand Ave, with 1,316 ride starts",
+  "value": ["Streeter Dr & Grand Ave"],
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

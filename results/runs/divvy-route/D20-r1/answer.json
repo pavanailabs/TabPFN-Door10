@@ -1,0 +1,7 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"are growing\" (present tense, no period named, no 'will'/'next'); data runs from 2023 through 2024-10-20, so today is 2024-10-21",
+  "reason": "\"Growing\" has no named period or growth measure, so it could mean growth already seen or growth expected to continue. The more useful reading is growth already in the data, which makes it a lookup.",
+  "reading": "Count rides started at each station (start_station_name) over a recent window ending 2024-10-20, such as the last 90 days or year to date. Compare that with the same window a year earlier. Rank stations by growth, with a minimum ride count so tiny stations don't top the list."
+}

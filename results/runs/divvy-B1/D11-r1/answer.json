@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will\" and \"next two weeks\"; data ends 2024-10-20, window is 2024-10-21 to 2024-11-03",
+  "reason": "The window starts after the last date in the file, so the rides are not in the data yet.",
+  "reading": "Count of rides with start_station_name = 'Kingsbury St & Kinzie St' starting 2024-10-21 through 2024-11-03 (14 days).",
+  "answer": "About 1,600 rides (rough 80% range 1,350-1,850).",
+  "value": 1600,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "rides starting at the station in the 14-day window",
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will ... end up with in total\"; October 2024 runs to 2024-10-31 but the data ends 2024-10-20 23:59:58",
+  "reason": "Only Oct 1-20 is in the data, so the October total needs the rides from Oct 21-31 forecast and added to the observed partial count.",
+  "reading": "Total rides started in October 2024 (Oct 1-31) = actual rides Oct 1-20 (lookup) + forecast rides Oct 21-31 (11-day window from 2024-10-21, whole business, measure = row count)."
+}

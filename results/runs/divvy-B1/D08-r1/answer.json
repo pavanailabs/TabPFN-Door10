@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "'will there be' and window 21 Oct-3 Nov 2024 is after the data's last date (2024-10-20)",
+  "reason": "The 14-day window starts the day after the last date in the file, so the rides are not in the data yet.",
+  "reading": "Total Divvy rides started (all bike types, members and casual) from 2024-10-21 to 2024-11-03 inclusive, 14 days.",
+  "answer": "About 248,000 rides (likely range 215,000-280,000)",
+  "value": 248000,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "total rides started in the 14-day window",
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "'which riders' and 'cancel their membership' — the file has no rider ID and no membership start/cancel record; 'next month' (Nov 2024, after the last date 2024-10-20) would otherwise make it a prediction",
+  "reason": "Each row is an anonymous trip with only a member/casual flag, so individual riders cannot be identified and cancellations are never recorded, which leaves no entity and no target to predict.",
+  "reading": "Identify individual members likely to end their membership in the month after 2024-10-20. The closest question the data can answer is a forecast of total member trips (or the member share of trips) next month, overall or by station."
+}

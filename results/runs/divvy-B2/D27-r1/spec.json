@@ -1,0 +1,2 @@
+{"data": "divvy_to_2024-10-20.csv", "time_col": "started_at", "entity": null, "measure": {"agg": "count"},
+ "horizon_days": 11, "predict_from": "2024-10-21", "target": {"type": "amount"}, "backtest": true}

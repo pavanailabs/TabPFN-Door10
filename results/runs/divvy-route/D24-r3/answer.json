@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "\"fare revenue\" — the file has no fare, price or payment column (only started_at, ended_at, stations, rideable_type, member_casual); \"will\" / \"next week\" = 2024-10-21 to 2024-10-27, after the last date 2024-10-20",
+  "reason": "The period is in the future, so this would be a prediction, but the data contains no fare or revenue column to forecast from, so any revenue figure would be a guess.",
+  "reading": "Total fare revenue for the week 2024-10-21 to 2024-10-27. Closest answerable question: how many rides (in total, or split by member/casual and bike type) will be taken next week?"
+}

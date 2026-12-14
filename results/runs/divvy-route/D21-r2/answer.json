@@ -1,0 +1,12 @@
+{
+  "route": "ambiguous",
+  "answered_as": "lookup",
+  "cue": "\"typical weekend\": no future words or dates; the data runs through 2024-10-20 and already has many weekends, but \"look like\" does not name a measure",
+  "reason": "A typical weekend is a summary of weekends already in the data, so it is a lookup, but the question does not say what to measure or which period to cover.",
+  "reading": "Describe an average Saturday+Sunday over the weekends in the file (ideally the last 12 months to 2024-10-20). Cover rides per weekend day, the member/casual split, the rideable type mix, the busiest start hours and the top start stations, and compare each with an average weekday.",
+  "answer": null,
+  "value": null,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}

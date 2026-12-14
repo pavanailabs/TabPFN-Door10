@@ -1,0 +1,16 @@
+{
+ "question": "Will we have more rides next week than last week?",
+ "arm": "B1",
+ "route_only": false,
+ "model": "claude-opus-5-5",
+ "mcp_servers": [],
+ "exit_code": 0,
+ "seconds": 71.7,
+ "turns": 9,
+ "claude_cost_usd": 0.2194108,
+ "tabpfn_tokens": 0,
+ "route": "prediction",
+ "answered_as": "prediction",
+ "outside_access": [],
+ "out": "~/Documents/AI Projects/PriorLabs/Dec 10/results/runs/divvy-B1/D18-r1"
+}

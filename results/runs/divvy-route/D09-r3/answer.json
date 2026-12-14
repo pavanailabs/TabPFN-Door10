@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will\" and \"next two weeks\": the window 2024-10-21 to 2024-11-03 starts after the last date in the data (2024-10-20)",
+  "reason": "The question asks for member rides in a 14-day window that comes after the data ends, so the answer is not in the file yet.",
+  "reading": "Total rides with member_casual = 'member' (count of rows) started from 2024-10-21 to 2024-11-03 (14 days), for the whole system, so entity is null."
+}

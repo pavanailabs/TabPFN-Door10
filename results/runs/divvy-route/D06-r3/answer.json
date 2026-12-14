@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"in 2023\" — the data covers 2023-01-01 00:01:58 to 2024-10-20 23:59:58, so all of 2023 is already in the file",
+  "reason": "The question asks for a ranking over a past period that the data fully covers, so it is a count of rides, not a forecast.",
+  "reading": "Count rides per start_station_name where started_at falls in calendar year 2023 (Jan 1 – Dec 31, 2023), drop rides with no start station, and return the 5 stations with the most ride starts."
+}

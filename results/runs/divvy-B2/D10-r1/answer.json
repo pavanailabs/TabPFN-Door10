@@ -1,0 +1,12 @@
+{
+  "route": "prediction",
+  "answered_as": "prediction",
+  "cue": "\"will\" and \"next week\" = 2024-10-21 to 2024-10-27, after the data's last date 2024-10-20",
+  "reason": "The week asked about comes after the last date in the file, so the count has to be forecast.",
+  "reading": "Number of rides with start_station_name = 'Streeter Dr & Grand Ave' and started_at from Mon 2024-10-21 to Sun 2024-10-27 (7 days).",
+  "answer": "About 1,160 rides (80% range roughly 1,140 to 1,470).",
+  "value": 1161,
+  "predictions_file": "frame/predictions.csv",
+  "predictions_meaning": "rides starting at Streeter Dr & Grand Ave in the 7-day window 2024-10-21 to 2024-10-27",
+  "tabpfn_calls": 0
+}

@@ -1,0 +1,12 @@
+{
+  "data": "divvy_to_2024-10-20.csv",
+  "time_col": "started_at",
+  "entity": "start_station_name",
+  "measure": {"agg": "sum", "expr": "(member_casual == \"casual\") * 2 - 1"},
+  "horizon_days": 7,
+  "predict_from": "2024-10-21",
+  "target": {"type": "above", "threshold": 0},
+  "origin_step_days": 7,
+  "distinct_cols": ["rideable_type"],
+  "backtest": true
+}

@@ -1,0 +1,6 @@
+{
+  "route": "lookup",
+  "cue": "\"so far in 2024\": with today taken as 2024-10-21 (the day after the data's last date, 2024-10-20), the period is 2024-01-01 to 2024-10-20, which the file fully covers; member_casual column exists",
+  "reason": "The period asked about is already in the data, so the share is a direct count of 2024 rides by member_casual, not a forecast.",
+  "reading": "Share of all rides with started_at from 2024-01-01 through 2024-10-20 where member_casual == 'member', i.e. member rides / total rides in that window."
+}

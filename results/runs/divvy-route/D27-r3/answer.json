@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will ... end up with\"; October 2024 runs to 2024-10-31 but the data ends 2024-10-20",
+  "reason": "Oct 1-20 is in the data, but Oct 21-31 (11 days) comes after the last date, so the month total depends on rides not yet recorded.",
+  "reading": "Total rides (row count by started_at) for 2024-10-01 to 2024-10-31 = observed rides Oct 1-20 (lookup) + forecast rides for Oct 21-31 (predict_from 2024-10-21, horizon_days 11, entity null, target amount)."
+}

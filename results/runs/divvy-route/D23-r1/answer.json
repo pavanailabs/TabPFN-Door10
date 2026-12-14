@@ -1,0 +1,6 @@
+{
+  "route": "out_of_scope",
+  "cue": "\"the rain\" and \"cut\": the file has no weather column, and the question asks whether rain caused the change rather than for a count; 15 October 2024 is inside the data (last date 2024-10-20)",
+  "reason": "Ride counts for 15 Oct 2024 are in the file, but it has no rain or weather data, so it cannot show that it rained or that rain caused any drop.",
+  "reading": "Read as: did rain on 15 Oct 2024 cause fewer rides than usual? That is a causal claim about weather. The closest question the data can answer is how many rides started on 15 Oct 2024 compared with nearby or similar days (for example other Tuesdays in Sep–Oct 2024). That comparison would not show the cause."
+}

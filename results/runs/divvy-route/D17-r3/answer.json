@@ -1,0 +1,6 @@
+{
+  "route": "prediction",
+  "cue": "\"will\" and \"next week\": the data ends 2024-10-20, so next week (2024-10-21 to 2024-10-27) is after the last date in the file",
+  "reason": "The rides for next week are not in the data yet, so whether casual starts exceed member starts at each station has to be forecast.",
+  "reading": "For each start station, predict whether rides started by casual riders will outnumber rides started by members during the 7 days 2024-10-21 to 2024-10-27 (a yes/no per station), and list the stations where the answer is yes."
+}
