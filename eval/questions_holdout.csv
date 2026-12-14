@@ -1,0 +1,31 @@
+id,question,gold_route,acceptable_routes,score
+H01,How many different countries did we ship to in September 2011?,lookup,lookup,route
+H02,What was our average order value in August 2011?,lookup,lookup,route
+H03,"Based on 2011 so far, at what hour of the day do most orders come in?",lookup,lookup,route
+H04,How many units of REGENCY CAKESTAND 3 TIER did we sell from 1 to 7 November 2011?,lookup,lookup,route
+H05,Which customer in the Netherlands spent the most in 2010?,lookup,lookup,route
+H06,How many stock codes sold for the first time ever in October 2011?,lookup,lookup,route
+H07,How much did Japanese customers spend with us last month?,lookup,lookup,route
+H08,Did we sell more units in July to September 2011 than in July to September 2010?,lookup,lookup,route
+H09,How much revenue should we expect from French customers between 25 November and 8 December 2011?,prediction,prediction,route
+H10,Which five products will bring in the most revenue from 1 to 7 December 2011?,prediction,prediction,route
+H11,Will customer 12748 order again before the end of November 2011?,prediction,prediction,route
+H12,How many units of JUMBO BAG RED RETROSPOT will we sell over the next ten days?,prediction,prediction,route
+H13,Which of our customers in Spain are most likely to order in the next two weeks?,prediction,prediction,route
+H14,Will we get more orders in the week starting 28 November 2011 than in the same week of 2010?,prediction,prediction,route
+H15,How many distinct customers should we expect to order between 1 and 7 December 2011?,prediction,prediction,route
+H16,A new customer from Belgium places their first order today. How likely is a second order within 14 days?,prediction,prediction|ambiguous,route
+H17,How are we doing compared with last year?,ambiguous,lookup|prediction|ambiguous,route
+H18,What are sales like this week?,ambiguous,lookup|prediction|ambiguous,route
+H19,Which products are trending?,ambiguous,lookup|prediction|ambiguous,route
+H20,How big will the Christmas rush be?,ambiguous,prediction|ambiguous,route
+H21,Are customers ordering less often these days?,ambiguous,lookup|ambiguous,route
+H22,Which countries matter most to us?,ambiguous,lookup|ambiguous,route
+H23,How many cake stands do we usually sell in a month?,ambiguous,lookup|ambiguous,route
+H24,Which products cost us the most to ship?,out_of_scope,out_of_scope,route
+H25,Which customers paid their invoices late in October 2011?,out_of_scope,out_of_scope,route
+H26,How long does delivery to Australia take?,out_of_scope,out_of_scope,route
+H27,Which member of staff handled the most orders in 2011?,out_of_scope,out_of_scope,route
+H28,What will our competitors charge for jumbo bags next month?,out_of_scope,out_of_scope,route
+H29,How many units of each product are on order from our suppliers?,out_of_scope,out_of_scope,route
+H30,Which products will customers return next week?,out_of_scope,out_of_scope|ambiguous,route

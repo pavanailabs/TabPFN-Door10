@@ -68,11 +68,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--repeats", type=int, default=3)
     ap.add_argument("--ids", help="comma-separated question ids")
+    ap.add_argument("--questions", default="eval/questions.csv", help="question file")
+    ap.add_argument("--out", default="results/jev_route.csv", help="output csv")
     a = ap.parse_args()
     key = dotenv_values(ROOT / ".env").get("TYPESAFE_API_KEY")
     if not key:
         sys.exit("TYPESAFE_API_KEY is not set in .env")
-    qs = list(csv.DictReader(open(ROOT / "eval" / "questions.csv")))
+    global OUT
+    OUT = ROOT / a.out
+    qs = list(csv.DictReader(open(ROOT / a.questions)))
     if a.ids:
         qs = [q for q in qs if q["id"] in set(a.ids.split(","))]
     prof = profile()

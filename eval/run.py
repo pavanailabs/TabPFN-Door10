@@ -60,10 +60,14 @@ def main():
     ap.add_argument("--first-repeat", type=int, default=1)
     ap.add_argument("--kind", help="only questions whose gold route is this (e.g. prediction)")
     ap.add_argument("--ids", help="comma-separated question ids")
+    ap.add_argument("--questions", default="eval/questions.csv", help="question file")
+    ap.add_argument("--runs", default="results/runs.csv", help="where to record runs")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
-    qs = list(csv.DictReader(open(ROOT / "eval" / "questions.csv")))
+    global RUNS
+    RUNS = ROOT / a.runs
+    qs = list(csv.DictReader(open(ROOT / a.questions)))
     if a.kind:
         qs = [q for q in qs if q["gold_route"] == a.kind]
     if a.ids:
