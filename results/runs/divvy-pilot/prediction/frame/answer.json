@@ -1,0 +1,121 @@
+{
+ "task": "regression",
+ "entity": "start_station_name",
+ "scale": "none",
+ "predict_window": [
+  "2024-09-23",
+  "2024-10-06"
+ ],
+ "target": {
+  "type": "amount"
+ },
+ "rows_predicted": 1739,
+ "backtest": {
+  "origins": [
+   "2024-08-26"
+  ],
+  "rows": 1721,
+  "mae": 19.34,
+  "wape": 0.1154,
+  "spearman": 0.9484,
+  "precision_at_10": 0.9,
+  "range_coverage_in_backtest": 0.797,
+  "mae_if_same_as_last_year": 33.85,
+  "mae_if_recent_pace": 17.43,
+  "best_in_backtest": "recent_pace"
+ },
+ "predicted_total": 292739.7,
+ "top": [
+  {
+   "start_station_name": "Streeter Dr & Grand Ave",
+   "prediction": 4128.477,
+   "sum_same_window_last_year": 2684.0,
+   "sum_last_28d": 8864.0,
+   "recent_pace": 4432.0,
+   "low_80": 3805.884,
+   "high_80": 5026.724
+  },
+  {
+   "start_station_name": "DuSable Lake Shore Dr & Monroe St",
+   "prediction": 2898.006,
+   "sum_same_window_last_year": 2279.0,
+   "sum_last_28d": 5876.0,
+   "recent_pace": 2938.0,
+   "low_80": 2671.537,
+   "high_80": 3528.6
+  },
+  {
+   "start_station_name": "Michigan Ave & Oak St",
+   "prediction": 2580.463,
+   "sum_same_window_last_year": 1845.0,
+   "sum_last_28d": 5517.0,
+   "recent_pace": 2758.5,
+   "low_80": 2378.8,
+   "high_80": 3141.984
+  },
+  {
+   "start_station_name": "DuSable Lake Shore Dr & North Blvd",
+   "prediction": 2552.349,
+   "sum_same_window_last_year": 1646.0,
+   "sum_last_28d": 5526.0,
+   "recent_pace": 2763.0,
+   "low_80": 2352.883,
+   "high_80": 3107.755
+  },
+  {
+   "start_station_name": "Kingsbury St & Kinzie St",
+   "prediction": 2519.854,
+   "sum_same_window_last_year": 1753.0,
+   "sum_last_28d": 4933.0,
+   "recent_pace": 2466.5,
+   "low_80": 2322.926,
+   "high_80": 3068.192
+  },
+  {
+   "start_station_name": "Millennium Park",
+   "prediction": 2245.017,
+   "sum_same_window_last_year": 1638.0,
+   "sum_last_28d": 4947.0,
+   "recent_pace": 2473.5,
+   "low_80": 2069.559,
+   "high_80": 2733.572
+  },
+  {
+   "start_station_name": "Clark St & Elm St",
+   "prediction": 2191.862,
+   "sum_same_window_last_year": 1783.0,
+   "sum_last_28d": 4343.0,
+   "recent_pace": 2171.5,
+   "low_80": 2020.556,
+   "high_80": 2668.854
+  },
+  {
+   "start_station_name": "Clinton St & Washington Blvd",
+   "prediction": 2129.241,
+   "sum_same_window_last_year": 1607.0,
+   "sum_last_28d": 3944.0,
+   "recent_pace": 1972.0,
+   "low_80": 1962.828,
+   "high_80": 2592.613
+  },
+  {
+   "start_station_name": "Clinton St & Madison St",
+   "prediction": 2089.846,
+   "sum_same_window_last_year": 1493.0,
+   "sum_last_28d": 4111.0,
+   "recent_pace": 2055.5,
+   "low_80": 1926.51,
+   "high_80": 2544.648
+  },
+  {
+   "start_station_name": "Wells St & Concord Ln",
+   "prediction": 2021.228,
+   "sum_same_window_last_year": 1706.0,
+   "sum_last_28d": 4066.0,
+   "recent_pace": 2033.0,
+   "low_80": 1863.252,
+   "high_80": 2461.104
+  }
+ ],
+ "predictions_file": "frame/predictions.csv"
+}

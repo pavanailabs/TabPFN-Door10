@@ -70,7 +70,7 @@ def main():
     ap.add_argument("--ids", help="comma-separated question ids")
     ap.add_argument("--questions", default="eval/questions.csv", help="question file")
     ap.add_argument("--out", default="results/jev_route.csv", help="output csv")
-    ap.add_argument("--data", default=str(DATA.relative_to(ROOT)))
+    ap.add_argument("--data", default="data/retail_to_2011-11-24.csv")
     ap.add_argument("--time-col", default="InvoiceDate", help="the column that gives the last date")
     a = ap.parse_args()
     key = dotenv_values(ROOT / ".env").get("TYPESAFE_API_KEY")

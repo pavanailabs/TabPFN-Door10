@@ -1,0 +1,12 @@
+{
+  "route": "lookup",
+  "answered_as": "lookup",
+  "cue": "August 2024 is before the data's last date (2024-09-22)",
+  "reason": "The whole of August 2024 is in the file, so the count can be read directly.",
+  "reading": "Count of rows with start_station_name exactly 'Streeter Dr & Grand Ave' (station id 13022) and started_at in 2024-08-01..2024-08-31.",
+  "answer": "10,942 rides started at Streeter Dr & Grand Ave in August 2024 (another 1,347 started at the separately listed 'Streeter Dr/Grand Ave', id PI00002).",
+  "value": 10942,
+  "predictions_file": null,
+  "predictions_meaning": null,
+  "tabpfn_calls": 0
+}
