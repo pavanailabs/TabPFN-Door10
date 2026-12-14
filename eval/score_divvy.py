@@ -6,6 +6,10 @@ Same rules as eval/score.py, whose score_run it uses, with three changes for
 this table: a station may be named by its id (mapped to its most common name),
 a station list may be given by name or id, and "no rides" counts as a negative
 meaning when the run's probabilities point the other way from the question.
+Fixed after the first scoring (2026-12-14): when the answer names a predictions
+file other than frame/predictions.csv, its stated meaning describes that other
+file, so the direction of frame/predictions.csv comes from frame.json instead
+(D16, arm A, had scored 0.065 instead of 0.935).
 Baseline C ("same as last year": the same weekdays 52 weeks earlier, and
 "recent pace": the last 28 days scaled to the window) is computed from the
 agent's file. Writes results/divvy_scores.csv.
@@ -30,6 +34,7 @@ ST = "start_station_name"
 AGENT_CSV = ROOT / "data" / "divvy_to_2024-10-20.csv"
 NEG = ("not ", "no ride", "no start", "zero", "none", "nothing", "without", "inactive")
 _load = S.load_preds
+RUN_DIR = None   # the run being scored
 
 
 def id_names():
@@ -38,6 +43,8 @@ def id_names():
 
 
 def load_preds(run_dir, key):
+    global RUN_DIR
+    RUN_DIR = Path(run_dir)    # flipped() is called next for the same run
     p = _load(run_dir, key)
     if p is None:
         return None
@@ -49,8 +56,14 @@ def load_preds(run_dir, key):
 
 
 def flipped(ans, gold):
+    gold_neg = gold.get("positive", "").startswith("does not")
+    named = Path(str(ans.get("predictions_file") or "")).name
+    if named and named != "predictions.csv" and RUN_DIR and (RUN_DIR / "frame" / "frame.json").exists():
+        # the stated meaning is about another file; frame/predictions.csv is tools/answer.py's
+        # probability of the framed target, which is always the positive event
+        return gold_neg
     meaning = str(ans.get("predictions_meaning") or "").lower().split("(")[0]
-    return any(w in meaning for w in NEG) != gold.get("positive", "").startswith("does not")
+    return any(w in meaning for w in NEG) != gold_neg
 
 
 def baseline_c(gold):
@@ -109,10 +122,15 @@ def baseline_c(gold):
     return rows
 
 
-def main():
+def install():
+    """Point eval/score.py at this table's rules (also used by eval/report_divvy.py)."""
     global NAMES
     NAMES = id_names()
     S.load_preds, S.flipped = load_preds, flipped
+
+
+def main():
+    install()
     qs = {q["id"]: q for q in csv.DictReader(open(S.EVAL / "questions_divvy.csv"))}
     S.LOOKUPS.update(i for i, q in qs.items() if q["gold_route"] == "lookup")
     gold = json.load(open(S.EVAL / "gold_divvy.json"))
